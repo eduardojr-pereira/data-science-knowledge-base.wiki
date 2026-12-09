@@ -1,12 +1,6 @@
 <a id="wiki-top"></a>
 
-<div align="center">
-
-# Aprendizado Profundo
-
-*Representações, diferenciação e dinâmica de treinamento*
-
-</div>
+<p align="right"><em>Representações, diferenciação e dinâmica de treinamento</em></p>
 
 ---
 
@@ -48,10 +42,10 @@ Para uma observação escalar sintética x=2, y=1, seja a previsão wx e a perda
 
 ### Artigos relacionados
 
-- [Fundamentos Matemáticos](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Mathematical-Foundations-pt-BR)
-- [Validação e Avaliação de Modelos](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Model-Validation-pt-BR)
-- [Visão Computacional](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Computer-Vision-pt-BR)
-- [Processamento de Linguagem Natural](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Natural-Language-Processing-pt-BR)
+- [Fundamentos Matemáticos](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Fundamentos-Matem%C3%A1ticos)
+- [Validação e Avaliação de Modelos](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Valida%C3%A7%C3%A3o-e-Avalia%C3%A7%C3%A3o-de-Modelos)
+- [Visão Computacional](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Vis%C3%A3o-Computacional)
+- [Processamento de Linguagem Natural](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Processamento-de-Linguagem-Natural)
 
 <p align="right"><sub><a href="#wiki-top">↑ Voltar ao topo</a></sub></p>
 

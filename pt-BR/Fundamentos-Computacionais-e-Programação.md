@@ -1,12 +1,6 @@
 <a id="wiki-top"></a>
 
-<div align="center">
-
-# Fundamentos Computacionais e Programação
-
-*Algoritmos, abstrações e confiabilidade numérica*
-
-</div>
+<p align="right"><em>Algoritmos, abstrações e confiabilidade numérica</em></p>
 
 ---
 
@@ -40,9 +34,9 @@ Para calcular uma média em uma passagem, mantenha uma soma e uma contagem, atua
 
 ### Artigos relacionados
 
-- [Fundamentos Matemáticos](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Mathematical-Foundations-pt-BR)
-- [Bancos de Dados Relacionais e NoSQL](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Databases-pt-BR)
-- [Big Data e Processamento Distribuído](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Distributed-Processing-pt-BR)
+- [Fundamentos Matemáticos](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Fundamentos-Matem%C3%A1ticos)
+- [Bancos de Dados Relacionais e NoSQL](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Bancos-de-Dados-Relacionais-e-NoSQL)
+- [Big Data e Processamento Distribuído](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Big-Data-e-Processamento-Distribu%C3%ADdo)
 
 <p align="right"><sub><a href="#wiki-top">↑ Voltar ao topo</a></sub></p>
 

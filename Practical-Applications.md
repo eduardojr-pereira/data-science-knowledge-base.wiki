@@ -1,12 +1,6 @@
 <a id="wiki-top"></a>
 
-<div align="center">
-
-# Practical Applications
-
-*Independent illustrative studies and methodological choices*
-
-</div>
+<p align="right"><em>Independent illustrative studies and methodological choices</em></p>
 
 ---
 

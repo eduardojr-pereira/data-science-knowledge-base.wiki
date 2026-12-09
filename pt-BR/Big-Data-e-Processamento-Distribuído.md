@@ -1,12 +1,6 @@
 <a id="wiki-top"></a>
 
-<div align="center">
-
-# Big Data e Processamento Distribuído
-
-*Particionamento, agregação e tolerância a falhas*
-
-</div>
+<p align="right"><em>Particionamento, agregação e tolerância a falhas</em></p>
 
 ---
 
@@ -42,9 +36,9 @@ A partição A tem soma 40 e contagem 2; a partição B tem soma 60 e contagem 6
 
 ### Artigos relacionados
 
-- [Fundamentos Computacionais e Programação](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Computational-Foundations-pt-BR)
-- [Bancos de Dados Relacionais e NoSQL](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Databases-pt-BR)
-- [Ética, Privacidade e Reprodutibilidade](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Scientific-Responsibility-pt-BR)
+- [Fundamentos Computacionais e Programação](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Fundamentos-Computacionais-e-Programa%C3%A7%C3%A3o)
+- [Bancos de Dados Relacionais e NoSQL](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Bancos-de-Dados-Relacionais-e-NoSQL)
+- [Ética, Privacidade e Reprodutibilidade](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/%C3%89tica%2C-Privacidade-e-Reprodutibilidade)
 
 <p align="right"><sub><a href="#wiki-top">↑ Voltar ao topo</a></sub></p>
 

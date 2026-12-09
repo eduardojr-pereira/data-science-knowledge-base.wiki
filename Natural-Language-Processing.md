@@ -1,12 +1,6 @@
 <a id="wiki-top"></a>
 
-<div align="center">
-
-# Natural Language Processing
-
-*Text representation, sequence models and evaluation*
-
-</div>
+<p align="right"><em>Text representation, sequence models and evaluation</em></p>
 
 ---
 

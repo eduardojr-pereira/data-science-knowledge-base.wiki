@@ -1,12 +1,6 @@
 <a id="wiki-top"></a>
 
-<div align="center">
-
-# Probability and Statistical Inference
-
-*Uncertainty, estimation and evidence*
-
-</div>
+<p align="right"><em>Uncertainty, estimation and evidence</em></p>
 
 ---
 

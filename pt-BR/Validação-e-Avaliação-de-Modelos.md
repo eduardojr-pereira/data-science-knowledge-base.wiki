@@ -1,12 +1,6 @@
 <a id="wiki-top"></a>
 
-<div align="center">
-
-# Validação e Avaliação de Modelos
-
-*Generalização, seleção e avaliação científica*
-
-</div>
+<p align="right"><em>Generalização, seleção e avaliação científica</em></p>
 
 ---
 
@@ -97,7 +91,7 @@ Uma regra sempre negativa alcança 90% de acurácia, mas sensibilidade nula. Ass
 
 Um relatório de avaliação deve declarar unidade de análise, população-alvo, lógica de particionamento, referência de comparação, definição das métricas, método de incerteza e decisões informadas pela validação. Intervalos de confiança requerem pressupostos compatíveis com o processo amostral; a reamostragem bootstrap de linhas individuais é inadequada quando a dependência precisa ser preservada no nível de grupo. O desempenho pode mudar quando variam a distribuição dos preditores, a prevalência do desfecho ou a relação entre preditores e desfechos. Monitoramento e reavaliação são distintos de demonstrar validade geral.
 
-A validação não demonstra um efeito causal do uso do modelo. Estabelecer que uma intervenção melhora desfechos pode requerer desenho de pesquisa separado. Para recomendações ordenadas, consulte [Sistemas de Recomendação](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Recommender-Systems-pt-BR).
+A validação não demonstra um efeito causal do uso do modelo. Estabelecer que uma intervenção melhora desfechos pode requerer desenho de pesquisa separado. Para recomendações ordenadas, consulte [Sistemas de Recomendação](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Sistemas-de-Recomenda%C3%A7%C3%A3o).
 
 <p align="right"><sub><a href="#wiki-top">↑ Voltar ao topo</a></sub></p>
 

@@ -1,12 +1,6 @@
 <a id="wiki-top"></a>
 
-<div align="center">
-
-# Method Selection and Interpretation
-
-*Objectives, assumptions and scientific decisions*
-
-</div>
+<p align="right"><em>Objectives, assumptions and scientific decisions</em></p>
 
 ---
 

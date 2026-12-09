@@ -1,12 +1,6 @@
 <a id="wiki-top"></a>
 
-<div align="center">
-
-# Mathematical Foundations
-
-*Linear algebra, calculus and optimization*
-
-</div>
+<p align="right"><em>Linear algebra, calculus and optimization</em></p>
 
 ---
 

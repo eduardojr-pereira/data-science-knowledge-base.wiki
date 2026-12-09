@@ -1,12 +1,6 @@
 <a id="wiki-top"></a>
 
-<div align="center">
-
-# Relational and NoSQL Databases
-
-*Data models, integrity and transactions*
-
-</div>
+<p align="right"><em>Data models, integrity and transactions</em></p>
 
 ---
 

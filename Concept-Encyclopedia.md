@@ -1,12 +1,6 @@
 <a id="wiki-top"></a>
 
-<div align="center">
-
-# Concept Encyclopedia
-
-*Conceptual index and scientific relationships*
-
-</div>
+<p align="right"><em>Conceptual index and scientific relationships</em></p>
 
 ---
 

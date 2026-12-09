@@ -1,12 +1,6 @@
 <a id="wiki-top"></a>
 
-<div align="center">
-
-# Data Analysis and Visualization
-
-*Measurement, preparation and exploratory reasoning*
-
-</div>
+<p align="right"><em>Measurement, preparation and exploratory reasoning</em></p>
 
 ---
 

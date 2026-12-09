@@ -1,12 +1,6 @@
 <a id="wiki-top"></a>
 
-<div align="center">
-
-# Big Data and Distributed Processing
-
-*Partitioning, aggregation and fault tolerance*
-
-</div>
+<p align="right"><em>Partitioning, aggregation and fault tolerance</em></p>
 
 ---
 

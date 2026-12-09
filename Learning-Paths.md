@@ -1,12 +1,6 @@
 <a id="wiki-top"></a>
 
-<div align="center">
-
-# Learning Paths
-
-*Competencies and prerequisite relationships*
-
-</div>
+<p align="right"><em>Competencies and prerequisite relationships</em></p>
 
 ---
 

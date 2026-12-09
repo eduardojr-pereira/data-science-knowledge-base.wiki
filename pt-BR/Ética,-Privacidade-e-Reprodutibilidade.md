@@ -1,12 +1,6 @@
 <a id="wiki-top"></a>
 
-<div align="center">
-
-# Ética, Privacidade e Reprodutibilidade
-
-*Responsabilidade, governança e evidência confiável*
-
-</div>
+<p align="right"><em>Responsabilidade, governança e evidência confiável</em></p>
 
 ---
 
@@ -46,9 +40,9 @@ Por exemplo, em uma auditoria sintética, o grupo A tem 80 verdadeiros positivos
 
 ### Artigos relacionados
 
-- [Método Científico e Desenho de Pesquisa](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Research-Design-pt-BR)
-- [Validação e Avaliação de Modelos](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Model-Validation-pt-BR)
-- [Aplicações Práticas](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Practical-Applications-pt-BR)
+- [Método Científico e Desenho de Pesquisa](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/M%C3%A9todo-Cient%C3%ADfico-e-Desenho-de-Pesquisa)
+- [Validação e Avaliação de Modelos](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Valida%C3%A7%C3%A3o-e-Avalia%C3%A7%C3%A3o-de-Modelos)
+- [Aplicações Práticas](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Aplica%C3%A7%C3%B5es-Pr%C3%A1ticas)
 
 <p align="right"><sub><a href="#wiki-top">↑ Voltar ao topo</a></sub></p>
 

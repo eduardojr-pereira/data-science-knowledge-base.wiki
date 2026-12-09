@@ -1,12 +1,6 @@
 <a id="wiki-top"></a>
 
-<div align="center">
-
-# Model Validation and Evaluation
-
-*Generalization, selection and scientific evaluation*
-
-</div>
+<p align="right"><em>Generalization, selection and scientific evaluation</em></p>
 
 ---
 

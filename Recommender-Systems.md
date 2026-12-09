@@ -1,12 +1,6 @@
 <a id="wiki-top"></a>
 
-<div align="center">
-
-# Recommender Systems
-
-*Preferences, representations and ranked decisions*
-
-</div>
+<p align="right"><em>Preferences, representations and ranked decisions</em></p>
 
 ---
 

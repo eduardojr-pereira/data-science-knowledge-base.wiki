@@ -1,12 +1,6 @@
 <a id="wiki-top"></a>
 
-<div align="center">
-
-# Scientific Method and Research Design
-
-*Questions, sampling, identification and causal effects*
-
-</div>
+<p align="right"><em>Questions, sampling, identification and causal effects</em></p>
 
 ---
 

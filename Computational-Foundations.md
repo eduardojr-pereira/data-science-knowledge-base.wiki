@@ -1,12 +1,6 @@
 <a id="wiki-top"></a>
 
-<div align="center">
-
-# Computational Foundations and Programming
-
-*Algorithms, abstractions and numerical reliability*
-
-</div>
+<p align="right"><em>Algorithms, abstractions and numerical reliability</em></p>
 
 ---
 

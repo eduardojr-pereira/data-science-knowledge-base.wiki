@@ -1,12 +1,6 @@
 <a id="wiki-top"></a>
 
-<div align="center">
-
-# Data Science Wiki
-
-*Scientific foundations and methodological reference*
-
-</div>
+<p align="right"><em>Scientific foundations and methodological reference</em></p>
 
 ---
 

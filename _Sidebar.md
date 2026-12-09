@@ -1,4 +1,4 @@
-**EN** | [PT](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Home-pt-BR)
+**EN** | [PT](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/In%C3%ADcio)
 
 ---
 

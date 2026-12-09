@@ -1,12 +1,6 @@
 <a id="wiki-top"></a>
 
-<div align="center">
-
-# Sistemas de Recomendação
-
-*Preferências, representações e decisões ordenadas*
-
-</div>
+<p align="right"><em>Preferências, representações e decisões ordenadas</em></p>
 
 ---
 
@@ -110,7 +104,7 @@ Considere uma lista ilustrativa de três recomendações $(A,B,C)$ e um conjunto
 
 O cold start ocorre quando novos usuários ou itens têm histórico insuficiente de interações. Atributos de conteúdo, preferências explícitas e referências não personalizadas cuidadosamente escolhidas podem ajudar, mas introduzir outros vieses. Popularidade histórica pode reforçar a exposição existente; otimizar cliques de curto prazo pode conflitar com utilidade de longo prazo, novidade ou diversidade. Cobertura mede a representação do catálogo, diversidade mede dissimilaridade dentro ou entre listas (conforme a definição), e novidade mede desconhecimento prévio sob uma referência declarada. Essas medidas devem ser apresentadas com definições exatas e compromissos envolvidos.
 
-A avaliação offline testa o desempenho sob um protocolo observacional especificado, não estima causalmente o efeito de exibir recomendações. Divisões temporais podem reduzir vazamento de informações futuras, mas não eliminam o viés de exposição. Experimentos aleatorizados online podem estimar efeitos causais sob os pressupostos do desenho e salvaguardas apropriadas. Consulte [Validação e Avaliação de Modelos](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Model-Validation-pt-BR) para princípios gerais de seleção e vazamento. Privacidade, explicabilidade e efeitos sobre as partes interessadas permanecem dimensões separadas da avaliação (Ricci, Rokach e Shapira, 2022).
+A avaliação offline testa o desempenho sob um protocolo observacional especificado, não estima causalmente o efeito de exibir recomendações. Divisões temporais podem reduzir vazamento de informações futuras, mas não eliminam o viés de exposição. Experimentos aleatorizados online podem estimar efeitos causais sob os pressupostos do desenho e salvaguardas apropriadas. Consulte [Validação e Avaliação de Modelos](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Valida%C3%A7%C3%A3o-e-Avalia%C3%A7%C3%A3o-de-Modelos) para princípios gerais de seleção e vazamento. Privacidade, explicabilidade e efeitos sobre as partes interessadas permanecem dimensões separadas da avaliação (Ricci, Rokach e Shapira, 2022).
 
 <p align="right"><sub><a href="#wiki-top">↑ Voltar ao topo</a></sub></p>
 

@@ -1,12 +1,6 @@
 <a id="wiki-top"></a>
 
-<div align="center">
-
-# Computer Vision
-
-*Image formation, spatial representations and visual tasks*
-
-</div>
+<p align="right"><em>Image formation, spatial representations and visual tasks</em></p>
 
 ---
 

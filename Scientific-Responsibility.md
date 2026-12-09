@@ -1,12 +1,6 @@
 <a id="wiki-top"></a>
 
-<div align="center">
-
-# Ethics, Privacy and Reproducibility
-
-*Accountability, governance and reliable evidence*
-
-</div>
+<p align="right"><em>Accountability, governance and reliable evidence</em></p>
 
 ---
 

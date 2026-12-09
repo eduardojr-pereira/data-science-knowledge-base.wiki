@@ -1,12 +1,6 @@
 <a id="wiki-top"></a>
 
-<div align="center">
-
-# Deep Learning
-
-*Representations, differentiation and training dynamics*
-
-</div>
+<p align="right"><em>Representations, differentiation and training dynamics</em></p>
 
 ---
 

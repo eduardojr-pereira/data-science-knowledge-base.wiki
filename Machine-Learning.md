@@ -1,12 +1,6 @@
 <a id="wiki-top"></a>
 
-<div align="center">
-
-# Machine Learning
-
-*Learning objectives, model families and generalization*
-
-</div>
+<p align="right"><em>Learning objectives, model families and generalization</em></p>
 
 ---
 
