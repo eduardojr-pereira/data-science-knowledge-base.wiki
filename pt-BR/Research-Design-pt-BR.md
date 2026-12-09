@@ -1,0 +1,60 @@
+<a id="wiki-top"></a>
+
+<div align="center">
+
+# Método Científico e Desenho de Pesquisa
+
+*Perguntas, amostragem, identificação e efeitos causais*
+
+</div>
+
+---
+
+### Perguntas e populações de estudo
+
+Uma pergunta científica especifica fenômeno, população, desfecho, comparação e período. Perguntas descritivas, preditivas e causais diferem nas afirmações que seus desenhos sustentam. Formule uma hipótese que possa ser contrariada por observações; documente separadamente decisões tomadas após examinar os desfechos e aquelas tomadas previamente. A exploração gera hipóteses; a confirmação exige evidência que não tenha sido consumida pelo mesmo processo de seleção.
+
+Defina a base amostral (a lista ou mecanismo operacional pelo qual unidades elegíveis da população podem ser selecionadas), os critérios de inclusão, a unidade de observação e a unidade de análise. A amostragem probabilística permite inferência baseada no desenho quando as probabilidades de inclusão e o desenho são respeitados. A amostragem por conveniência pode introduzir viés de seleção; aumentar seu tamanho reduz parte da variação aleatória, mas não corrige subcobertura sistemática. Desenhos estratificados, por conglomerados e com medidas repetidas exigem estimadores e métodos de incerteza adequados à dependência e aos pesos. A amostragem aleatória favorece a generalização populacional; a alocação aleatória de tratamento favorece a comparabilidade causal. Não são intercambiáveis.
+
+<p align="right"><sub><a href="#wiki-top">↑ Voltar ao topo</a></sub></p>
+
+---
+
+### Identificação causal
+
+Sejam Y(1) e Y(0) os desfechos potenciais para uma intervenção bem definida e seu comparador. O efeito médio do tratamento é a diferença esperada entre eles. Para uma unidade, observa-se apenas o desfecho sob a intervenção realizada. Sob consistência, permutabilidade (exchangeability) e positividade, um contraste observacional ajustado por covariáveis pré-tratamento adequadas pode identificar o efeito. Essas hipóteses são científicas e não podem ser estabelecidas apenas pela acurácia preditiva. Interferência entre unidades exige extensão explícita da definição de tratamento e das hipóteses.
+
+$$
+ATE=E[Y(1)-Y(0)]
+$$
+
+Um confundidor é uma causa comum do tratamento e do desfecho em um modelo causal. Um colisor é um efeito comum de duas variáveis em um caminho causal; condicionar a ele pode abrir um caminho antes bloqueado e induzir associação. Um mediador está em um caminho causal entre tratamento e desfecho; ajustar por ele pode mudar o efeito-alvo. Um diagrama causal ajuda a explicitar essas hipóteses. A randomização elimina diferenças sistemáticas de alocação em esperança, mas não garante grupos realizados idênticos, adesão, acompanhamento completo ou validade externa.
+
+<p align="right"><sub><a href="#wiki-top">↑ Voltar ao topo</a></sub></p>
+
+---
+
+### Exemplo resolvido: comparação randomizada
+
+Em um experimento hipotético, 100 unidades são alocadas a cada grupo. Há 30 eventos no grupo da intervenção e 20 no comparador. A diferença de riscos estimada é 0,10 (10 pontos percentuais); a razão de riscos é 1,5. Com desfechos de Bernoulli independentes, o erro padrão aproximado calculado sem combinar as estimativas de variância dos grupos (variâncias não combinadas) da diferença de riscos é √(0,30×0,70/100+0,20×0,80/100)≈0,061. Um intervalo aproximado de 95% é de −0,019 a 0,219. A estimativa isolada não estabelece a direção do efeito com alta confiança; desfechos ausentes, agrupamentos ou desvios de protocolo podem mudar a análise. O exemplo é sintético.
+
+<p align="right"><sub><a href="#wiki-top">↑ Voltar ao topo</a></sub></p>
+
+---
+
+### Artigos relacionados
+
+- [Probabilidade e Inferência Estatística](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/pt-BR/Probability-and-Statistics-pt-BR)
+- [Seleção de Métodos e Interpretação](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/pt-BR/Method-Selection-pt-BR)
+- [Ética, Privacidade e Reprodutibilidade](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/pt-BR/Scientific-Responsibility-pt-BR)
+
+<p align="right"><sub><a href="#wiki-top">↑ Voltar ao topo</a></sub></p>
+
+---
+
+### Referências
+
+- Hernán, M. A.; Robins, J. M. (2020). *Causal Inference: What If*. Chapman & Hall/CRC. [Fonte](https://miguelhernan.org/whatifbook)
+- Diez, D. M.; Çetinkaya-Rundel, M.; Barr, C. D. (2019). *OpenIntro Statistics*. 4th ed. [Fonte](https://www.openintro.org/book/os/)
+
+<p align="right"><sub><a href="#wiki-top">↑ Voltar ao topo</a></sub></p>

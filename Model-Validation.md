@@ -1,0 +1,111 @@
+<a id="wiki-top"></a>
+
+<div align="center">
+
+# Model Validation and Evaluation
+
+*Generalization, selection and scientific evaluation*
+
+</div>
+
+---
+
+### Purpose and target population
+
+A predictive model is useful only insofar as its performance transfers to the situations for which it was designed. Validation is the process of estimating that transfer using evidence not consumed by the fitting or selection process. Evaluation is broader: it defines the target population, losses, decision thresholds, uncertainty and practical consequences of using the model.
+
+Let $X$ denote predictors, $Y$ an outcome and $f$ a prediction rule. For a target distribution $P$, the expected predictive risk under loss $L$ is
+
+$$
+R_P(f)=\mathbb{E}_{(X,Y)\sim P}[L(Y,f(X))].
+$$
+
+An independent, representative test sample of size $n$ estimates this risk by $\widehat R(f)=n^{-1}\sum_{i=1}^n L(y_i,f(x_i))$. The estimate is conditional on the fitted rule and on the sampling design; a test set from the wrong population cannot establish generalization to the intended population.
+
+<p align="right"><sub><a href="#wiki-top">↑ Back to top</a></sub></p>
+
+---
+
+### Partitioning and leakage
+
+The unit of independence is dictated by the scientific problem, not by the number of rows. Repeated patient measurements, households, transactions from the same account and overlapping time windows can be dependent. If the intended deployment predicts future observations, training must precede evaluation in time. If it predicts new patients, measurements of a patient must not appear on both sides of the split.
+
+| Design | Appropriate when | Main limitation |
+|---|---|---|
+| Random holdout | Exchangeable independent observations | May be unstable in small samples |
+| Stratified split | Class balance matters and observations are exchangeable | Does not solve group dependence |
+| Grouped split | New groups are the deployment unit | Few groups can limit precision |
+| Chronological split | Future outcomes are the deployment target | Drift can make old periods unrepresentative |
+| Nested cross-validation | Tuning and performance estimation must be separated | Computationally demanding; outer scores are not independent |
+
+Data leakage occurs when information unavailable at prediction time or reserved for evaluation influences model fitting or selection. Fitting imputation, normalization, feature selection, oversampling or target encoding before partitioning can cause leakage. Each learned transformation must be fitted within the corresponding training partition, then applied to the validation partition without refitting. Deterministic operations may precede splitting only if their inputs cannot convey forbidden information.
+
+<p align="right"><sub><a href="#wiki-top">↑ Back to top</a></sub></p>
+
+---
+
+### Cross-validation and selection
+
+In $K$-fold cross-validation, partition the data into disjoint folds $I_1,\ldots,I_K$. Train a rule $f^{(-k)}$ without fold $k$ and evaluate it on that fold. A sample-weighted estimate is
+
+$$
+\widehat R_{CV}=\frac{1}{n}\sum_{k=1}^{K}\sum_{i\in I_k}L(y_i,f^{(-k)}(x_i)).
+$$
+
+The expression concerns the training procedure at the fold-specific training size, not necessarily the exact model refitted on all observations. Fold scores share training observations; treating them as independent replicates understates or otherwise mischaracterizes uncertainty.
+
+Selecting the lowest validation error among many configurations can overfit the selection criterion itself (Cawley and Talbot, 2010). Nested cross-validation addresses this by choosing all hyperparameters inside each outer training partition using inner validation. The outer test fold is used only for evaluating the resulting pipeline. For a final production fit, retrain using a separately defined selection procedure on available development data. An untouched final holdout can provide an additional independent estimate; once used for tuning, it is no longer an untouched holdout.
+
+Resampling constructs repeated samples or partitions of observed data to study a procedure. Cross-validation uses held-out subsets to estimate predictive performance, whereas the ordinary nonparametric bootstrap samples observations with replacement to approximate sampling variability under appropriate assumptions. Neither substitutes for an external sample from a different target population.
+
+<p align="right"><sub><a href="#wiki-top">↑ Back to top</a></sub></p>
+
+---
+
+### Metrics and decision thresholds
+
+For regression, absolute error is in target units; squared error places greater weight on large deviations. For classification, the confusion matrix is threshold-dependent. With true positives $TP$, false positives $FP$, false negatives $FN$ and true negatives $TN$,
+
+$$
+\mathrm{Precision}=\frac{TP}{TP+FP},\qquad \mathrm{Recall}=\frac{TP}{TP+FN}.
+$$
+
+Denominators equal to zero require an explicit reporting convention. Accuracy may be misleading when classes are imbalanced. Ranking metrics assess ordering; calibration assesses whether predicted probabilities correspond to observed frequencies. Neither property implies the other. For probability predictions $p_i$ of binary outcomes, the Brier score is $n^{-1}\sum_i(p_i-y_i)^2$; smaller is better, but it reflects both calibration and discrimination-related properties.
+
+<p align="right"><sub><a href="#wiki-top">↑ Back to top</a></sub></p>
+
+---
+
+### Worked example: an imbalanced screening task
+
+Consider a synthetic evaluation sample of 100 people, of whom 10 have the target condition. A model identifies eight true positives, produces 12 false positives, misses two positives and correctly identifies 78 negatives.
+
+| Quantity | Calculation | Result |
+|---|---|---:|
+| Accuracy | $(8+78)/100$ | 86% |
+| Precision | $8/(8+12)$ | 40% |
+| Recall | $8/(8+2)$ | 80% |
+| Specificity | $78/(78+12)$ | 86.67% |
+
+An always-negative rule reaches 90% accuracy but zero recall. Thus the lower-accuracy model may be preferable when missing a positive has substantial consequences. This example does not establish clinical usefulness: the intended population, calibration, downstream confirmation, capacity constraints and harms must be assessed separately. The figures are illustrative, not results of a medical study.
+
+<p align="right"><sub><a href="#wiki-top">↑ Back to top</a></sub></p>
+
+---
+
+### Uncertainty, distribution shift and reporting
+
+An evaluation report should state the unit of analysis, target population, partition logic, baseline, metric definitions, uncertainty method and any decisions informed by validation. Confidence intervals require assumptions compatible with the sampling process; bootstrap resampling of individual rows is inappropriate when dependence must be preserved at a group level. Performance may change when predictor distributions, outcome prevalence, or the relationship between predictors and outcomes changes. Monitoring and reassessment are distinct from proving that a model is generally valid.
+
+Validation does not demonstrate a causal effect of model use. Establishing that an intervention improves outcomes can require a separate research design. For ranked recommendations, see [Recommender Systems](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Recommender-Systems).
+
+<p align="right"><sub><a href="#wiki-top">↑ Back to top</a></sub></p>
+
+---
+
+### References
+
+- James et al. (2023). *An Introduction to Statistical Learning: with Applications in Python*. [DOI](https://doi.org/10.1007/978-3-031-38747-0).
+- Cawley and Talbot (2010). On over-fitting in model selection and subsequent selection bias in performance evaluation. [JMLR](https://jmlr.csail.mit.edu/papers/v11/cawley10a.html).
+
+<p align="right"><sub><a href="#wiki-top">↑ Back to top</a></sub></p>

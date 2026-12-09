@@ -1,0 +1,72 @@
+<a id="wiki-top"></a>
+
+<div align="center">
+
+# Data Analysis and Visualization
+
+*Measurement, preparation and exploratory reasoning*
+
+</div>
+
+---
+
+### Data lifecycle and measurement
+
+The lifecycle connects question, acquisition, validation, transformation, analysis, communication and subsequent review. Each observation should have a defined unit, time reference, meaning and provenance. A data type describes representation, whereas a measurement scale defines which operations are meaningful: nominal categories support equality, ordinal categories support order, interval scales support differences, and ratio scales support meaningful ratios. An identifier stored as an integer is not automatically a quantitative measurement.
+
+Check keys, units, domains, duplicates, time order and missingness before modeling. Repeated records may be valid repeated measurements, not errors. Let Y denote the complete data and R the observation pattern (1 for observed, 0 for missing). For each possible pattern r, Y_obs(r) denotes the corresponding observed components and Y_mis(r) the missing components. MCAR requires the probability of each pattern to be independent of the complete data Y. MAR permits dependence on Y_obs(r), but not on Y_mis(r) once Y_obs(r) is fixed, for each pattern r. MNAR means that this MAR condition fails. The corresponding factorization for MAR is
+
+$$
+P(R=r\mid Y=y)=P(R=r\mid Y_{\mathrm{obs}(r)}=y_{\mathrm{obs}(r)})
+$$
+
+In a survey, random loss of forms independent of responses could approximate MCAR; nonresponse depending only on recorded age could satisfy MAR if age accounts for all response dependence; nonresponse still depending on unreported income after conditioning on observed information would be MNAR. These are hypothetical mechanisms, not classifications inferred from the observed sample. MAR versus MNAR cannot generally be established from observed data alone. Use subject-matter knowledge and sensitivity analysis. Fit learned transformations only on the relevant training partition for predictive work; the validity of imputation for inference also depends on the missingness assumptions and analysis model.
+
+<p align="right"><sub><a href="#wiki-top">↑ Back to top</a></sub></p>
+
+---
+
+### Exploratory analysis and visual encoding
+
+EDA examines distributions, unusual observations, relationships, subgroups and temporal structure. Histograms depend on bin definitions; box plots summarize distributional features but can conceal multimodality; scatter plots show joint structure but overplotting may hide density. A line connects ordered observations and should not imply meaningful continuity across unordered categories. Compare like denominators and scales, show units and sample sizes, use position or length for precise quantitative comparisons and color as complementary encoding. Color alone should not carry essential distinctions. Uncertainty and missing data belong in the visual explanation when relevant.
+
+Correlation summarizes association under its definition. Pearson correlation measures linear association, can be distorted by outliers and is undefined for constant variables. Rank correlation captures monotone association. Neither establishes causation. Inspect stratified relationships and residuals rather than interpreting a single coefficient in isolation.
+
+<p align="right"><sub><a href="#wiki-top">↑ Back to top</a></sub></p>
+
+---
+
+### Temporal structure and forecasting
+
+Time series have an ordered index; observations may be dependent across lags. A weakly stationary process has constant mean and variance and autocovariance depending only on lag. Trends, seasonal patterns and structural breaks may violate stationarity. Decomposition separates components under a chosen additive or multiplicative representation, not a uniquely identified physical mechanism. Autocorrelation measures association across lags; smoothing and differencing change the signal and may lose information. Define the forecast horizon and information available at each forecast origin. Compare with naive or seasonal-naive baselines and evaluate sequentially; random row-wise splitting may leak future information. Report forecast uncertainty and distinguish an unexpected observation from evidence of a structural break.
+
+<p align="right"><sub><a href="#wiki-top">↑ Back to top</a></sub></p>
+
+---
+
+### Worked example: denominator choice
+
+A hypothetical service records 20 failures in 100 operations during period A and 30 in 300 during period B. Counts increase by 50%, but failure rates fall from 20% to 10%. The correct overall rate is 50/400=12.5%, not the unweighted mean of period rates (15%). The appropriate chart depends on the question: counts for workload, rates for operation-level risk. Neither comparison establishes the cause of the change; differences in operation mix or reporting may explain it.
+
+<p align="right"><sub><a href="#wiki-top">↑ Back to top</a></sub></p>
+
+---
+
+### Related articles
+
+- [Relational and NoSQL Databases](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Databases)
+- [Probability and Statistical Inference](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Probability-and-Statistics)
+- [Model Validation and Evaluation](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Model-Validation)
+
+<p align="right"><sub><a href="#wiki-top">↑ Back to top</a></sub></p>
+
+---
+
+### References
+
+- Munzner, T. (2014). *Visualization Analysis and Design*. CRC Press. [Source](https://www.cs.ubc.ca/~tmm/vadbook/)
+- Little, R. J. A.; Rubin, D. B. (2019). *Statistical Analysis with Missing Data*. 3rd ed. Wiley. [Source](https://doi.org/10.1002/9781119482260)
+- NIST/SEMATECH. *Engineering Statistics Handbook*. [Source](https://www.nist.gov/programs-projects/nistsematech-engineering-statistics-handbook)
+- Hyndman, R. J.; Athanasopoulos, G. (2021). *Forecasting: Principles and Practice*. 3rd ed. OTexts. [Source](https://otexts.com/fpp3/)
+
+<p align="right"><sub><a href="#wiki-top">↑ Back to top</a></sub></p>

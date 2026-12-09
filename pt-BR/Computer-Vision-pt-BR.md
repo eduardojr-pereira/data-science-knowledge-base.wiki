@@ -1,0 +1,60 @@
+<a id="wiki-top"></a>
+
+<div align="center">
+
+# Visão Computacional
+
+*Formação de imagens, representações espaciais e tarefas visuais*
+
+</div>
+
+---
+
+### De cenas físicas a pixels
+
+Uma imagem é uma medida amostrada da luz após interação com uma cena, óptica, sensor e processamento. Uma matriz de pixels não determina unicamente a cena física. Iluminação, ponto de vista, exposição, movimento e ruído do sensor podem alterar aparência sem mudar identidade do objeto. Espaços de cor codificam canais para finalidades distintas; converter para tons de cinza descarta informação cromática. Amostragem e reamostragem podem introduzir aliasing quando frequências espaciais elevadas não são suficientemente filtradas.
+
+O processamento clássico de imagens usa filtros locais, gradientes, morfologia, transformações geométricas e descritores. A filtragem por convolução combina medidas vizinhas com um kernel. Condições de contorno mudam resultados próximos às bordas. Um filtro linear de suavização pode reduzir ruído, mas desfocar bordas; filtros de gradiente enfatizam mudanças locais e podem amplificar ruído. Uma representação visual deve ser escolhida segundo a tarefa e as transformações esperadas, não por hipótese de invariância universal.
+
+<p align="right"><sub><a href="#wiki-top">↑ Voltar ao topo</a></sub></p>
+
+---
+
+### Definições de tarefas e validação
+
+A classificação atribui categoria no nível da imagem. A detecção localiza e rotula instâncias individuais, tipicamente com caixas delimitadoras. A segmentação semântica rotula pixels por classe; a segmentação de instâncias distingue objetos separados da mesma classe. A saída determina quais erros importam. Um classificador não pode ser avaliado como detector apenas por prever a categoria correta da imagem.
+
+A interseção sobre união (IoU) mede a sobreposição entre região prevista A e região de referência B para união não vazia. Métricas de detecção também exigem correspondência entre previsões e referências sob regras de classe e sobreposição definidas; a precisão média depende do protocolo. Na segmentação, a acurácia por pixel pode ser dominada pelo fundo; relate métricas de sobreposição adequadas por classe e defina o comportamento para máscaras vazias. Separe por indivíduo, dispositivo, vídeo ou cena quando quadros ou imagens vizinhas compartilham identidade. O aumento de dados deve preservar os rótulos da tarefa e ocorrer no treinamento.
+
+$$
+IoU(A,B)=\frac{|A\cap B|}{|A\cup B|}
+$$
+
+<p align="right"><sub><a href="#wiki-top">↑ Voltar ao topo</a></sub></p>
+
+---
+
+### Exemplo resolvido: sobreposição
+
+Suponha que uma máscara de referência sintética contenha 80 pixels, uma previsão contenha 100 pixels e a interseção contenha 60 pixels. A união contém 120 pixels, então IoU=0,5. O coeficiente Dice é 2×60/(80+100)≈0,667. Ambos descrevem sobreposição, não utilidade clínica ou operacional; dois erros com a mesma sobreposição podem diferir em localização e consequências. O protocolo de anotação e a variabilidade entre anotadores importam tanto quanto a fórmula de pontuação.
+
+<p align="right"><sub><a href="#wiki-top">↑ Voltar ao topo</a></sub></p>
+
+---
+
+### Artigos relacionados
+
+- [Aprendizado Profundo](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/pt-BR/Deep-Learning-pt-BR)
+- [Validação e Avaliação de Modelos](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/pt-BR/Model-Validation-pt-BR)
+- [Ética, Privacidade e Reprodutibilidade](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/pt-BR/Scientific-Responsibility-pt-BR)
+
+<p align="right"><sub><a href="#wiki-top">↑ Voltar ao topo</a></sub></p>
+
+---
+
+### Referências
+
+- Szeliski, R. (2022). *Computer Vision: Algorithms and Applications*. 2nd ed. Springer. [Fonte](https://doi.org/10.1007/978-3-030-34372-9)
+- Prince, S. J. D. (2023). *Understanding Deep Learning*. MIT Press. [Fonte](https://mitpress.mit.edu/9780262048644/understanding-deep-learning/)
+
+<p align="right"><sub><a href="#wiki-top">↑ Voltar ao topo</a></sub></p>

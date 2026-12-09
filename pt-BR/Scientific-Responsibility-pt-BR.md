@@ -1,0 +1,63 @@
+<a id="wiki-top"></a>
+
+<div align="center">
+
+# Ética, Privacidade e Reprodutibilidade
+
+*Responsabilidade, governança e evidência confiável*
+
+</div>
+
+---
+
+### Equidade e responsabilidade
+
+Dados e rótulos são produtos de mensuração e processos institucionais. Seleção, decisões históricas, cobertura incompleta, variáveis proxy e erro de rotulação podem gerar consequências desiguais. Equidade não é um escalar universal: paridade demográfica compara taxas de decisão positiva, igualdade de oportunidade compara taxas de verdadeiros positivos e equalized odds compara taxas de verdadeiros e falsos positivos entre grupos. Calibração trata da relação entre probabilidades previstas e frequências observadas. Esses critérios podem conflitar, particularmente sob taxas de base diferentes e predição imperfeita. O critério escolhido deve ser justificado no contexto decisório, com populações afetadas e incerteza explicitamente consideradas.
+
+Um modelo é apenas parte de um sistema de decisão. Documente usos pretendidos e excluídos, custos de erro, mecanismos de recurso, supervisão humana e consequências de retroalimentação. Uma previsão estatisticamente acurada pode sustentar intervenção nociva ou injustificada. Remover uma coluna sensível não impede outras entradas de atuar como proxies.
+
+<p align="right"><sub><a href="#wiki-top">↑ Voltar ao topo</a></sub></p>
+
+---
+
+### Privacidade e governança
+
+Minimização de dados, limitação de finalidade, controles de acesso, políticas de retenção e proveniência tratam aspectos distintos do uso responsável. A pseudonimização substitui identificadores diretos, mas não impede por si só reidentificação por informação auxiliar. Garantias de privacidade exigem adversário ou modelo matemático definido. Sob privacidade diferencial ε, a probabilidade de qualquer evento de saída S de um mecanismo aleatorizado M em bases vizinhas D e D' satisfaz a desigualdade abaixo; a definição de vizinhança importa. Um ε menor impõe limite mais forte nessa forma pura, com possíveis custos de utilidade. A composição de divulgações exige contabilização de privacidade.
+
+$$
+P[M(D)\in S]\le e^\varepsilon P[M(D')\in S]
+$$
+
+Governança ética é mais ampla que conformidade legal. Leis e licenças aplicáveis devem ser verificadas segundo jurisdição, uso e data; não decorre autorização legal universal da disponibilidade de dados.
+
+<p align="right"><sub><a href="#wiki-top">↑ Voltar ao topo</a></sub></p>
+
+---
+
+### Reprodutibilidade e evidência independente
+
+Uma análise reprodutível registra identidades e restrições de acesso aos dados, transformações, ambiente, código, aleatorização, desenho avaliativo, resultados e limitações. Um checksum estabelece identidade de bytes, não validade científica. Uma semente fixa pode ajudar a reexecutar, mas não garante resultados idênticos em todas as plataformas numéricas. Diferencie repetição da execução de uma análise de replicação independente de uma descoberta científica com novas evidências. Quando dados não puderem ser compartilhados, documente a razão e ofereça via autorizada de validação em vez de alegar reprodutibilidade irrestrita.
+
+Por exemplo, em uma auditoria sintética, o grupo A tem 80 verdadeiros positivos entre 100 positivos reais e o grupo B tem 30 entre 50. As taxas de verdadeiros positivos são 0,8 e 0,6, diferença de 0,2. Isso isoladamente não determina equidade: incerteza, taxas de falsos positivos, seleção dos grupos, qualidade dos rótulos e consequências posteriores devem ser examinadas. Disparidade documentada é evidência para investigação, não prova automática de causa específica.
+
+<p align="right"><sub><a href="#wiki-top">↑ Voltar ao topo</a></sub></p>
+
+---
+
+### Artigos relacionados
+
+- [Método Científico e Desenho de Pesquisa](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/pt-BR/Research-Design-pt-BR)
+- [Validação e Avaliação de Modelos](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/pt-BR/Model-Validation-pt-BR)
+- [Aplicações Práticas](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/pt-BR/Practical-Applications-pt-BR)
+
+<p align="right"><sub><a href="#wiki-top">↑ Voltar ao topo</a></sub></p>
+
+---
+
+### Referências
+
+- Barocas, S.; Hardt, M.; Narayanan, A. (2023). *Fairness and Machine Learning: Limitations and Opportunities*. MIT Press. [Fonte](https://fairmlbook.org/)
+- Dwork, C.; Roth, A. (2014). *The Algorithmic Foundations of Differential Privacy*. [Fonte](https://doi.org/10.1561/0400000042)
+- The Turing Way Community. *The Turing Way: A handbook for reproducible, ethical and collaborative research*. Versão 1.2.3 (2025), versão arquivada: [DOI](https://doi.org/10.5281/zenodo.15213042). [Guia online](https://book.the-turing-way.org/reproducible-research/reproducible-research/) (acesso em 9 de dezembro de 2026).
+
+<p align="right"><sub><a href="#wiki-top">↑ Voltar ao topo</a></sub></p>

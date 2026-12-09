@@ -1,0 +1,71 @@
+<a id="wiki-top"></a>
+
+<div align="center">
+
+# Seleção de Métodos e Interpretação
+
+*Objetivos, pressupostos e decisões científicas*
+
+</div>
+
+---
+
+### Da pergunta ao modelo
+
+Um método se justifica pelo alvo, estrutura dos dados, hipóteses e custo dos erros. Uma pergunta descritiva pode exigir apenas uma distribuição ou um contraste entre grupos. Uma pergunta preditiva exige previsão ou regra de decisão avaliada em observações inéditas representativas. Uma pergunta causal exige estratégia de identificação antes da estimação. A mesma equação de regressão pode servir às três, mas interpretação e condições de validade diferem.
+
+| Problema | Abordagem candidata | Verificação crítica |
+|---|---|---|
+| Predição contínua | Regressão linear ou não linear | Escala, resíduos, generalização |
+| Desfecho binário | Modelo logístico ou classificador | Calibração, prevalência, custos decisórios |
+| Desfecho dependente do tempo | Modelo temporal ou de espaço de estados | Origem da previsão, sazonalidade, vazamento temporal |
+| Estrutura sem rótulos | Agrupamento ou redução dimensional | Representação, distância, estabilidade |
+| Efeito de intervenção | Desenho randomizado ou observacional justificado | Hipóteses de identificação |
+
+Comece com uma referência simples e aumente a complexidade apenas quando ela resolver uma limitação diagnosticada. Capacidade do modelo, interpretabilidade e latência são objetivos concorrentes; nenhum método domina sob todo processo gerador de dados.
+
+<p align="right"><sub><a href="#wiki-top">↑ Voltar ao topo</a></sub></p>
+
+---
+
+### Interpretação e raciocínio diagnóstico
+
+Um coeficiente descreve uma relação dependente do modelo sob sua parametrização. Em regressão linear aditiva, uma inclinação descreve uma diferença ajustada mantendo os demais preditores fixos; isso pode não descrever uma intervenção experimentalmente viável. Preditores correlacionados podem desestabilizar estimativas de coeficientes. Gráficos de resíduos podem revelar heterocedasticidade, padrões não lineares ou dependência; não encontrar padrão não prova que as hipóteses valem.
+
+A interpretação global resume o comportamento do modelo em uma população; a local explica uma previsão específica em relação a uma referência definida. A importância por permutação mede uma mudança de desempenho sob perturbação de uma entrada, não importância intrínseca ou causal. Atributos correlacionados podem compartilhar ou distorcer essa importância. A dependência parcial pode calcular a média das previsões em regiões com pouco suporte nos dados. Explique a distribuição de referência e avalie a estabilidade entre amostras válidas.
+
+Em uma regressão ajustada, o resíduo bruto é a resposta observada menos seu valor ajustado, eᵢ=yᵢ−ŷᵢ. Um resíduo não é o erro populacional não observado; outras definições de resíduo são úteis em modelos não gaussianos. Resíduos de treinamento não estimam, por si sós, o erro em novas observações.
+
+<p align="right"><sub><a href="#wiki-top">↑ Voltar ao topo</a></sub></p>
+
+---
+
+### Exemplo resolvido: custos decisórios
+
+Suponha que um falso positivo custe 2 unidades, um falso negativo custe 8 unidades e decisões corretas tenham custo zero. Seja p=P(Y=1|X=x) a probabilidade condicional verdadeira do evento, dada toda a informação decisória X=x. Com custos constantes, agir tem perda esperada condicional 2(1−p), enquanto não agir tem perda 8p. Agir é ótimo no sentido de Bayes quando p>0,2, com empate em 0,2, na ausência de outras restrições. Se p for um escore calibrado de modo que P(Y=1|p)=p, o limiar minimiza a perda esperada entre regras que usam apenas esse escore; a calibração agregada não garante otimalidade entre regras que usam todo X. Probabilidades estimadas, custos heterogêneos e restrições de capacidade podem alterar a política ótima. Avalie a política decisória independentemente.
+
+$$
+2(1-p)<8p\iff p>0.2
+$$
+
+<p align="right"><sub><a href="#wiki-top">↑ Voltar ao topo</a></sub></p>
+
+---
+
+### Artigos relacionados
+
+- [Método Científico e Desenho de Pesquisa](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/pt-BR/Research-Design-pt-BR)
+- [Aprendizado de Máquina](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/pt-BR/Machine-Learning-pt-BR)
+- [Validação e Avaliação de Modelos](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/pt-BR/Model-Validation-pt-BR)
+
+<p align="right"><sub><a href="#wiki-top">↑ Voltar ao topo</a></sub></p>
+
+---
+
+### Referências
+
+- James, G.; Witten, D.; Hastie, T.; Tibshirani, R.; Taylor, J. (2023). *An Introduction to Statistical Learning: with Applications in Python*. Springer. [Fonte](https://doi.org/10.1007/978-3-031-38747-0)
+- Hernán, M. A.; Robins, J. M. (2020). *Causal Inference: What If*. Chapman & Hall/CRC. [Fonte](https://miguelhernan.org/whatifbook)
+- Hyndman, R. J.; Athanasopoulos, G. (2021). *Forecasting: Principles and Practice*. 3rd ed. OTexts. [Fonte](https://otexts.com/fpp3/)
+
+<p align="right"><sub><a href="#wiki-top">↑ Voltar ao topo</a></sub></p>
