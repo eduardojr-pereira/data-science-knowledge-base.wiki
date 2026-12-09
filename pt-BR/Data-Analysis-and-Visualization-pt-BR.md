@@ -54,9 +54,9 @@ Um serviço hipotético registra 20 falhas em 100 operações no período A e 30
 
 ### Artigos relacionados
 
-- [Bancos de Dados Relacionais e NoSQL](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/pt-BR/Databases-pt-BR)
-- [Probabilidade e Inferência Estatística](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/pt-BR/Probability-and-Statistics-pt-BR)
-- [Validação e Avaliação de Modelos](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/pt-BR/Model-Validation-pt-BR)
+- [Bancos de Dados Relacionais e NoSQL](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Databases-pt-BR)
+- [Probabilidade e Inferência Estatística](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Probability-and-Statistics-pt-BR)
+- [Validação e Avaliação de Modelos](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Model-Validation-pt-BR)
 
 <p align="right"><sub><a href="#wiki-top">↑ Voltar ao topo</a></sub></p>
 

@@ -48,10 +48,10 @@ $$
 
 ### Artigos relacionados
 
-- [Fundamentos Matemáticos](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/pt-BR/Mathematical-Foundations-pt-BR)
-- [Seleção de Métodos e Interpretação](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/pt-BR/Method-Selection-pt-BR)
-- [Validação e Avaliação de Modelos](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/pt-BR/Model-Validation-pt-BR)
-- [Aprendizado Profundo](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/pt-BR/Deep-Learning-pt-BR)
+- [Fundamentos Matemáticos](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Mathematical-Foundations-pt-BR)
+- [Seleção de Métodos e Interpretação](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Method-Selection-pt-BR)
+- [Validação e Avaliação de Modelos](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Model-Validation-pt-BR)
+- [Aprendizado Profundo](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Deep-Learning-pt-BR)
 
 <p align="right"><sub><a href="#wiki-top">↑ Voltar ao topo</a></sub></p>
 

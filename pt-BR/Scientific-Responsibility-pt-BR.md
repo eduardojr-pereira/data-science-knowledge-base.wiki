@@ -46,9 +46,9 @@ Por exemplo, em uma auditoria sintética, o grupo A tem 80 verdadeiros positivos
 
 ### Artigos relacionados
 
-- [Método Científico e Desenho de Pesquisa](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/pt-BR/Research-Design-pt-BR)
-- [Validação e Avaliação de Modelos](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/pt-BR/Model-Validation-pt-BR)
-- [Aplicações Práticas](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/pt-BR/Practical-Applications-pt-BR)
+- [Método Científico e Desenho de Pesquisa](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Research-Design-pt-BR)
+- [Validação e Avaliação de Modelos](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Model-Validation-pt-BR)
+- [Aplicações Práticas](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Practical-Applications-pt-BR)
 
 <p align="right"><sub><a href="#wiki-top">↑ Voltar ao topo</a></sub></p>
 

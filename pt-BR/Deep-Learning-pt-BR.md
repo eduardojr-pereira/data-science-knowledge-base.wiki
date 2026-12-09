@@ -48,10 +48,10 @@ Para uma observação escalar sintética x=2, y=1, seja a previsão wx e a perda
 
 ### Artigos relacionados
 
-- [Fundamentos Matemáticos](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/pt-BR/Mathematical-Foundations-pt-BR)
-- [Validação e Avaliação de Modelos](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/pt-BR/Model-Validation-pt-BR)
-- [Visão Computacional](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/pt-BR/Computer-Vision-pt-BR)
-- [Processamento de Linguagem Natural](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/pt-BR/Natural-Language-Processing-pt-BR)
+- [Fundamentos Matemáticos](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Mathematical-Foundations-pt-BR)
+- [Validação e Avaliação de Modelos](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Model-Validation-pt-BR)
+- [Visão Computacional](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Computer-Vision-pt-BR)
+- [Processamento de Linguagem Natural](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Natural-Language-Processing-pt-BR)
 
 <p align="right"><sub><a href="#wiki-top">↑ Voltar ao topo</a></sub></p>
 

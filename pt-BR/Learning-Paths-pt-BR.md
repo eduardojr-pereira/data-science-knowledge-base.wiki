@@ -74,17 +74,17 @@ A responsabilidade científica é transversal, não unidade final opcional. Para
 
 ### Artigos relacionados
 
-- [Fundamentos Matemáticos](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/pt-BR/Mathematical-Foundations-pt-BR)
-- [Probabilidade e Inferência Estatística](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/pt-BR/Probability-and-Statistics-pt-BR)
-- [Fundamentos Computacionais e Programação](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/pt-BR/Computational-Foundations-pt-BR)
-- [Análise e Visualização de Dados](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/pt-BR/Data-Analysis-and-Visualization-pt-BR)
-- [Método Científico e Desenho de Pesquisa](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/pt-BR/Research-Design-pt-BR)
-- [Aprendizado de Máquina](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/pt-BR/Machine-Learning-pt-BR)
-- [Processamento de Linguagem Natural](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/pt-BR/Natural-Language-Processing-pt-BR)
-- [Visão Computacional](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/pt-BR/Computer-Vision-pt-BR)
-- [Sistemas de Recomendação](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/pt-BR/Recommender-Systems-pt-BR)
-- [Big Data e Processamento Distribuído](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/pt-BR/Distributed-Processing-pt-BR)
-- [Enciclopédia Conceitual](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/pt-BR/Concept-Encyclopedia-pt-BR)
+- [Fundamentos Matemáticos](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Mathematical-Foundations-pt-BR)
+- [Probabilidade e Inferência Estatística](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Probability-and-Statistics-pt-BR)
+- [Fundamentos Computacionais e Programação](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Computational-Foundations-pt-BR)
+- [Análise e Visualização de Dados](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Data-Analysis-and-Visualization-pt-BR)
+- [Método Científico e Desenho de Pesquisa](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Research-Design-pt-BR)
+- [Aprendizado de Máquina](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Machine-Learning-pt-BR)
+- [Processamento de Linguagem Natural](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Natural-Language-Processing-pt-BR)
+- [Visão Computacional](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Computer-Vision-pt-BR)
+- [Sistemas de Recomendação](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Recommender-Systems-pt-BR)
+- [Big Data e Processamento Distribuído](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Distributed-Processing-pt-BR)
+- [Enciclopédia Conceitual](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Concept-Encyclopedia-pt-BR)
 
 <p align="right"><sub><a href="#wiki-top">↑ Voltar ao topo</a></sub></p>
 

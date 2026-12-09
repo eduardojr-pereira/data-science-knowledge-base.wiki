@@ -42,9 +42,9 @@ A partição A tem soma 40 e contagem 2; a partição B tem soma 60 e contagem 6
 
 ### Artigos relacionados
 
-- [Fundamentos Computacionais e Programação](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/pt-BR/Computational-Foundations-pt-BR)
-- [Bancos de Dados Relacionais e NoSQL](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/pt-BR/Databases-pt-BR)
-- [Ética, Privacidade e Reprodutibilidade](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/pt-BR/Scientific-Responsibility-pt-BR)
+- [Fundamentos Computacionais e Programação](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Computational-Foundations-pt-BR)
+- [Bancos de Dados Relacionais e NoSQL](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Databases-pt-BR)
+- [Ética, Privacidade e Reprodutibilidade](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Scientific-Responsibility-pt-BR)
 
 <p align="right"><sub><a href="#wiki-top">↑ Voltar ao topo</a></sub></p>
 

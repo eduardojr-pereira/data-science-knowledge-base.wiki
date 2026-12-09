@@ -44,9 +44,9 @@ Em um experimento hipotético, 100 unidades são alocadas a cada grupo. Há 30 e
 
 ### Artigos relacionados
 
-- [Probabilidade e Inferência Estatística](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/pt-BR/Probability-and-Statistics-pt-BR)
-- [Seleção de Métodos e Interpretação](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/pt-BR/Method-Selection-pt-BR)
-- [Ética, Privacidade e Reprodutibilidade](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/pt-BR/Scientific-Responsibility-pt-BR)
+- [Probabilidade e Inferência Estatística](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Probability-and-Statistics-pt-BR)
+- [Seleção de Métodos e Interpretação](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Method-Selection-pt-BR)
+- [Ética, Privacidade e Reprodutibilidade](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Scientific-Responsibility-pt-BR)
 
 <p align="right"><sub><a href="#wiki-top">↑ Voltar ao topo</a></sub></p>
 

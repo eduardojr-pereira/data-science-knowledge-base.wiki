@@ -42,9 +42,9 @@ Um cliente tem dois pedidos de 40 e 60 unidades. O mesmo cliente tem três chama
 
 ### Artigos relacionados
 
-- [Fundamentos Computacionais e Programação](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/pt-BR/Computational-Foundations-pt-BR)
-- [Análise e Visualização de Dados](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/pt-BR/Data-Analysis-and-Visualization-pt-BR)
-- [Big Data e Processamento Distribuído](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/pt-BR/Distributed-Processing-pt-BR)
+- [Fundamentos Computacionais e Programação](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Computational-Foundations-pt-BR)
+- [Análise e Visualização de Dados](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Data-Analysis-and-Visualization-pt-BR)
+- [Big Data e Processamento Distribuído](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Distributed-Processing-pt-BR)
 
 <p align="right"><sub><a href="#wiki-top">↑ Voltar ao topo</a></sub></p>
 

@@ -48,9 +48,9 @@ $$
 
 ### Artigos relacionados
 
-- [Probabilidade e Inferência Estatística](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/pt-BR/Probability-and-Statistics-pt-BR)
-- [Aprendizado de Máquina](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/pt-BR/Machine-Learning-pt-BR)
-- [Aprendizado Profundo](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/pt-BR/Deep-Learning-pt-BR)
+- [Probabilidade e Inferência Estatística](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Probability-and-Statistics-pt-BR)
+- [Aprendizado de Máquina](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Machine-Learning-pt-BR)
+- [Aprendizado Profundo](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Deep-Learning-pt-BR)
 
 <p align="right"><sub><a href="#wiki-top">↑ Voltar ao topo</a></sub></p>
 
