@@ -8,7 +8,7 @@
 
 A recommender system selects and orders items for a user or context from a potentially large collection. It differs from ordinary classification because the decision typically concerns a list of competing alternatives, and relevant outcomes depend on exposure, context and preferences. Applications include books, products, educational materials and scientific literature.
 
-Let $U$ be a set of users, $I$ a set of items, $c$ a context and $s(u,i,c)$ a score. Given an eligible candidate set $C(u,c)\subseteq I$, a basic top-$K$ rule orders candidates by score and returns the first $K$. In practice, eligibility constraints, diversity, freshness and other objectives may change the ordering. A score is not necessarily a calibrated probability or a measure of causal benefit.
+Let $U$ be a set of users, $I$ a set of items, $c$ a context and $s(u,i,c)$ a score. Given an eligible candidate set $C(u,c)\subseteq I$, a basic top $K$ rule orders candidates by score and returns the first $K$. In practice, eligibility constraints, diversity, freshness and other objectives may change the ordering. A score is not necessarily a calibrated probability or a measure of causal benefit.
 
 <p align="right"><sub><a href="#wiki-top">↑ Back to top</a></sub></p>
 
@@ -46,7 +46,7 @@ Content-based filtering matches item attributes to a representation of a user or
 For two nonzero feature vectors $a,b$, cosine similarity is
 
 $$
-\operatorname{cos}(a,b)=\frac{a^\top b}{\|a\|_2\|b\|_2}.
+\cos(a,b)=\frac{a^\top b}{\|a\|_2\|b\|_2}.
 $$
 
 The value is undefined for a zero-norm vector. In content-based recommendation, vectors can represent item attributes; in collaborative filtering, they can represent interaction patterns. Sparse shared observations make similarity estimates unstable, and a raw similarity is not necessarily a probability.

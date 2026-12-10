@@ -23,7 +23,7 @@ $$
 An estimand is the target quantity; an estimator is a rule applied to sample data; an estimate is its realized value. Bias is the difference between the estimator's expectation and the target; variance describes its repeated-sampling dispersion. Under independent identically distributed observations with finite variance σ², the sample mean has variance σ²/n. Dependence or unequal sampling probabilities can invalidate that simple expression. The central limit theorem supports normal approximations under appropriate conditions, not the claim that the observations themselves are normally distributed.
 
 $$
-\operatorname{Var}(\bar X)=\frac{\sigma^2}{n}
+\mathrm{Var}(\bar X)=\frac{\sigma^2}{n}
 $$
 
 A confidence interval is produced by a procedure with a specified repeated-sampling coverage under its assumptions. A 95% frequentist interval is not a 95% posterior probability statement about a fixed parameter. A Bayesian credible interval has a posterior interpretation conditional on a model, prior and data. A p-value is a probability, under the null model, of a test statistic at least as extreme as observed; it is not the probability that the null is true. Effect sizes, uncertainty, multiplicity and practical relevance must accompany testing.

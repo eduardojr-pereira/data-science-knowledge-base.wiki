@@ -8,7 +8,7 @@
 
 Um sistema de recomendação seleciona e ordena itens para um usuário ou contexto a partir de uma coleção potencialmente extensa. Diferencia-se da classificação convencional porque a decisão geralmente envolve uma lista de alternativas concorrentes, e os resultados relevantes dependem de exposição, contexto e preferências. Aplicações incluem livros, produtos, materiais educacionais e literatura científica.
 
-Sejam $U$ um conjunto de usuários, $I$ um conjunto de itens, $c$ um contexto e $s(u,i,c)$ um escore. Dado um conjunto de candidatos elegíveis $C(u,c)\subseteq I$, uma regra top-$K$ básica ordena os candidatos pelo escore e retorna os primeiros $K$. Na prática, restrições de elegibilidade, diversidade, atualidade e outros objetivos podem alterar a ordenação. Um escore não é necessariamente uma probabilidade calibrada nem uma medida de benefício causal.
+Sejam $U$ um conjunto de usuários, $I$ um conjunto de itens, $c$ um contexto e $s(u,i,c)$ um escore. Dado um conjunto de candidatos elegíveis $C(u,c)\subseteq I$, uma regra top $K$ básica ordena os candidatos pelo escore e retorna os primeiros $K$. Na prática, restrições de elegibilidade, diversidade, atualidade e outros objetivos podem alterar a ordenação. Um escore não é necessariamente uma probabilidade calibrada nem uma medida de benefício causal.
 
 <p align="right"><sub><a href="#wiki-top">↑ Voltar ao topo</a></sub></p>
 
@@ -46,7 +46,7 @@ A filtragem baseada em conteúdo associa atributos dos itens a uma representaç�
 Para dois vetores de atributos não nulos $a,b$, a similaridade cosseno é
 
 $$
-\operatorname{cos}(a,b)=\frac{a^\top b}{\|a\|_2\|b\|_2}.
+\cos(a,b)=\frac{a^\top b}{\|a\|_2\|b\|_2}.
 $$
 
 O valor é indefinido para um vetor de norma zero. Na recomendação baseada em conteúdo, os vetores podem representar atributos de itens; na filtragem colaborativa, podem representar padrões de interação. Poucas observações compartilhadas tornam as estimativas de similaridade instáveis, e uma similaridade bruta não é necessariamente uma probabilidade.

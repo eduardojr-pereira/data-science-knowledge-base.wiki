@@ -11,7 +11,7 @@ A linguagem codifica significado por forma, contexto, composição e convençõe
 Uma representação bag-of-words conta tokens e ignora sua ordem. TF–IDF enfatiza termos frequentes em um documento, mas menos disseminados no corpus. Para um corpus de N documentos e termo t presente em df(t)>0 deles, uma frequência inversa de documentos simples é log(N/df(t)); variantes diferem em suavização e normalização. Ajuste vocabulário e estatísticas do corpus apenas em dados de treinamento apropriados. Representações lexicais esparsas são eficientes e interpretáveis; embeddings posicionam tokens ou documentos em um espaço contínuo aprendido, cuja distância reflete objetivos de treinamento.
 
 $$
-\operatorname{tfidf}(t,d)=\operatorname{tf}(t,d)\log\frac{N}{df(t)}
+\mathrm{tfidf}(t,d)=\mathrm{tf}(t,d)\log\frac{N}{df(t)}
 $$
 
 <p align="right"><sub><a href="#wiki-top">↑ Voltar ao topo</a></sub></p>

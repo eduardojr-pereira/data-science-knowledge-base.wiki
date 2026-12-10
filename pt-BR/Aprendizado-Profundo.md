@@ -23,7 +23,7 @@ A retropropagação aplica a regra da cadeia para calcular derivadas eficienteme
 A convolução compartilha filtros locais entre posições espaciais; a recorrência reutiliza uma transição de estado em entradas ordenadas. A atenção calcula uma combinação ponderada de valores usando escores derivados de consultas e chaves. A atenção por produto interno escalonado divide pela raiz quadrada da dimensão da chave dₖ e aplica softmax por linha. Sem informação posicional ou outra estrutura, a autoatenção isolada não codifica ordem sequencial. Máscaras podem restringir quais posições são visíveis.
 
 $$
-\operatorname{Attention}(Q,K,V)=\operatorname{softmax}\left(\frac{QK^T}{\sqrt{d_k}}\right)V
+\mathrm{Attention}(Q,K,V)=\mathrm{softmax}\left(\frac{QK^T}{\sqrt{d_k}}\right)V
 $$
 
 O aprendizado por transferência reutiliza representações aprendidas em uma tarefa ou distribuição de origem; o ajuste fino adapta parâmetros. A transferência negativa continua possível quando domínios diferem. Regularização, dropout, aumento de dados e parada antecipada alteram treinamento ou seleção do modelo; a parada antecipada exige sinal de validação distinto do teste final. Compare com referências mais simples e considere recursos computacionais e variabilidade entre treinamentos.

@@ -23,7 +23,7 @@ $$
 Um estimando é a quantidade-alvo; um estimador é uma regra aplicada aos dados amostrais; uma estimativa é o valor realizado. O viés é a diferença entre a esperança do estimador e o alvo; a variância descreve sua dispersão em amostragens repetidas. Sob observações independentes e identicamente distribuídas com variância finita σ², a média amostral tem variância σ²/n. Dependência ou probabilidades desiguais de seleção podem invalidar essa expressão simples. O teorema central do limite sustenta aproximações normais sob condições adequadas, não a afirmação de que as próprias observações têm distribuição normal.
 
 $$
-\operatorname{Var}(\bar X)=\frac{\sigma^2}{n}
+\mathrm{Var}(\bar X)=\frac{\sigma^2}{n}
 $$
 
 Um intervalo de confiança é produzido por um procedimento com cobertura especificada em amostragens repetidas, sob suas hipóteses. Um intervalo frequentista de 95% não é uma afirmação de probabilidade posterior de 95% sobre um parâmetro fixo. Um intervalo de credibilidade bayesiano tem interpretação posterior condicionada a modelo, priori e dados. Um valor-p é a probabilidade, sob o modelo nulo, de uma estatística de teste pelo menos tão extrema quanto a observada; não é a probabilidade de a hipótese nula ser verdadeira. Tamanhos de efeito, incerteza, multiplicidade e relevância prática devem acompanhar os testes.

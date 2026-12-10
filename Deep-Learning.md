@@ -23,7 +23,7 @@ Backpropagation applies the chain rule to compute derivatives efficiently throug
 Convolution shares local filters across spatial positions; recurrence reuses a state transition over ordered inputs. Attention computes a weighted combination of values using scores derived from queries and keys. Scaled dot-product attention divides by the square root of key dimension dₖ, then applies row-wise softmax. Without positional information or other structure, self-attention alone does not encode sequence order. Masks can restrict which positions are visible.
 
 $$
-\operatorname{Attention}(Q,K,V)=\operatorname{softmax}\left(\frac{QK^T}{\sqrt{d_k}}\right)V
+\mathrm{Attention}(Q,K,V)=\mathrm{softmax}\left(\frac{QK^T}{\sqrt{d_k}}\right)V
 $$
 
 Transfer learning reuses representations learned on a source task or distribution; fine-tuning adapts parameters. Negative transfer remains possible when domains differ. Regularization, dropout, data augmentation and early stopping alter training or model selection; early stopping requires a validation signal distinct from the final test. Compare with simpler baselines and account for computational resources and variability across training runs.

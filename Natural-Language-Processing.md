@@ -11,7 +11,7 @@ Language encodes meaning through form, context, composition and conventions. Tok
 A bag-of-words representation counts tokens and ignores their order. TF–IDF emphasizes terms that are frequent within a document but less widespread across a corpus. For a corpus of N documents and term t occurring in df(t)>0 of them, one simple inverse document frequency is log(N/df(t)); variants differ in smoothing and normalization. Fit the vocabulary and corpus statistics only on appropriate training data. Sparse lexical representations are efficient and interpretable; embeddings instead place tokens or documents in a learned continuous space where distance reflects training objectives.
 
 $$
-\operatorname{tfidf}(t,d)=\operatorname{tf}(t,d)\log\frac{N}{df(t)}
+\mathrm{tfidf}(t,d)=\mathrm{tf}(t,d)\log\frac{N}{df(t)}
 $$
 
 <p align="right"><sub><a href="#wiki-top">↑ Back to top</a></sub></p>
