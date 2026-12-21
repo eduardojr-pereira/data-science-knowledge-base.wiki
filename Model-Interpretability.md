@@ -1,0 +1,37 @@
+<a id="wiki-top"></a>
+
+<p align="right"><a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Interpretabilidade-de-Modelos">Português</a></p>
+
+*Which question does an explanation answer?*
+
+## Separate three questions
+
+A model estimates delivery delays from distance, route and departure time. An analyst may ask which features support performance across the network, why a particular trip received a high score or whether rescheduling it would help. The first question concerns global behavior, the second concerns one prediction and the third requires evidence about an intervention.
+
+## Measure reliance on a feature
+
+For a fixed model and a score where larger is better, compute the score on held-out data. Shuffle one column across observations, predict again and measure the drop. Repeat the shuffle $R$ times. For a loss, reverse the subtraction.
+
+$$
+I_j=s_0-\frac{1}{R}\sum_{r=1}^{R}s_{j,r}
+$$
+
+With a baseline score of 0.82 and shuffled scores of 0.76, 0.78 and 0.77, importance is 0.05 score units. The spread across shuffles measures randomness in this procedure conditional on the sample and fitted model. It omits uncertainty from sampling and training.
+
+## Test the explanation
+
+Route may reveal most of the distance. A small drop after permuting distance could reflect redundancy. Conversely, shuffling can create impossible trips. Compare grouped permutations and inspect realistic cases within routes. Report the metric and the population alongside the ranking.
+
+For a local additive explanation, identify the reference prediction and scale. Contributions expressed in log-odds cannot be added directly to a probability. Change the reference group and check which conclusions survive.
+
+## Related articles
+
+[Machine Learning](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Machine-Learning) · [Model Validation and Evaluation](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Model-Validation) · [Causal Inference and Econometrics](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Causal-Inference-and-Econometrics)
+
+**Practice notebook** · [17_interpretabilidade_reprodutibilidade.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/05_machine_learning/17_interpretabilidade_reprodutibilidade.ipynb)
+
+## References
+
+- scikit-learn. [Permutation feature importance](https://scikit-learn.org/stable/modules/permutation_importance.html)
+
+[↑ Back to top](#wiki-top)

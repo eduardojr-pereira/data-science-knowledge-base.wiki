@@ -1,10 +1,10 @@
 <a id="wiki-top"></a>
 
-<p align="right"><em>Incerteza, estimação e evidência</em></p>
+<p align="right"><a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Probability-and-Statistics">English</a></p>
 
----
+*Incerteza, estimação e evidência*
 
-### Modelos probabilísticos
+## Modelos probabilísticos
 
 A probabilidade descreve incerteza sob um modelo especificado. A probabilidade condicional muda a população de referência para eventos que satisfazem o condicionamento. Independência significa que a distribuição conjunta se fatoriza; covariância zero é uma condição mais fraca, exceto sob hipóteses distribucionais especiais. Uma variável aleatória associa resultados a valores numéricos; sua esperança é uma média ponderada pela distribuição e sua variância mede a dispersão em torno dessa esperança. Uma distribuição é um modelo de variabilidade, não uma garantia de representatividade da amostra observada.
 
@@ -14,11 +14,7 @@ $$
 P(A\mid B)=\frac{P(B\mid A)P(A)}{P(B)}
 $$
 
-<p align="right"><sub><a href="#wiki-top">↑ Voltar ao topo</a></sub></p>
-
----
-
-### Estimação e incerteza
+## Estimação e incerteza
 
 Um estimando é a quantidade-alvo; um estimador é uma regra aplicada aos dados amostrais; uma estimativa é o valor realizado. O viés é a diferença entre a esperança do estimador e o alvo; a variância descreve sua dispersão em amostragens repetidas. Sob observações independentes e identicamente distribuídas com variância finita σ², a média amostral tem variância σ²/n. Dependência ou probabilidades desiguais de seleção podem invalidar essa expressão simples. O teorema central do limite sustenta aproximações normais sob condições adequadas, não a afirmação de que as próprias observações têm distribuição normal.
 
@@ -28,30 +24,26 @@ $$
 
 Um intervalo de confiança é produzido por um procedimento com cobertura especificada em amostragens repetidas, sob suas hipóteses. Um intervalo frequentista de 95% não é uma afirmação de probabilidade posterior de 95% sobre um parâmetro fixo. Um intervalo de credibilidade bayesiano tem interpretação posterior condicionada a modelo, priori e dados. Um valor-p é a probabilidade, sob o modelo nulo, de uma estatística de teste pelo menos tão extrema quanto a observada; não é a probabilidade de a hipótese nula ser verdadeira. Tamanhos de efeito, incerteza, multiplicidade e relevância prática devem acompanhar os testes.
 
-<p align="right"><sub><a href="#wiki-top">↑ Voltar ao topo</a></sub></p>
-
----
-
-### Exemplo resolvido: taxas de base
+## Exemplo resolvido: taxas de base
 
 Em uma população hipotética de 10.000 pessoas, 100 têm uma condição. Um teste tem sensibilidade de 90% e especificidade de 95%. Em esperança há 90 verdadeiros positivos e 495 falsos positivos. O valor preditivo positivo é apenas 90/585≈15,38%. Trata-se de uma ilustração matemática, não de evidência sobre qualquer teste clínico. O resultado muda com a prevalência e o desempenho do teste; a transportabilidade entre populações e a amostragem devem ser justificadas.
 
-<p align="right"><sub><a href="#wiki-top">↑ Voltar ao topo</a></sub></p>
+## Atualize uma taxa incerta
 
----
+Em ensaios independentes com a mesma probabilidade de sucesso, uma distribuição a priori uniforme Beta(1, 1) e três sucessos em dez ensaios produzem uma distribuição a posteriori Beta(4, 8). Sua média é 4/12, contra a proporção observada de 3/10. Repita com uma priori Beta(2, 2). A média passa a 5/14. Comunicar essa sensibilidade ajuda a distinguir a evidência das observações das hipóteses da priori.
 
-### Artigos relacionados
+Continue em [Inferência Causal e Econometria](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Infer%C3%AAncia-Causal-e-Econometria).
+
+## Artigos relacionados
 
 - [Método Científico e Desenho de Pesquisa](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/M%C3%A9todo-Cient%C3%ADfico-e-Desenho-de-Pesquisa)
 - [Validação e Avaliação de Modelos](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Valida%C3%A7%C3%A3o-e-Avalia%C3%A7%C3%A3o-de-Modelos)
 - [Análise e Visualização de Dados](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/An%C3%A1lise-e-Visualiza%C3%A7%C3%A3o-de-Dados)
 
-<p align="right"><sub><a href="#wiki-top">↑ Voltar ao topo</a></sub></p>
+**Notebook para praticar** · [07_inferencia_e_intervalos_de_confianca.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/03_statistics/07_inferencia_e_intervalos_de_confianca.ipynb)
 
----
+## Referências
 
-### Referências
+- Diez, D. M.; Çetinkaya-Rundel, M.; Barr, C. D. (2019). *OpenIntro Statistics*. 4th ed. [openintro.org](https://www.openintro.org/book/os/)
 
-- Diez, D. M.; Çetinkaya-Rundel, M.; Barr, C. D. (2019). *OpenIntro Statistics*. 4th ed. [Fonte](https://www.openintro.org/book/os/)
-
-<p align="right"><sub><a href="#wiki-top">↑ Voltar ao topo</a></sub></p>
+[↑ Voltar ao topo](#wiki-top)

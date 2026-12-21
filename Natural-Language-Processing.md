@@ -1,10 +1,10 @@
 <a id="wiki-top"></a>
 
-<p align="right"><em>Text representation, sequence models and evaluation</em></p>
+<p align="right"><a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Processamento-de-Linguagem-Natural">Português</a></p>
 
----
+*Text representation, sequence models and evaluation*
 
-### Linguistic structure and representation
+## Linguistic structure and representation
 
 Language encodes meaning through form, context, composition and conventions. Tokenization maps text into units such as words, characters or subwords; normalization may discard distinctions in case, accents or punctuation. Such choices depend on the task and language. Stemming uses rules to reduce forms, whereas lemmatization targets a dictionary form conditioned on linguistic analysis. Neither guarantees semantic equivalence.
 
@@ -14,40 +14,32 @@ $$
 \mathrm{tfidf}(t,d)=\mathrm{tf}(t,d)\log\frac{N}{df(t)}
 $$
 
-<p align="right"><sub><a href="#wiki-top">↑ Back to top</a></sub></p>
-
----
-
-### Modeling and evaluation
+## Modeling and evaluation
 
 Classification assigns labels to documents or spans; sequence labeling assigns labels to positions; retrieval ranks relevant items; generation predicts sequences conditional on context. Language models estimate conditional token distributions. Recurrent architectures maintain state across positions; attention architectures weight interactions among positions. Contextual embeddings allow the same token to be represented differently in different sentences. Likelihood or fluency does not establish truth, semantic faithfulness or safe behavior.
 
 Evaluate by task: class-wise precision and recall for classification, span-level matching for extraction, ranked relevance for retrieval, and task-appropriate semantic and factual assessment for generation. Perplexity depends on tokenization and the evaluation distribution; comparisons across incompatible tokenizations may be misleading. Control near-duplicate documents, author and temporal overlap, language variation and annotation ambiguity. Report performance by relevant subgroups instead of relying only on an aggregate.
 
-<p align="right"><sub><a href="#wiki-top">↑ Back to top</a></sub></p>
-
----
-
-### Worked example: lexical evidence
+## Worked example: lexical evidence
 
 In a synthetic corpus of 10 documents, a term occurs in 2 documents and appears 3 times in one of them. Using raw count and natural logarithm, its TF–IDF weight in that document is 3 log(5)≈4.83. A term occurring in all 10 documents gets zero inverse document frequency under this unsmoothed definition. The result expresses a corpus-relative statistic, not semantic importance: negation, quotation and irony can reverse meaning without changing the count of a key term.
 
-<p align="right"><sub><a href="#wiki-top">↑ Back to top</a></sub></p>
+## Test a minimal pair
 
----
+Compare “the service was good” with “the service was never good”. The count of “good” stays fixed. A preprocessing rule that drops “never” can make the inputs identical. Inspect the tokens before comparing a lexical baseline with a contextual encoder. Keep paraphrases of the same review in the same split.
 
-### Related articles
+Continue with [Generative AI and Large Language Models](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Generative-AI-and-Large-Language-Models).
+
+## Related articles
 
 - [Machine Learning](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Machine-Learning)
 - [Deep Learning](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Deep-Learning)
 - [Model Validation and Evaluation](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Model-Validation)
 
-<p align="right"><sub><a href="#wiki-top">↑ Back to top</a></sub></p>
+**Practice notebook** · [12_transformers_atencao_bert.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/06_natural_language_processing/12_transformers_atencao_bert.ipynb)
 
----
+## References
 
-### References
+- Jurafsky, D.; Martin, J. H. *Speech and Language Processing*. 3rd ed., online draft of 19 August 2026 (accessed 9 December 2026). [web.stanford.edu](https://web.stanford.edu/~jurafsky/slp3/)
 
-- Jurafsky, D.; Martin, J. H. *Speech and Language Processing*. 3rd ed., online draft of 19 August 2026 (accessed 9 December 2026). [Source](https://web.stanford.edu/~jurafsky/slp3/)
-
-<p align="right"><sub><a href="#wiki-top">↑ Back to top</a></sub></p>
+[↑ Back to top](#wiki-top)

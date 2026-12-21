@@ -1,10 +1,10 @@
 <a id="wiki-top"></a>
 
-<p align="right"><em>Uncertainty, estimation and evidence</em></p>
+<p align="right"><a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Probabilidade-e-Infer%C3%AAncia-Estat%C3%ADstica">Português</a></p>
 
----
+*Uncertainty, estimation and evidence*
 
-### Probability models
+## Probability models
 
 Probability describes uncertainty under a specified model. Conditional probability changes the reference population to events satisfying the conditioning event. Independence means that the joint distribution factorizes; zero covariance is weaker except under special distributional assumptions. A random variable maps outcomes to numerical values; its expectation is a distribution-weighted mean and its variance measures dispersion around that expectation. A distribution is a model of variability, not a guarantee that the observed sample is representative.
 
@@ -14,11 +14,7 @@ $$
 P(A\mid B)=\frac{P(B\mid A)P(A)}{P(B)}
 $$
 
-<p align="right"><sub><a href="#wiki-top">↑ Back to top</a></sub></p>
-
----
-
-### Estimation and uncertainty
+## Estimation and uncertainty
 
 An estimand is the target quantity; an estimator is a rule applied to sample data; an estimate is its realized value. Bias is the difference between the estimator's expectation and the target; variance describes its repeated-sampling dispersion. Under independent identically distributed observations with finite variance σ², the sample mean has variance σ²/n. Dependence or unequal sampling probabilities can invalidate that simple expression. The central limit theorem supports normal approximations under appropriate conditions, not the claim that the observations themselves are normally distributed.
 
@@ -28,30 +24,26 @@ $$
 
 A confidence interval is produced by a procedure with a specified repeated-sampling coverage under its assumptions. A 95% frequentist interval is not a 95% posterior probability statement about a fixed parameter. A Bayesian credible interval has a posterior interpretation conditional on a model, prior and data. A p-value is a probability, under the null model, of a test statistic at least as extreme as observed; it is not the probability that the null is true. Effect sizes, uncertainty, multiplicity and practical relevance must accompany testing.
 
-<p align="right"><sub><a href="#wiki-top">↑ Back to top</a></sub></p>
-
----
-
-### Worked example: base rates
+## Worked example: base rates
 
 In a hypothetical population of 10,000 people, 100 have a condition. A test has 90% sensitivity and 95% specificity. In expectation there are 90 true positives and 495 false positives. The positive predictive value is only 90/585≈15.38%. This is a mathematical illustration, not evidence about any clinical test. The result changes with prevalence and test performance; population transport and sampling must be justified.
 
-<p align="right"><sub><a href="#wiki-top">↑ Back to top</a></sub></p>
+## Update an uncertain rate
 
----
+For independent trials with the same success probability, a uniform Beta(1, 1) prior and three successes in ten trials yield a Beta(4, 8) posterior. Its mean is 4/12, compared with the observed proportion of 3/10. Repeat with a Beta(2, 2) prior. The mean becomes 5/14. Reporting this sensitivity helps readers distinguish evidence supplied by observations from assumptions supplied by the prior.
 
-### Related articles
+Continue with [Causal Inference and Econometrics](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Causal-Inference-and-Econometrics).
+
+## Related articles
 
 - [Scientific Method and Research Design](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Research-Design)
 - [Model Validation and Evaluation](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Model-Validation)
 - [Data Analysis and Visualization](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Data-Analysis-and-Visualization)
 
-<p align="right"><sub><a href="#wiki-top">↑ Back to top</a></sub></p>
+**Practice notebook** · [07_inferencia_e_intervalos_de_confianca.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/03_statistics/07_inferencia_e_intervalos_de_confianca.ipynb)
 
----
+## References
 
-### References
+- Diez, D. M.; Çetinkaya-Rundel, M.; Barr, C. D. (2019). *OpenIntro Statistics*. 4th ed. [openintro.org](https://www.openintro.org/book/os/)
 
-- Diez, D. M.; Çetinkaya-Rundel, M.; Barr, C. D. (2019). *OpenIntro Statistics*. 4th ed. [Source](https://www.openintro.org/book/os/)
-
-<p align="right"><sub><a href="#wiki-top">↑ Back to top</a></sub></p>
+[↑ Back to top](#wiki-top)

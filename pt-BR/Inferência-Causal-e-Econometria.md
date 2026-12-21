@@ -1,0 +1,43 @@
+<a id="wiki-top"></a>
+
+<p align="right"><a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Causal-Inference-and-Econometrics">English</a></p>
+
+*O que teria acontecido sem o programa?*
+
+## Defina a comparação
+
+Uma cidade subsidia cursos de qualificação. O desfecho é a renda mensal seis meses depois, incluindo renda zero para quem não trabalha. Restringir a amostra a quem está empregado após o curso muda a população e pode introduzir viés de seleção se o curso afetar o emprego.
+
+Seja $D$ o indicador de participação. O efeito médio sobre os participantes compara a renda com o curso à renda que essas mesmas pessoas teriam recebido sem ele.
+
+$$
+\mathrm{ATT}=E[Y(1)-Y(0)\mid D=1]
+$$
+
+Observamos apenas um resultado por pessoa. A motivação pode afetar tanto a matrícula quanto a renda. Sua omissão pode correlacionar a participação com o erro da regressão, uma fonte de endogeneidade. Desenhe essas duas setas antes de escolher os controles. Ajustar pela colocação profissional posterior pode eliminar parte do efeito de interesse.
+
+## Uma comparação no tempo
+
+Em um painel fictício, a renda média dos mesmos participantes passa de 1.800 para 2.100 unidades monetárias. No grupo de comparação, passa de 2.000 para 2.150. Sob tendências paralelas na ausência do curso, a média contrafactual dos participantes é 1.950.
+
+$$
+\widehat{\mathrm{DiD}}=(2100-1800)-(2150-2000)=150
+$$
+
+A estimativa é 150 por mês. A abertura de uma fábrica apenas na cidade tratada no mesmo período poderia explicar toda a diferença. Examine tendências anteriores, antecipação, efeitos sobre o grupo de comparação e perdas de acompanhamento. Tendências anteriores semelhantes não comprovam a trajetória futura ausente.
+
+## Quando o desenho muda
+
+Efeitos fixos individuais absorvem diferenças estáveis. Efeitos de tempo absorvem choques comuns. A fábrica continua sendo um problema. Se os convites fossem sorteados, estime primeiro o efeito do convite. Usá-lo como instrumento para a frequência exige também relevância, exclusão e, para um efeito local entre quem adere por causa do convite, monotonicidade. Uma indicação de emprego junto com o convite ameaça a exclusão.
+
+## Artigos relacionados
+
+[Método Científico e Desenho de Pesquisa](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/M%C3%A9todo-Cient%C3%ADfico-e-Desenho-de-Pesquisa) · [Probabilidade e Inferência Estatística](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Probabilidade-e-Infer%C3%AAncia-Estat%C3%ADstica) · [Interpretabilidade de Modelos](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Interpretabilidade-de-Modelos)
+
+**Notebook para praticar** · [04_amostragem_e_experimentos.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/03_statistics/04_amostragem_e_experimentos.ipynb)
+
+## Referências
+
+- Cunningham, S. *Causal Inference: The Remix*. [Difference-in-Differences](https://mixtape.scunning.com/09-difference_in_differences) · [Instrumental Variables](https://mixtape.scunning.com/07-instrumental_variables)
+
+[↑ Voltar ao topo](#wiki-top)

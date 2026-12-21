@@ -1,28 +1,28 @@
 <a id="wiki-top"></a>
 
-<p align="right"><em>Preferences, representations and ranked decisions</em></p>
+<p align="right"><a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Sistemas-de-Recomenda%C3%A7%C3%A3o">Português</a></p>
 
----
+*Preferences, representations and ranked decisions*
 
-### Problem formulation
+[Problem formulation](#part-1) · [Feedback and representation](#part-2) · [Principal families of methods](#part-3) · [Similarity and latent factors](#part-4) · [Retrieval, ranking and evaluation](#part-5) · [Worked example: ranking books](#part-6) · [Scientific and practical limitations](#part-7) · [Measure exposure alongside relevance](#part-8) · [References](#part-9)
+
+<a id="part-1"></a>
+
+## Problem formulation
 
 A recommender system selects and orders items for a user or context from a potentially large collection. It differs from ordinary classification because the decision typically concerns a list of competing alternatives, and relevant outcomes depend on exposure, context and preferences. Applications include books, products, educational materials and scientific literature.
 
 Let $U$ be a set of users, $I$ a set of items, $c$ a context and $s(u,i,c)$ a score. Given an eligible candidate set $C(u,c)\subseteq I$, a basic top $K$ rule orders candidates by score and returns the first $K$. In practice, eligibility constraints, diversity, freshness and other objectives may change the ordering. A score is not necessarily a calibrated probability or a measure of causal benefit.
 
-<p align="right"><sub><a href="#wiki-top">↑ Back to top</a></sub></p>
+<a id="part-2"></a>
 
----
-
-### Feedback and representation
+## Feedback and representation
 
 Explicit feedback includes ratings and stated preferences. Implicit feedback includes clicks, reading time, purchases and other observed interactions. An absent interaction is usually not evidence of dislike: the user may never have seen the item. Exposure and position therefore influence the data used to learn preferences. The user–item matrix is often sparse, and a learning objective should distinguish missing observations from measured negative responses.
 
-<p align="right"><sub><a href="#wiki-top">↑ Back to top</a></sub></p>
+<a id="part-3"></a>
 
----
-
-### Principal families of methods
+## Principal families of methods
 
 | Family | Main signal | Main limitation |
 |---|---|---|
@@ -37,11 +37,9 @@ These categories overlap. A neural model can be collaborative, content-based or 
 
 Content-based filtering matches item attributes to a representation of a user or context. Collaborative filtering uses patterns of interactions across users and items, so that preferences inferred from other interactions can inform a ranking even without explicit item attributes. The distinction is about the information used, not a particular similarity function or model architecture.
 
-<p align="right"><sub><a href="#wiki-top">↑ Back to top</a></sub></p>
+<a id="part-4"></a>
 
----
-
-### Similarity and latent factors
+## Similarity and latent factors
 
 For two nonzero feature vectors $a,b$, cosine similarity is
 
@@ -65,11 +63,9 @@ $$
 
 Here $\lambda\geq0$ controls the penalty. The intercept is not penalized in this formulation. This objective fits observed numerical ratings; implicit feedback and ranking often require different objectives. Latent coordinates need not correspond to named human preferences (Koren, Bell and Volinsky, 2009).
 
-<p align="right"><sub><a href="#wiki-top">↑ Back to top</a></sub></p>
+<a id="part-5"></a>
 
----
-
-### Retrieval, ranking and evaluation
+## Retrieval, ranking and evaluation
 
 At scale, retrieving a manageable candidate set and then ranking it is a common design. Candidate retrieval limits what a ranker can recover: if a relevant item is omitted, re-ranking cannot make it appear. Evaluation should specify the candidate universe, eligibility filters, feedback definition, time horizon, and whether negatives are sampled. Results obtained from different candidate pools may not be directly comparable.
 
@@ -88,31 +84,35 @@ $$
 
 where $IDCG@K$ is the gain of the ideal ordering under the same relevance judgments. A zero ideal gain requires a reporting convention. NDCG depends on the gain and discount choices; it is not a complete measure of user welfare.
 
-<p align="right"><sub><a href="#wiki-top">↑ Back to top</a></sub></p>
+<a id="part-6"></a>
 
----
-
-### Worked example: ranking books
+## Worked example: ranking books
 
 Consider an illustrative list of three recommendations $(A,B,C)$ and a judged relevant set $G=\{A,C,D\}$. Then precision and recall at three are both $2/3$. With binary gains, the ranking has $DCG@3=1+0+1/2=1.5$. The ideal ordering has $IDCG@3=1+1/\log_2(3)+1/2\approx2.13093$, so $NDCG@3\approx0.704$. If the order changes to $(A,C,B)$, precision and recall remain unchanged but NDCG rises to approximately $0.765$ because the second relevant item moves from third to second position. All labels are synthetic and fully specified for teaching; real logs rarely provide complete relevance judgments.
 
-<p align="right"><sub><a href="#wiki-top">↑ Back to top</a></sub></p>
+<a id="part-7"></a>
 
----
-
-### Scientific and practical limitations
+## Scientific and practical limitations
 
 Cold start arises when new users or items have insufficient interaction history. Content attributes, explicit preferences and carefully selected non-personalized baselines can help, but may introduce other biases. Historical popularity can reinforce existing exposure; optimizing short-term clicks can conflict with long-term usefulness, novelty or diversity. Coverage measures catalog representation, diversity measures dissimilarity within or across lists (depending on definition), and novelty measures unfamiliarity under a declared reference. These measures should be reported with their exact definitions and trade-offs.
 
 Offline evaluation is a test of performance under a specified observational protocol, not a causal estimate of the effect of showing recommendations. Time-ordered splits can reduce look-ahead leakage, but do not remove exposure bias. Online randomized experiments may estimate causal effects under their design assumptions and appropriate safeguards. See [Model Validation and Evaluation](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Model-Validation) for general selection and leakage principles. Privacy, explainability and stakeholder effects remain separate dimensions of evaluation (Ricci, Rokach and Shapira, 2022).
 
-<p align="right"><sub><a href="#wiki-top">↑ Back to top</a></sub></p>
+<a id="part-8"></a>
 
----
+## Measure exposure alongside relevance
 
-### References
+Two systems can achieve similar ranking scores while exposing very different catalogs. If ten users each receive five items and only eight distinct items appear from 100 eligible titles, catalog coverage is 8%. Compare this with popularity concentration. Unexposed titles have fewer opportunities to receive feedback, which can reinforce their exclusion in later training rounds.
+
+Continue with [Model Validation and Evaluation](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Model-Validation).
+
+**Practice notebook** · [12_metricas_ranking.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/09_recommender_systems/12_metricas_ranking.ipynb)
+
+<a id="part-9"></a>
+
+## References
 
 - Ricci, Rokach and Shapira (eds.) (2022). *Recommender Systems Handbook*. [DOI](https://doi.org/10.1007/978-1-0716-2197-4).
 - Koren, Bell and Volinsky (2009). Matrix factorization techniques for recommender systems. *Computer*, 42(8), 30–37. [DOI](https://doi.org/10.1109/MC.2009.263).
 
-<p align="right"><sub><a href="#wiki-top">↑ Back to top</a></sub></p>
+[↑ Back to top](#wiki-top)

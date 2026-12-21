@@ -1,20 +1,16 @@
 <a id="wiki-top"></a>
 
-<p align="right"><em>Perguntas, amostragem, identificação e efeitos causais</em></p>
+<p align="right"><a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Research-Design">English</a></p>
 
----
+*Perguntas, amostragem, identificação e efeitos causais*
 
-### Perguntas e populações de estudo
+## Perguntas e populações de estudo
 
 Uma pergunta científica especifica fenômeno, população, desfecho, comparação e período. Perguntas descritivas, preditivas e causais diferem nas afirmações que seus desenhos sustentam. Formule uma hipótese que possa ser contrariada por observações; documente separadamente decisões tomadas após examinar os desfechos e aquelas tomadas previamente. A exploração gera hipóteses; a confirmação exige evidência que não tenha sido consumida pelo mesmo processo de seleção.
 
 Defina a base amostral (a lista ou mecanismo operacional pelo qual unidades elegíveis da população podem ser selecionadas), os critérios de inclusão, a unidade de observação e a unidade de análise. A amostragem probabilística permite inferência baseada no desenho quando as probabilidades de inclusão e o desenho são respeitados. A amostragem por conveniência pode introduzir viés de seleção; aumentar seu tamanho reduz parte da variação aleatória, mas não corrige subcobertura sistemática. Desenhos estratificados, por conglomerados e com medidas repetidas exigem estimadores e métodos de incerteza adequados à dependência e aos pesos. A amostragem aleatória favorece a generalização populacional; a alocação aleatória de tratamento favorece a comparabilidade causal. Não são intercambiáveis.
 
-<p align="right"><sub><a href="#wiki-top">↑ Voltar ao topo</a></sub></p>
-
----
-
-### Identificação causal
+## Identificação causal
 
 Sejam Y(1) e Y(0) os desfechos potenciais para uma intervenção bem definida e seu comparador. O efeito médio do tratamento é a diferença esperada entre eles. Para uma unidade, observa-se apenas o desfecho sob a intervenção realizada. Sob consistência, permutabilidade (exchangeability) e positividade, um contraste observacional ajustado por covariáveis pré-tratamento adequadas pode identificar o efeito. Essas hipóteses são científicas e não podem ser estabelecidas apenas pela acurácia preditiva. Interferência entre unidades exige extensão explícita da definição de tratamento e das hipóteses.
 
@@ -24,31 +20,27 @@ $$
 
 Um confundidor é uma causa comum do tratamento e do desfecho em um modelo causal. Um colisor é um efeito comum de duas variáveis em um caminho causal; condicionar a ele pode abrir um caminho antes bloqueado e induzir associação. Um mediador está em um caminho causal entre tratamento e desfecho; ajustar por ele pode mudar o efeito-alvo. Um diagrama causal ajuda a explicitar essas hipóteses. A randomização elimina diferenças sistemáticas de alocação em esperança, mas não garante grupos realizados idênticos, adesão, acompanhamento completo ou validade externa.
 
-<p align="right"><sub><a href="#wiki-top">↑ Voltar ao topo</a></sub></p>
-
----
-
-### Exemplo resolvido: comparação randomizada
+## Exemplo resolvido: comparação randomizada
 
 Em um experimento hipotético, 100 unidades são alocadas a cada grupo. Há 30 eventos no grupo da intervenção e 20 no comparador. A diferença de riscos estimada é 0,10 (10 pontos percentuais); a razão de riscos é 1,5. Com desfechos de Bernoulli independentes, o erro padrão aproximado calculado sem combinar as estimativas de variância dos grupos (variâncias não combinadas) da diferença de riscos é √(0,30×0,70/100+0,20×0,80/100)≈0,061. Um intervalo aproximado de 95% é de −0,019 a 0,219. A estimativa isolada não estabelece a direção do efeito com alta confiança; desfechos ausentes, agrupamentos ou desvios de protocolo podem mudar a análise. O exemplo é sintético.
 
-<p align="right"><sub><a href="#wiki-top">↑ Voltar ao topo</a></sub></p>
+## Planeje um teste A/B antes de olhar os resultados
 
----
+Sorteie a versão por usuário e mantenha a atribuição nas visitas seguintes. Defina a conversão em sete dias como desfecho principal e escolha o efeito mínimo que justificaria uma decisão. Passar de 10% para 12% significa dois pontos percentuais ou 20% em termos relativos. Planeje o tamanho da amostra com a taxa inicial, o efeito alvo, o nível de significância e o poder desejado. Defina a regra de parada e garanta a janela completa aos dois grupos. Analise pela atribuição original, incluindo quem nunca abriu a tela nova.
 
-### Artigos relacionados
+Continue em [Inferência Causal e Econometria](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Infer%C3%AAncia-Causal-e-Econometria).
+
+## Artigos relacionados
 
 - [Probabilidade e Inferência Estatística](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Probabilidade-e-Infer%C3%AAncia-Estat%C3%ADstica)
 - [Seleção de Métodos e Interpretação](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Sele%C3%A7%C3%A3o-de-M%C3%A9todos-e-Interpreta%C3%A7%C3%A3o)
 - [Ética, Privacidade e Reprodutibilidade](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/%C3%89tica%2C-Privacidade-e-Reprodutibilidade)
 
-<p align="right"><sub><a href="#wiki-top">↑ Voltar ao topo</a></sub></p>
+**Notebook para praticar** · [04_amostragem_e_experimentos.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/03_statistics/04_amostragem_e_experimentos.ipynb)
 
----
+## Referências
 
-### Referências
+- Hernán, M. A.; Robins, J. M. (2020). *Causal Inference: What If*. Chapman & Hall/CRC. [miguelhernan.org](https://miguelhernan.org/whatifbook)
+- Diez, D. M.; Çetinkaya-Rundel, M.; Barr, C. D. (2019). *OpenIntro Statistics*. 4th ed. [openintro.org](https://www.openintro.org/book/os/)
 
-- Hernán, M. A.; Robins, J. M. (2020). *Causal Inference: What If*. Chapman & Hall/CRC. [Fonte](https://miguelhernan.org/whatifbook)
-- Diez, D. M.; Çetinkaya-Rundel, M.; Barr, C. D. (2019). *OpenIntro Statistics*. 4th ed. [Fonte](https://www.openintro.org/book/os/)
-
-<p align="right"><sub><a href="#wiki-top">↑ Voltar ao topo</a></sub></p>
+[↑ Voltar ao topo](#wiki-top)

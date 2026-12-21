@@ -1,53 +1,55 @@
-**EN** | [PT](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/In%C3%ADcio)
+<p align="right"><a href="https://eduardojr-pereira.github.io/data-science-portfolio/"><img align="left" src="https://raw.githubusercontent.com/eduardojr-pereira/design-system/main/assets/logos/logo_initials.png" height="32" alt="EP"></a><strong>EN</strong> | <a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/In%C3%ADcio">PT</a></p>
+<br clear="all">
 
 ---
 
-**Contents**
+<p align="center"><strong>Data Science Knowledge Base</strong></p>
 
-[Home](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Home)
+<table>
+<tr>
+<td align="center" width="33%"><a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Home"><img src="https://api.iconify.design/octicon/home-24.svg?color=%23778291" width="24" height="24" alt=""><br><small>Home</small></a></td>
+<td align="center" width="33%"><a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Learning-Paths"><img src="https://api.iconify.design/octicon/milestone-24.svg?color=%23778291" width="24" height="24" alt=""><br><small>Paths</small></a></td>
+<td align="center" width="33%"><a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Concept-Encyclopedia"><img src="https://api.iconify.design/octicon/book-24.svg?color=%23778291" width="24" height="24" alt=""><br><small>Index</small></a></td>
+</tr>
+</table>
 
-**Foundations**
+---
 
-- [Mathematical Foundations](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Mathematical-Foundations)
-- [Probability and Statistical Inference](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Probability-and-Statistics)
-- [Computational Foundations and Programming](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Computational-Foundations)
+<img src="https://api.iconify.design/octicon/code-16.svg?color=%23778291" width="16" height="16" alt=""> **Foundations**
 
-**Scientific Methodology**
+- [Mathematics](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Mathematical-Foundations)
+- [Probability and Statistics](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Probability-and-Statistics)
+- [Computing](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Computational-Foundations)
 
-- [Scientific Method and Research Design](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Research-Design)
+<img src="https://api.iconify.design/octicon/beaker-16.svg?color=%23778291" width="16" height="16" alt=""> **Scientific Methodology**
 
-**Data Science Methodology**
-
+- [Research Design](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Research-Design)
 - [Data Analysis and Visualization](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Data-Analysis-and-Visualization)
-- [Method Selection and Interpretation](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Method-Selection)
-- [Model Validation and Evaluation](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Model-Validation)
+- [Method Selection](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Method-Selection)
+- [Model Validation](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Model-Validation)
+- [Causal Inference](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Causal-Inference-and-Econometrics)
+- [Interpretability](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Model-Interpretability)
 
-**Knowledge Domains**
+<img src="https://api.iconify.design/octicon/stack-16.svg?color=%23778291" width="16" height="16" alt=""> **Specialized Domains**
 
-- [Relational and NoSQL Databases](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Databases)
+- [Databases](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Databases)
+- [Data Engineering](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Data-Engineering-and-Quality)
+- [Distributed Processing](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Distributed-Processing)
+- [Time Series](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Time-Series-and-Forecasting)
 - [Machine Learning](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Machine-Learning)
-- [Natural Language Processing](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Natural-Language-Processing)
 - [Deep Learning](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Deep-Learning)
+- [Natural Language Processing](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Natural-Language-Processing)
+- [Generative AI](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Generative-AI-and-Large-Language-Models)
 - [Computer Vision](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Computer-Vision)
 - [Recommender Systems](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Recommender-Systems)
-- [Big Data and Distributed Processing](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Distributed-Processing)
 
-**Scientific Responsibility**
-
-- [Ethics, Privacy and Reproducibility](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Scientific-Responsibility)
-
-**Learning Paths**
-
-- [Learning Paths](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Learning-Paths)
-
-**Concept Encyclopedia**
-
-- [Concept Encyclopedia](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Concept-Encyclopedia)
-
-**Practical Applications**
+<img src="https://api.iconify.design/octicon/shield-check-16.svg?color=%23778291" width="16" height="16" alt=""> **Applied Science**
 
 - [Practical Applications](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Practical-Applications)
+- [MLOps](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Machine-Learning-Operations)
+- [Ethics, Privacy and Reproducibility](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Scientific-Responsibility)
 
 ---
 
-[Knowledge Base](https://github.com/eduardojr-pereira/data-science-knowledge-base/) · [Portfolio](https://eduardojr-pereira.github.io/data-science-portfolio/)
+<img src="https://api.iconify.design/octicon/repo-16.svg?color=%23778291" width="16" height="16" alt=""> [Repository](https://github.com/eduardojr-pereira/data-science-knowledge-base)<br>
+<img src="https://api.iconify.design/octicon/link-external-16.svg?color=%23778291" width="16" height="16" alt=""> [Portfolio](https://eduardojr-pereira.github.io/data-science-portfolio/)

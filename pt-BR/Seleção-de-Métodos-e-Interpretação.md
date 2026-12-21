@@ -1,10 +1,10 @@
 <a id="wiki-top"></a>
 
-<p align="right"><em>Objetivos, pressupostos e decisões científicas</em></p>
+<p align="right"><a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Method-Selection">English</a></p>
 
----
+*Objetivos, pressupostos e decisões científicas*
 
-### Da pergunta ao modelo
+## Da pergunta ao modelo
 
 Um método se justifica pelo alvo, estrutura dos dados, hipóteses e custo dos erros. Uma pergunta descritiva pode exigir apenas uma distribuição ou um contraste entre grupos. Uma pergunta preditiva exige previsão ou regra de decisão avaliada em observações inéditas representativas. Uma pergunta causal exige estratégia de identificação antes da estimação. A mesma equação de regressão pode servir às três, mas interpretação e condições de validade diferem.
 
@@ -18,11 +18,7 @@ Um método se justifica pelo alvo, estrutura dos dados, hipóteses e custo dos e
 
 Comece com uma referência simples e aumente a complexidade apenas quando ela resolver uma limitação diagnosticada. Capacidade do modelo, interpretabilidade e latência são objetivos concorrentes; nenhum método domina sob todo processo gerador de dados.
 
-<p align="right"><sub><a href="#wiki-top">↑ Voltar ao topo</a></sub></p>
-
----
-
-### Interpretação e raciocínio diagnóstico
+## Interpretação e raciocínio diagnóstico
 
 Um coeficiente descreve uma relação dependente do modelo sob sua parametrização. Em regressão linear aditiva, uma inclinação descreve uma diferença ajustada mantendo os demais preditores fixos; isso pode não descrever uma intervenção experimentalmente viável. Preditores correlacionados podem desestabilizar estimativas de coeficientes. Gráficos de resíduos podem revelar heterocedasticidade, padrões não lineares ou dependência; não encontrar padrão não prova que as hipóteses valem.
 
@@ -30,11 +26,7 @@ A interpretação global resume o comportamento do modelo em uma população; a 
 
 Em uma regressão ajustada, o resíduo bruto é a resposta observada menos seu valor ajustado, eᵢ=yᵢ−ŷᵢ. Um resíduo não é o erro populacional não observado; outras definições de resíduo são úteis em modelos não gaussianos. Resíduos de treinamento não estimam, por si sós, o erro em novas observações.
 
-<p align="right"><sub><a href="#wiki-top">↑ Voltar ao topo</a></sub></p>
-
----
-
-### Exemplo resolvido: custos decisórios
+## Exemplo resolvido: custos decisórios
 
 Suponha que um falso positivo custe 2 unidades, um falso negativo custe 8 unidades e decisões corretas tenham custo zero. Seja p=P(Y=1|X=x) a probabilidade condicional verdadeira do evento, dada toda a informação decisória X=x. Com custos constantes, agir tem perda esperada condicional 2(1−p), enquanto não agir tem perda 8p. Agir é ótimo no sentido de Bayes quando p>0,2, com empate em 0,2, na ausência de outras restrições. Se p for um escore calibrado de modo que P(Y=1|p)=p, o limiar minimiza a perda esperada entre regras que usam apenas esse escore; a calibração agregada não garante otimalidade entre regras que usam todo X. Probabilidades estimadas, custos heterogêneos e restrições de capacidade podem alterar a política ótima. Avalie a política decisória independentemente.
 
@@ -42,24 +34,24 @@ $$
 2(1-p)<8p\iff p>0.2
 $$
 
-<p align="right"><sub><a href="#wiki-top">↑ Voltar ao topo</a></sub></p>
+## Escolha a unidade de avaliação
 
----
+Para estimar demanda por loja, escolha a divisão antes do algoritmo. Para prever o próximo mês nas lojas existentes, reserve meses futuros. Para prever uma loja nova, separe lojas inteiras. Para inaugurações no ano seguinte, combine as duas restrições. Um modelo pode passar no primeiro teste memorizando efeitos das lojas e falhar nos outros dois.
 
-### Artigos relacionados
+Continue em [Interpretabilidade de Modelos](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Interpretabilidade-de-Modelos).
+
+## Artigos relacionados
 
 - [Método Científico e Desenho de Pesquisa](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/M%C3%A9todo-Cient%C3%ADfico-e-Desenho-de-Pesquisa)
 - [Aprendizado de Máquina](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Aprendizado-de-M%C3%A1quina)
 - [Validação e Avaliação de Modelos](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Valida%C3%A7%C3%A3o-e-Avalia%C3%A7%C3%A3o-de-Modelos)
 
-<p align="right"><sub><a href="#wiki-top">↑ Voltar ao topo</a></sub></p>
+**Notebook para praticar** · [01_fundamentos_ml.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/05_machine_learning/01_fundamentos_ml.ipynb)
 
----
+## Referências
 
-### Referências
+- James, G.; Witten, D.; Hastie, T.; Tibshirani, R.; Taylor, J. (2023). *An Introduction to Statistical Learning: with Applications in Python*. Springer. [DOI](https://doi.org/10.1007/978-3-031-38747-0)
+- Hernán, M. A.; Robins, J. M. (2020). *Causal Inference: What If*. Chapman & Hall/CRC. [miguelhernan.org](https://miguelhernan.org/whatifbook)
+- Hyndman, R. J.; Athanasopoulos, G. (2021). *Forecasting: Principles and Practice*. 3rd ed. OTexts. [otexts.com](https://otexts.com/fpp3/)
 
-- James, G.; Witten, D.; Hastie, T.; Tibshirani, R.; Taylor, J. (2023). *An Introduction to Statistical Learning: with Applications in Python*. Springer. [Fonte](https://doi.org/10.1007/978-3-031-38747-0)
-- Hernán, M. A.; Robins, J. M. (2020). *Causal Inference: What If*. Chapman & Hall/CRC. [Fonte](https://miguelhernan.org/whatifbook)
-- Hyndman, R. J.; Athanasopoulos, G. (2021). *Forecasting: Principles and Practice*. 3rd ed. OTexts. [Fonte](https://otexts.com/fpp3/)
-
-<p align="right"><sub><a href="#wiki-top">↑ Voltar ao topo</a></sub></p>
+[↑ Voltar ao topo](#wiki-top)

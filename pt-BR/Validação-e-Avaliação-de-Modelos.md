@@ -1,10 +1,14 @@
 <a id="wiki-top"></a>
 
-<p align="right"><em>Generalização, seleção e avaliação científica</em></p>
+<p align="right"><a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Model-Validation">English</a></p>
 
----
+*Generalização, seleção e avaliação científica*
 
-### Finalidade e população-alvo
+[Finalidade e população-alvo](#part-1) · [Particionamento e vazamento de dados](#part-2) · [Validação cruzada e seleção](#part-3) · [Métricas e limiares de decisão](#part-4) · [Exemplo resolvido: triagem com classes desbalanceadas](#part-5) · [Incerteza, mudança de distribuição e comunicação](#part-6) · [Leia uma tabela de calibração](#part-7) · [Referências](#part-8)
+
+<a id="part-1"></a>
+
+## Finalidade e população-alvo
 
 Um modelo preditivo é útil na medida em que seu desempenho se transfere às situações para as quais foi concebido. Validação é o processo de estimar essa transferência com evidências não utilizadas no ajuste ou na seleção. A avaliação é mais abrangente: define população-alvo, perdas, limiares de decisão, incerteza e consequências práticas do uso do modelo.
 
@@ -16,11 +20,9 @@ $$
 
 Uma amostra de teste independente e representativa de tamanho $n$ estima esse risco por $\widehat R(f)=n^{-1}\sum_{i=1}^n L(y_i,f(x_i))$. A estimativa é condicional à regra ajustada e ao desenho amostral; um conjunto de teste de outra população não demonstra generalização à população pretendida.
 
-<p align="right"><sub><a href="#wiki-top">↑ Voltar ao topo</a></sub></p>
+<a id="part-2"></a>
 
----
-
-### Particionamento e vazamento de dados
+## Particionamento e vazamento de dados
 
 A unidade de independência é determinada pelo problema científico, e não pelo número de linhas. Medidas repetidas de pacientes, domicílios, transações da mesma conta e janelas temporais sobrepostas podem apresentar dependência. Se a aplicação pretende prever observações futuras, o treinamento deve anteceder temporalmente a avaliação. Se pretende prever novos pacientes, medidas de um mesmo paciente não devem aparecer nos dois lados da divisão.
 
@@ -34,11 +36,9 @@ A unidade de independência é determinada pelo problema científico, e não pel
 
 O vazamento de dados (data leakage) ocorre quando informações indisponíveis no momento da predição ou reservadas para avaliação influenciam o ajuste ou a seleção do modelo. Ajustar imputação, normalização, seleção de atributos, sobreamostragem ou codificação pelo alvo antes do particionamento pode provocar vazamento. Cada transformação aprendida deve ser ajustada na partição de treinamento correspondente e aplicada à partição de validação sem novo ajuste. Operações determinísticas podem anteceder a divisão somente se suas entradas não transmitirem informação indevida.
 
-<p align="right"><sub><a href="#wiki-top">↑ Voltar ao topo</a></sub></p>
+<a id="part-3"></a>
 
----
-
-### Validação cruzada e seleção
+## Validação cruzada e seleção
 
 Na validação cruzada com $K$ partições, dividem-se os dados em subconjuntos disjuntos $I_1,\ldots,I_K$. Ajusta-se uma regra $f^{(-k)}$ sem a partição $k$ e avalia-se nessa partição. Uma estimativa ponderada pelo número de observações é
 
@@ -52,11 +52,9 @@ Selecionar o menor erro de validação entre muitas configurações pode provoca
 
 A reamostragem constrói amostras ou partições repetidas dos dados observados para estudar um procedimento. A validação cruzada usa subconjuntos reservados para estimar desempenho preditivo, enquanto o bootstrap não paramétrico usual sorteia observações com reposição para aproximar a variabilidade amostral sob hipóteses adequadas. Nenhum deles substitui uma amostra externa de outra população-alvo.
 
-<p align="right"><sub><a href="#wiki-top">↑ Voltar ao topo</a></sub></p>
+<a id="part-4"></a>
 
----
-
-### Métricas e limiares de decisão
+## Métricas e limiares de decisão
 
 Em regressão, o erro absoluto está nas unidades do alvo; o erro quadrático atribui maior peso a grandes desvios. Em classificação, a matriz de confusão depende do limiar. Com verdadeiros positivos $TP$, falsos positivos $FP$, falsos negativos $FN$ e verdadeiros negativos $TN$,
 
@@ -66,11 +64,9 @@ $$
 
 Denominadores iguais a zero exigem uma convenção explícita de apresentação. A acurácia pode ser enganosa quando as classes são desbalanceadas. Métricas de ranking avaliam ordenação; calibração avalia se probabilidades previstas correspondem a frequências observadas. Uma propriedade não implica a outra. Para probabilidades previstas $p_i$ de desfechos binários, o escore de Brier é $n^{-1}\sum_i(p_i-y_i)^2$; valores menores são preferíveis, mas a métrica reflete tanto calibração quanto propriedades relacionadas à discriminação.
 
-<p align="right"><sub><a href="#wiki-top">↑ Voltar ao topo</a></sub></p>
+<a id="part-5"></a>
 
----
-
-### Exemplo resolvido: triagem com classes desbalanceadas
+## Exemplo resolvido: triagem com classes desbalanceadas
 
 Considere uma amostra sintética de avaliação de 100 pessoas, das quais 10 apresentam a condição-alvo. Um modelo identifica oito verdadeiros positivos, produz 12 falsos positivos, deixa de identificar dois positivos e identifica corretamente 78 negativos.
 
@@ -83,23 +79,29 @@ Considere uma amostra sintética de avaliação de 100 pessoas, das quais 10 apr
 
 Uma regra sempre negativa alcança 90% de acurácia, mas sensibilidade nula. Assim, o modelo de menor acurácia pode ser preferível quando deixar de detectar um positivo tem consequências relevantes. O exemplo não demonstra utilidade clínica: população pretendida, calibração, confirmação posterior, restrições de capacidade e danos devem ser avaliados separadamente. Os números são ilustrativos, não resultados de um estudo médico.
 
-<p align="right"><sub><a href="#wiki-top">↑ Voltar ao topo</a></sub></p>
+<a id="part-6"></a>
 
----
-
-### Incerteza, mudança de distribuição e comunicação
+## Incerteza, mudança de distribuição e comunicação
 
 Um relatório de avaliação deve declarar unidade de análise, população-alvo, lógica de particionamento, referência de comparação, definição das métricas, método de incerteza e decisões informadas pela validação. Intervalos de confiança requerem pressupostos compatíveis com o processo amostral; a reamostragem bootstrap de linhas individuais é inadequada quando a dependência precisa ser preservada no nível de grupo. O desempenho pode mudar quando variam a distribuição dos preditores, a prevalência do desfecho ou a relação entre preditores e desfechos. Monitoramento e reavaliação são distintos de demonstrar validade geral.
 
 A validação não demonstra um efeito causal do uso do modelo. Estabelecer que uma intervenção melhora desfechos pode requerer desenho de pesquisa separado. Para recomendações ordenadas, consulte [Sistemas de Recomendação](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Sistemas-de-Recomenda%C3%A7%C3%A3o).
 
-<p align="right"><sub><a href="#wiki-top">↑ Voltar ao topo</a></sub></p>
+<a id="part-7"></a>
 
----
+## Leia uma tabela de calibração
 
-### Referências
+Agrupe 100 previsões de avaliação próximas de 0,30. Se a média é 0,30 e ocorrem 18 eventos, a taxa observada fica 12 pontos percentuais abaixo da previsão média. Informe o tamanho do grupo, examine a incerteza e repita em outras faixas. A ordenação pode permanecer idêntica após recalibração enquanto muda o número de casos acima de um limiar fixo.
+
+Continue em [Operações de Machine Learning](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Opera%C3%A7%C3%B5es-de-Machine-Learning).
+
+**Notebook para praticar** · [10_avaliacao_classificadores.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/05_machine_learning/10_avaliacao_classificadores.ipynb)
+
+<a id="part-8"></a>
+
+## Referências
 
 - James et al. (2023). *An Introduction to Statistical Learning: with Applications in Python*. [DOI](https://doi.org/10.1007/978-3-031-38747-0).
 - Cawley e Talbot (2010). On over-fitting in model selection and subsequent selection bias in performance evaluation. [JMLR](https://jmlr.csail.mit.edu/papers/v11/cawley10a.html).
 
-<p align="right"><sub><a href="#wiki-top">↑ Voltar ao topo</a></sub></p>
+[↑ Voltar ao topo](#wiki-top)

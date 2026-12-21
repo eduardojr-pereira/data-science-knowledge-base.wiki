@@ -1,10 +1,14 @@
 <a id="wiki-top"></a>
 
-<p align="right"><em>Generalization, selection and scientific evaluation</em></p>
+<p align="right"><a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Valida%C3%A7%C3%A3o-e-Avalia%C3%A7%C3%A3o-de-Modelos">Português</a></p>
 
----
+*Generalization, selection and scientific evaluation*
 
-### Purpose and target population
+[Purpose and target population](#part-1) · [Partitioning and leakage](#part-2) · [Cross-validation and selection](#part-3) · [Metrics and decision thresholds](#part-4) · [Worked example: an imbalanced screening task](#part-5) · [Uncertainty, distribution shift and reporting](#part-6) · [Read a calibration table](#part-7) · [References](#part-8)
+
+<a id="part-1"></a>
+
+## Purpose and target population
 
 A predictive model is useful only insofar as its performance transfers to the situations for which it was designed. Validation is the process of estimating that transfer using evidence not consumed by the fitting or selection process. Evaluation is broader: it defines the target population, losses, decision thresholds, uncertainty and practical consequences of using the model.
 
@@ -16,11 +20,9 @@ $$
 
 An independent, representative test sample of size $n$ estimates this risk by $\widehat R(f)=n^{-1}\sum_{i=1}^n L(y_i,f(x_i))$. The estimate is conditional on the fitted rule and on the sampling design; a test set from the wrong population cannot establish generalization to the intended population.
 
-<p align="right"><sub><a href="#wiki-top">↑ Back to top</a></sub></p>
+<a id="part-2"></a>
 
----
-
-### Partitioning and leakage
+## Partitioning and leakage
 
 The unit of independence is dictated by the scientific problem, not by the number of rows. Repeated patient measurements, households, transactions from the same account and overlapping time windows can be dependent. If the intended deployment predicts future observations, training must precede evaluation in time. If it predicts new patients, measurements of a patient must not appear on both sides of the split.
 
@@ -34,11 +36,9 @@ The unit of independence is dictated by the scientific problem, not by the numbe
 
 Data leakage occurs when information unavailable at prediction time or reserved for evaluation influences model fitting or selection. Fitting imputation, normalization, feature selection, oversampling or target encoding before partitioning can cause leakage. Each learned transformation must be fitted within the corresponding training partition, then applied to the validation partition without refitting. Deterministic operations may precede splitting only if their inputs cannot convey forbidden information.
 
-<p align="right"><sub><a href="#wiki-top">↑ Back to top</a></sub></p>
+<a id="part-3"></a>
 
----
-
-### Cross-validation and selection
+## Cross-validation and selection
 
 In $K$-fold cross-validation, partition the data into disjoint folds $I_1,\ldots,I_K$. Train a rule $f^{(-k)}$ without fold $k$ and evaluate it on that fold. A sample-weighted estimate is
 
@@ -52,11 +52,9 @@ Selecting the lowest validation error among many configurations can overfit the 
 
 Resampling constructs repeated samples or partitions of observed data to study a procedure. Cross-validation uses held-out subsets to estimate predictive performance, whereas the ordinary nonparametric bootstrap samples observations with replacement to approximate sampling variability under appropriate assumptions. Neither substitutes for an external sample from a different target population.
 
-<p align="right"><sub><a href="#wiki-top">↑ Back to top</a></sub></p>
+<a id="part-4"></a>
 
----
-
-### Metrics and decision thresholds
+## Metrics and decision thresholds
 
 For regression, absolute error is in target units; squared error places greater weight on large deviations. For classification, the confusion matrix is threshold-dependent. With true positives $TP$, false positives $FP$, false negatives $FN$ and true negatives $TN$,
 
@@ -66,11 +64,9 @@ $$
 
 Denominators equal to zero require an explicit reporting convention. Accuracy may be misleading when classes are imbalanced. Ranking metrics assess ordering; calibration assesses whether predicted probabilities correspond to observed frequencies. Neither property implies the other. For probability predictions $p_i$ of binary outcomes, the Brier score is $n^{-1}\sum_i(p_i-y_i)^2$; smaller is better, but it reflects both calibration and discrimination-related properties.
 
-<p align="right"><sub><a href="#wiki-top">↑ Back to top</a></sub></p>
+<a id="part-5"></a>
 
----
-
-### Worked example: an imbalanced screening task
+## Worked example: an imbalanced screening task
 
 Consider a synthetic evaluation sample of 100 people, of whom 10 have the target condition. A model identifies eight true positives, produces 12 false positives, misses two positives and correctly identifies 78 negatives.
 
@@ -83,23 +79,29 @@ Consider a synthetic evaluation sample of 100 people, of whom 10 have the target
 
 An always-negative rule reaches 90% accuracy but zero recall. Thus the lower-accuracy model may be preferable when missing a positive has substantial consequences. This example does not establish clinical usefulness: the intended population, calibration, downstream confirmation, capacity constraints and harms must be assessed separately. The figures are illustrative, not results of a medical study.
 
-<p align="right"><sub><a href="#wiki-top">↑ Back to top</a></sub></p>
+<a id="part-6"></a>
 
----
-
-### Uncertainty, distribution shift and reporting
+## Uncertainty, distribution shift and reporting
 
 An evaluation report should state the unit of analysis, target population, partition logic, baseline, metric definitions, uncertainty method and any decisions informed by validation. Confidence intervals require assumptions compatible with the sampling process; bootstrap resampling of individual rows is inappropriate when dependence must be preserved at a group level. Performance may change when predictor distributions, outcome prevalence, or the relationship between predictors and outcomes changes. Monitoring and reassessment are distinct from proving that a model is generally valid.
 
 Validation does not demonstrate a causal effect of model use. Establishing that an intervention improves outcomes can require a separate research design. For ranked recommendations, see [Recommender Systems](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Recommender-Systems).
 
-<p align="right"><sub><a href="#wiki-top">↑ Back to top</a></sub></p>
+<a id="part-7"></a>
 
----
+## Read a calibration table
 
-### References
+Group 100 held-out predictions near 0.30. If their mean is 0.30 and 18 events occur, the observed rate falls 12 percentage points below the mean prediction. Include the group size, examine uncertainty and repeat across score ranges. A ranking can stay identical after recalibration while the number of cases crossing a fixed threshold changes.
+
+Continue with [Machine Learning Operations](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Machine-Learning-Operations).
+
+**Practice notebook** · [10_avaliacao_classificadores.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/05_machine_learning/10_avaliacao_classificadores.ipynb)
+
+<a id="part-8"></a>
+
+## References
 
 - James et al. (2023). *An Introduction to Statistical Learning: with Applications in Python*. [DOI](https://doi.org/10.1007/978-3-031-38747-0).
 - Cawley and Talbot (2010). On over-fitting in model selection and subsequent selection bias in performance evaluation. [JMLR](https://jmlr.csail.mit.edu/papers/v11/cawley10a.html).
 
-<p align="right"><sub><a href="#wiki-top">↑ Back to top</a></sub></p>
+[↑ Back to top](#wiki-top)
