@@ -1,6 +1,7 @@
 <h3 align="center">Data Science Knowledge Base</h3>
 
-<table>
+<div align="center">
+<table align="center">
 <tr>
 <td align="center" width="25%"><a href="https://eduardojr-pereira.github.io/data-science-portfolio/"><img src="https://raw.githubusercontent.com/eduardojr-pereira/design-system/main/assets/logos/logo_initials.png" height="32" alt="EP"></a></td>
 <td align="center" width="25%"><a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Home"><img src="https://api.iconify.design/octicon/home-24.svg?color=%23778291" width="24" height="24" alt=""><br><small>Home</small></a></td>
@@ -8,14 +9,17 @@
 <td align="center" width="25%"><a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Concept-Encyclopedia"><img src="https://api.iconify.design/octicon/book-24.svg?color=%23778291" width="24" height="24" alt=""><br><small>Index</small></a></td>
 </tr>
 </table>
+</div>
 
-<img src="https://api.iconify.design/octicon/code-16.svg?color=%23778291" width="16" height="16" alt=""> **Foundations**
+<p><strong><img src="https://api.iconify.design/octicon/code-16.svg?color=%23778291" width="16" height="16" alt="" align="absmiddle">&nbsp;Foundations</strong></p>
 
 - [Mathematics](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Mathematical-Foundations)
 - [Probability and Statistics](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Probability-and-Statistics)
 - [Computing](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Computational-Foundations)
 
-<img src="https://api.iconify.design/octicon/beaker-16.svg?color=%23778291" width="16" height="16" alt=""> **Scientific Methodology**
+---
+
+<p><strong><img src="https://api.iconify.design/octicon/beaker-16.svg?color=%23778291" width="16" height="16" alt="" align="absmiddle">&nbsp;Scientific Methodology</strong></p>
 
 - [Research Design](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Research-Design)
 - [Data Analysis and Visualization](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Data-Analysis-and-Visualization)
@@ -24,7 +28,9 @@
 - [Causal Inference](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Causal-Inference-and-Econometrics)
 - [Interpretability](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Model-Interpretability)
 
-<img src="https://api.iconify.design/octicon/stack-16.svg?color=%23778291" width="16" height="16" alt=""> **Specialized Domains**
+---
+
+<p><strong><img src="https://api.iconify.design/octicon/stack-16.svg?color=%23778291" width="16" height="16" alt="" align="absmiddle">&nbsp;Specialized Domains</strong></p>
 
 - [Databases](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Databases)
 - [Data Engineering](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Data-Engineering-and-Quality)
@@ -37,13 +43,10 @@
 - [Computer Vision](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Computer-Vision)
 - [Recommender Systems](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Recommender-Systems)
 
-<img src="https://api.iconify.design/octicon/shield-check-16.svg?color=%23778291" width="16" height="16" alt=""> **Applied Science**
+---
+
+<p><strong><img src="https://api.iconify.design/octicon/shield-check-16.svg?color=%23778291" width="16" height="16" alt="" align="absmiddle">&nbsp;Applied Science</strong></p>
 
 - [Practical Applications](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Practical-Applications)
 - [MLOps](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Machine-Learning-Operations)
 - [Ethics, Privacy and Reproducibility](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Scientific-Responsibility)
-
----
-
-<img src="https://api.iconify.design/octicon/repo-16.svg?color=%23778291" width="16" height="16" alt=""> [Repository](https://github.com/eduardojr-pereira/data-science-knowledge-base)<br>
-<img src="https://api.iconify.design/octicon/link-external-16.svg?color=%23778291" width="16" height="16" alt=""> [Portfolio](https://eduardojr-pereira.github.io/data-science-portfolio/)
