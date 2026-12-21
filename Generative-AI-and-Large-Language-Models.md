@@ -11,7 +11,7 @@ An autoregressive model builds a sequence one step at a time. Each generated tok
 An autoregressive language model assigns probabilities to the next token given the context and preceding tokens. A token can represent part of a word. The probability of a sequence follows the chain rule. Here $c$ includes the question and any retrieved material.
 
 $$
-P(x_{1:T}\mid c)=\prod_{t=1}^{T}P(x_t\mid x_{<t},c)
+P(x_{1:T}\mid c)=\prod_{t=1}^{T}P(x_t\mid x_{1:t-1},c)
 $$
 
 Attention combines information across positions. Decoding determines how the next token is selected. A probable continuation can contain an outdated figure. Reducing sampling variability can make the same error recur consistently.

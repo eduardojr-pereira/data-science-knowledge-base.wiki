@@ -11,7 +11,7 @@ Um modelo autorregressivo constrói a sequência passo a passo. Cada token gerad
 Um modelo de linguagem autorregressivo atribui probabilidades ao próximo token a partir do contexto e dos tokens anteriores. Um token pode representar parte de uma palavra. A probabilidade de uma sequência segue a regra da cadeia. Aqui $c$ inclui a pergunta e os materiais recuperados.
 
 $$
-P(x_{1:T}\mid c)=\prod_{t=1}^{T}P(x_t\mid x_{<t},c)
+P(x_{1:T}\mid c)=\prod_{t=1}^{T}P(x_t\mid x_{1:t-1},c)
 $$
 
 A atenção combina informações entre posições. A decodificação determina como escolher o próximo token. Uma continuação provável pode trazer um valor desatualizado. Reduzir a variabilidade da amostragem pode fazer o mesmo erro se repetir de forma consistente.
