@@ -41,7 +41,10 @@ Continue em [IA Generativa e Grandes Modelos de Linguagem](https://github.com/ed
 - [Visão Computacional](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Vis%C3%A3o-Computacional)
 - [Processamento de Linguagem Natural](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Processamento-de-Linguagem-Natural)
 
-**Notebook para praticar** · [06_backpropagation_mlp_xor.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/07_deep_learning/06_backpropagation_mlp_xor.ipynb)
+## Materiais de estudo
+
+- **Guia técnico** · [06_backpropagation_mlp_xor.pdf](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/07_deep_learning/reference_materials/06_backpropagation_mlp_xor.pdf)
+- **Notebook prático** · [06_backpropagation_mlp_xor.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/07_deep_learning/06_backpropagation_mlp_xor.ipynb)
 
 ## Referências
 

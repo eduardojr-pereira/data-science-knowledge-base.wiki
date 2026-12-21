@@ -58,7 +58,7 @@ flowchart TD
     C --> T
 ```
 
-Arrows indicate useful conceptual prerequisites, not mandatory course order. The table below provides a text alternative and includes parallel study paths.
+Arrows indicate useful conceptual prerequisites, not mandatory course order. The table above lists parallel study paths. In the diagram, mathematics and statistics support predictive modeling; statistics and data analysis support research design; programming supports data analysis and databases; data analysis also supports predictive modeling. Research design supports causal analysis; predictive modeling supports independent validation; validation and causal analysis support specialized domains.
 
 <a id="part-4"></a>
 

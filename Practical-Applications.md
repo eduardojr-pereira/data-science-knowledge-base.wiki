@@ -22,7 +22,7 @@ In predictive maintenance, an event may occur after several correlated sensor re
 
 In image-based research, a segmentation method may have similar overlap scores for two samples but fail near a scientifically important boundary in one. Validate at the correct experimental unit, quantify annotation variability and inspect error structure. For all cases, archive the question, data definitions, evaluation design, results, limitations and an independent route to validation. Examples in this article are synthetic reasoning exercises and do not report empirical performance.
 
-## Investigate a changing wage gap
+## Investigate changes in average hourly pay
 
 Suppose average hourly pay rises from 20 to 22 in a survey. Check the price basis and the definition of hours before computing growth. Then recompute the later mean using the earlier occupational shares. If the adjusted mean is 20.5, the observed 10% increase shrinks to 2.5% under fixed composition. This synthetic decomposition depends on the reference weights and cannot identify the effect of switching occupations.
 
@@ -37,7 +37,10 @@ Continue with [Causal Inference and Econometrics](https://github.com/eduardojr-p
 
 Explore the [Portfolio](https://eduardojr-pereira.github.io/data-science-portfolio/) and check how a project defines its population and evaluation metric.
 
-**Practice notebook** · [06_analises_praticas_e_interpretacao.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/02_data_analysis_visualization/06_analises_praticas_e_interpretacao.ipynb)
+## Study materials
+
+- **Technical guide** · [06_analises_praticas_e_interpretacao.pdf](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/02_data_analysis_visualization/reference_materials/06_analises_praticas_e_interpretacao.pdf)
+- **Practice notebook** · [06_analises_praticas_e_interpretacao.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/02_data_analysis_visualization/06_analises_praticas_e_interpretacao.ipynb)
 
 ## References
 

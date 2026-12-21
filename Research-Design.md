@@ -36,7 +36,10 @@ Continue with [Causal Inference and Econometrics](https://github.com/eduardojr-p
 - [Method Selection and Interpretation](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Method-Selection)
 - [Ethics, Privacy and Reproducibility](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Scientific-Responsibility)
 
-**Practice notebook** · [04_amostragem_e_experimentos.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/03_statistics/04_amostragem_e_experimentos.ipynb)
+## Study materials
+
+- **Technical guide** · [04_amostragem_e_experimentos.pdf](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/03_statistics/reference_materials/04_amostragem_e_experimentos.pdf)
+- **Practice notebook** · [04_amostragem_e_experimentos.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/03_statistics/04_amostragem_e_experimentos.ipynb)
 
 ## References
 

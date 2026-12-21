@@ -8,6 +8,8 @@
 
 Um modelo estima atrasos a partir da distância, da rota e do horário de saída. Podemos perguntar quais variáveis sustentam o desempenho na rede, por que uma viagem recebeu pontuação alta ou se mudar o horário ajudaria. A primeira pergunta trata do comportamento global, a segunda de uma previsão e a terceira exige evidência sobre uma intervenção.
 
+<a id="permutation-importance"></a>
+
 ## Meça a dependência de uma variável
 
 Para um modelo fixo e uma métrica em que valores maiores são melhores, calcule a pontuação em dados separados para avaliação. Embaralhe uma coluna entre observações, refaça as previsões e meça a queda. Repita o procedimento $R$ vezes. Para uma perda, inverta a subtração.
@@ -28,7 +30,10 @@ Em uma explicação aditiva local, identifique a previsão de referência e a es
 
 [Aprendizado de Máquina](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Aprendizado-de-M%C3%A1quina) · [Validação e Avaliação de Modelos](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Valida%C3%A7%C3%A3o-e-Avalia%C3%A7%C3%A3o-de-Modelos) · [Inferência Causal e Econometria](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Infer%C3%AAncia-Causal-e-Econometria)
 
-**Notebook para praticar** · [17_interpretabilidade_reprodutibilidade.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/05_machine_learning/17_interpretabilidade_reprodutibilidade.ipynb)
+## Materiais de estudo
+
+- **Guia técnico** · [17_interpretabilidade_reprodutibilidade.pdf](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/05_machine_learning/reference_materials/17_interpretabilidade_reprodutibilidade.pdf)
+- **Notebook prático** · [17_interpretabilidade_reprodutibilidade.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/05_machine_learning/17_interpretabilidade_reprodutibilidade.ipynb)
 
 ## Referências
 

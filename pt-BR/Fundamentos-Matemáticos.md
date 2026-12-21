@@ -40,7 +40,10 @@ Continue em [Interpretabilidade de Modelos](https://github.com/eduardojr-pereira
 - [Aprendizado de Máquina](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Aprendizado-de-M%C3%A1quina)
 - [Aprendizado Profundo](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Aprendizado-Profundo)
 
-**Notebook para praticar** · [12_regressao_linear.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/05_machine_learning/12_regressao_linear.ipynb)
+## Materiais de estudo
+
+- **Guia técnico** · [12_regressao_linear.pdf](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/05_machine_learning/reference_materials/12_regressao_linear.pdf)
+- **Notebook prático** · [12_regressao_linear.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/05_machine_learning/12_regressao_linear.ipynb)
 
 ## Referências
 

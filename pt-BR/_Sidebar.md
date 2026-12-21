@@ -1,19 +1,13 @@
-<p align="right"><a href="https://eduardojr-pereira.github.io/data-science-portfolio/"><img align="left" src="https://raw.githubusercontent.com/eduardojr-pereira/design-system/main/assets/logos/logo_initials.png" height="32" alt="EP"></a><a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Home">EN</a> | <strong>PT</strong></p>
-<br clear="all">
-
----
-
-<p align="center"><strong>Data Science Knowledge Base</strong></p>
+<h3 align="center">Data Science Knowledge Base</h3>
 
 <table>
 <tr>
-<td align="center" width="33%"><a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/In%C3%ADcio"><img src="https://api.iconify.design/octicon/home-24.svg?color=%23778291" width="24" height="24" alt=""><br><small>Início</small></a></td>
-<td align="center" width="33%"><a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Trilhas-de-Aprendizagem"><img src="https://api.iconify.design/octicon/milestone-24.svg?color=%23778291" width="24" height="24" alt=""><br><small>Trilhas</small></a></td>
-<td align="center" width="33%"><a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Enciclop%C3%A9dia-Conceitual"><img src="https://api.iconify.design/octicon/book-24.svg?color=%23778291" width="24" height="24" alt=""><br><small>Índice</small></a></td>
+<td align="center" width="25%"><a href="https://eduardojr-pereira.github.io/data-science-portfolio/"><img src="https://raw.githubusercontent.com/eduardojr-pereira/design-system/main/assets/logos/logo_initials.png" height="32" alt="EP"></a></td>
+<td align="center" width="25%"><a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/In%C3%ADcio"><img src="https://api.iconify.design/octicon/home-24.svg?color=%23778291" width="24" height="24" alt=""><br><small>Início</small></a></td>
+<td align="center" width="25%"><a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Trilhas-de-Aprendizagem"><img src="https://api.iconify.design/octicon/milestone-24.svg?color=%23778291" width="24" height="24" alt=""><br><small>Trilhas</small></a></td>
+<td align="center" width="25%"><a href="https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Enciclop%C3%A9dia-Conceitual"><img src="https://api.iconify.design/octicon/book-24.svg?color=%23778291" width="24" height="24" alt=""><br><small>Índice</small></a></td>
 </tr>
 </table>
-
----
 
 <img src="https://api.iconify.design/octicon/code-16.svg?color=%23778291" width="16" height="16" alt=""> **Fundamentos**
 

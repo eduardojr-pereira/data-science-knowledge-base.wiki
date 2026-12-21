@@ -40,7 +40,10 @@ Continue with [Causal Inference and Econometrics](https://github.com/eduardojr-p
 - [Model Validation and Evaluation](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Model-Validation)
 - [Data Analysis and Visualization](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Data-Analysis-and-Visualization)
 
-**Practice notebook** · [07_inferencia_e_intervalos_de_confianca.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/03_statistics/07_inferencia_e_intervalos_de_confianca.ipynb)
+## Study materials
+
+- **Technical guide** · [07_inferencia_e_intervalos_de_confianca.pdf](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/03_statistics/reference_materials/07_inferencia_e_intervalos_de_confianca.pdf)
+- **Practice notebook** · [07_inferencia_e_intervalos_de_confianca.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/03_statistics/07_inferencia_e_intervalos_de_confianca.ipynb)
 
 ## References
 

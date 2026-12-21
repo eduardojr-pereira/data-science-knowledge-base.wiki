@@ -41,7 +41,10 @@ Continue em [Interpretabilidade de Modelos](https://github.com/eduardojr-pereira
 - [Validação e Avaliação de Modelos](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Valida%C3%A7%C3%A3o-e-Avalia%C3%A7%C3%A3o-de-Modelos)
 - [Aprendizado Profundo](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Aprendizado-Profundo)
 
-**Notebook para praticar** · [07_regressao_logistica.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/05_machine_learning/07_regressao_logistica.ipynb)
+## Materiais de estudo
+
+- **Guia técnico** · [07_regressao_logistica.pdf](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/05_machine_learning/reference_materials/07_regressao_logistica.pdf)
+- **Notebook prático** · [07_regressao_logistica.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/05_machine_learning/07_regressao_logistica.ipynb)
 
 ## Referências
 

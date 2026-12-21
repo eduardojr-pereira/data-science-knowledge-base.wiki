@@ -28,7 +28,10 @@ In a synthetic test of 20 answerable questions, retrieval finds a supporting pas
 
 [Natural Language Processing](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Natural-Language-Processing) · [Deep Learning](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Deep-Learning) · [Ethics, Privacy and Reproducibility](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Scientific-Responsibility)
 
-**Practice notebook** · [15_rag.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/06_natural_language_processing/15_rag.ipynb)
+## Study materials
+
+- **Technical guide** · [15_rag.pdf](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/06_natural_language_processing/reference_materials/15_rag.pdf)
+- **Practice notebook** · [15_rag.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/06_natural_language_processing/15_rag.ipynb)
 
 ## References
 

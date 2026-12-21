@@ -34,7 +34,10 @@ Continue with [Data Engineering and Quality](https://github.com/eduardojr-pereir
 - [Relational and NoSQL Databases](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Databases)
 - [Ethics, Privacy and Reproducibility](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Scientific-Responsibility)
 
-**Practice notebook** · [11_etl_qualidade.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/10_big_data_distributed_processing/11_etl_qualidade.ipynb)
+## Study materials
+
+- **Technical guide** · [11_etl_qualidade.pdf](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/10_big_data_distributed_processing/reference_materials/11_etl_qualidade.pdf)
+- **Practice notebook** · [11_etl_qualidade.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/10_big_data_distributed_processing/11_etl_qualidade.ipynb)
 
 ## References
 

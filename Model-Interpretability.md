@@ -8,6 +8,8 @@
 
 A model estimates delivery delays from distance, route and departure time. An analyst may ask which features support performance across the network, why a particular trip received a high score or whether rescheduling it would help. The first question concerns global behavior, the second concerns one prediction and the third requires evidence about an intervention.
 
+<a id="permutation-importance"></a>
+
 ## Measure reliance on a feature
 
 For a fixed model and a score where larger is better, compute the score on held-out data. Shuffle one column across observations, predict again and measure the drop. Repeat the shuffle $R$ times. For a loss, reverse the subtraction.
@@ -28,7 +30,10 @@ For a local additive explanation, identify the reference prediction and scale. C
 
 [Machine Learning](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Machine-Learning) · [Model Validation and Evaluation](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Model-Validation) · [Causal Inference and Econometrics](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Causal-Inference-and-Econometrics)
 
-**Practice notebook** · [17_interpretabilidade_reprodutibilidade.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/05_machine_learning/17_interpretabilidade_reprodutibilidade.ipynb)
+## Study materials
+
+- **Technical guide** · [17_interpretabilidade_reprodutibilidade.pdf](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/05_machine_learning/reference_materials/17_interpretabilidade_reprodutibilidade.pdf)
+- **Practice notebook** · [17_interpretabilidade_reprodutibilidade.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/05_machine_learning/17_interpretabilidade_reprodutibilidade.ipynb)
 
 ## References
 

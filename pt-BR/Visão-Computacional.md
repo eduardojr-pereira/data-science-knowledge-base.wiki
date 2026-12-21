@@ -36,7 +36,10 @@ Continue em [Validação e Avaliação de Modelos](https://github.com/eduardojr-
 - [Validação e Avaliação de Modelos](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Valida%C3%A7%C3%A3o-e-Avalia%C3%A7%C3%A3o-de-Modelos)
 - [Ética, Privacidade e Reprodutibilidade](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/%C3%89tica%2C-Privacidade-e-Reprodutibilidade)
 
-**Notebook para praticar** · [16_avaliacao_etica_reproducibilidade.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/08_image_analysis_classification/16_avaliacao_etica_reproducibilidade.ipynb)
+## Materiais de estudo
+
+- **Guia técnico** · [16_avaliacao_etica_reproducibilidade.pdf](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/08_image_analysis_classification/reference_materials/16_avaliacao_etica_reproducibilidade.pdf)
+- **Notebook prático** · [16_avaliacao_etica_reproducibilidade.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/08_image_analysis_classification/16_avaliacao_etica_reproducibilidade.ipynb)
 
 ## Referências
 

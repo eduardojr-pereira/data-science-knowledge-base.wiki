@@ -40,7 +40,10 @@ Processe o lote duas vezes e compare chaves, contagens e totais. Isole conteúdo
 
 [Bancos de Dados Relacionais e NoSQL](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Bancos-de-Dados-Relacionais-e-NoSQL) · [Big Data e Processamento Distribuído](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Big-Data-e-Processamento-Distribu%C3%ADdo) · [Operações de Machine Learning](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Opera%C3%A7%C3%B5es-de-Machine-Learning)
 
-**Notebook para praticar** · [02_etl_e_preparacao_de_dados.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/02_data_analysis_visualization/02_etl_e_preparacao_de_dados.ipynb)
+## Materiais de estudo
+
+- **Guia técnico** · [02_etl_e_preparacao_de_dados.pdf](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/02_data_analysis_visualization/reference_materials/02_etl_e_preparacao_de_dados.pdf)
+- **Notebook prático** · [02_etl_e_preparacao_de_dados.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/02_data_analysis_visualization/02_etl_e_preparacao_de_dados.ipynb)
 
 ## Referências
 

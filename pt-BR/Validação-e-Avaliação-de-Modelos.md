@@ -93,15 +93,22 @@ A validação não demonstra um efeito causal do uso do modelo. Estabelecer que 
 
 Agrupe 100 previsões de avaliação próximas de 0,30. Se a média é 0,30 e ocorrem 18 eventos, a taxa observada fica 12 pontos percentuais abaixo da previsão média. Informe o tamanho do grupo, examine a incerteza e repita em outras faixas. A ordenação pode permanecer idêntica após recalibração enquanto muda o número de casos acima de um limiar fixo.
 
+| Grupo | Previsões | Probabilidade média | Eventos | Frequência observada | Diferença (observada − prevista) |
+|---|---:|---:|---:|---:|---:|
+| Avaliação | 100 | 30% | 18 | 18% | −12 p.p. |
+
 Continue em [Operações de Machine Learning](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Opera%C3%A7%C3%B5es-de-Machine-Learning).
 
-**Notebook para praticar** · [10_avaliacao_classificadores.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/05_machine_learning/10_avaliacao_classificadores.ipynb)
+## Materiais de estudo
+
+- **Guia técnico** · [10_avaliacao_classificadores.pdf](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/05_machine_learning/reference_materials/10_avaliacao_classificadores.pdf)
+- **Notebook prático** · [10_avaliacao_classificadores.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/05_machine_learning/10_avaliacao_classificadores.ipynb)
 
 <a id="part-8"></a>
 
 ## Referências
 
-- James et al. (2023). *An Introduction to Statistical Learning: with Applications in Python*. [DOI](https://doi.org/10.1007/978-3-031-38747-0).
+- James, G.; Witten, D.; Hastie, T.; Tibshirani, R.; Taylor, J. (2023). *An Introduction to Statistical Learning: with Applications in Python*. Springer. [DOI](https://doi.org/10.1007/978-3-031-38747-0)
 - Cawley e Talbot (2010). On over-fitting in model selection and subsequent selection bias in performance evaluation. [JMLR](https://jmlr.csail.mit.edu/papers/v11/cawley10a.html).
 
 [↑ Voltar ao topo](#wiki-top)

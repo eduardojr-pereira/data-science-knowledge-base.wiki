@@ -34,7 +34,10 @@ Continue with [Data Engineering and Quality](https://github.com/eduardojr-pereir
 - [Data Analysis and Visualization](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Data-Analysis-and-Visualization)
 - [Big Data and Distributed Processing](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Distributed-Processing)
 
-**Practice notebook** · [03_sql_fundamentos_consultas.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/04_relational_nosql_databases/03_sql_fundamentos_consultas.ipynb)
+## Study materials
+
+- **Technical guide** · [03_sql_fundamentos_consultas.pdf](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/04_relational_nosql_databases/reference_materials/03_sql_fundamentos_consultas.pdf)
+- **Practice notebook** · [03_sql_fundamentos_consultas.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/04_relational_nosql_databases/03_sql_fundamentos_consultas.ipynb)
 
 ## References
 

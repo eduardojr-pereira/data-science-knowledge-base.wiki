@@ -93,15 +93,22 @@ Validation does not demonstrate a causal effect of model use. Establishing that 
 
 Group 100 held-out predictions near 0.30. If their mean is 0.30 and 18 events occur, the observed rate falls 12 percentage points below the mean prediction. Include the group size, examine uncertainty and repeat across score ranges. A ranking can stay identical after recalibration while the number of cases crossing a fixed threshold changes.
 
+| Group | Predictions | Mean probability | Events | Observed frequency | Gap (observed − predicted) |
+|---|---:|---:|---:|---:|---:|
+| Held-out | 100 | 30% | 18 | 18% | −12 pp |
+
 Continue with [Machine Learning Operations](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Machine-Learning-Operations).
 
-**Practice notebook** · [10_avaliacao_classificadores.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/05_machine_learning/10_avaliacao_classificadores.ipynb)
+## Study materials
+
+- **Technical guide** · [10_avaliacao_classificadores.pdf](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/05_machine_learning/reference_materials/10_avaliacao_classificadores.pdf)
+- **Practice notebook** · [10_avaliacao_classificadores.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/05_machine_learning/10_avaliacao_classificadores.ipynb)
 
 <a id="part-8"></a>
 
 ## References
 
-- James et al. (2023). *An Introduction to Statistical Learning: with Applications in Python*. [DOI](https://doi.org/10.1007/978-3-031-38747-0).
+- James, G.; Witten, D.; Hastie, T.; Tibshirani, R.; Taylor, J. (2023). *An Introduction to Statistical Learning: with Applications in Python*. Springer. [DOI](https://doi.org/10.1007/978-3-031-38747-0)
 - Cawley and Talbot (2010). On over-fitting in model selection and subsequent selection bias in performance evaluation. [JMLR](https://jmlr.csail.mit.edu/papers/v11/cawley10a.html).
 
 [↑ Back to top](#wiki-top)

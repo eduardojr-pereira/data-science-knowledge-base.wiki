@@ -106,7 +106,10 @@ Two systems can achieve similar ranking scores while exposing very different cat
 
 Continue with [Model Validation and Evaluation](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Model-Validation).
 
-**Practice notebook** · [12_metricas_ranking.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/09_recommender_systems/12_metricas_ranking.ipynb)
+## Study materials
+
+- **Technical guide** · [12_metricas_ranking.pdf](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/09_recommender_systems/reference_materials/12_metricas_ranking.pdf)
+- **Practice notebook** · [12_metricas_ranking.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/09_recommender_systems/12_metricas_ranking.ipynb)
 
 <a id="part-9"></a>
 

@@ -46,7 +46,10 @@ Continue with [Model Interpretability](https://github.com/eduardojr-pereira/data
 - [Machine Learning](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Machine-Learning)
 - [Model Validation and Evaluation](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Model-Validation)
 
-**Practice notebook** · [01_fundamentos_ml.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/05_machine_learning/01_fundamentos_ml.ipynb)
+## Study materials
+
+- **Technical guide** · [01_fundamentos_ml.pdf](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/05_machine_learning/reference_materials/01_fundamentos_ml.pdf)
+- **Practice notebook** · [01_fundamentos_ml.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/05_machine_learning/01_fundamentos_ml.ipynb)
 
 ## References
 

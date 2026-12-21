@@ -46,7 +46,10 @@ Continue em [Interpretabilidade de Modelos](https://github.com/eduardojr-pereira
 - [Aprendizado de Máquina](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Aprendizado-de-M%C3%A1quina)
 - [Validação e Avaliação de Modelos](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Valida%C3%A7%C3%A3o-e-Avalia%C3%A7%C3%A3o-de-Modelos)
 
-**Notebook para praticar** · [01_fundamentos_ml.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/05_machine_learning/01_fundamentos_ml.ipynb)
+## Materiais de estudo
+
+- **Guia técnico** · [01_fundamentos_ml.pdf](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/05_machine_learning/reference_materials/01_fundamentos_ml.pdf)
+- **Notebook prático** · [01_fundamentos_ml.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/05_machine_learning/01_fundamentos_ml.ipynb)
 
 ## Referências
 

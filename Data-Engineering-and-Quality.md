@@ -40,7 +40,10 @@ Replay the batch twice and compare keys, counts and totals. Quarantine conflicti
 
 [Relational and NoSQL Databases](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Databases) · [Big Data and Distributed Processing](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Distributed-Processing) · [Machine Learning Operations](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Machine-Learning-Operations)
 
-**Practice notebook** · [02_etl_e_preparacao_de_dados.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/02_data_analysis_visualization/02_etl_e_preparacao_de_dados.ipynb)
+## Study materials
+
+- **Technical guide** · [02_etl_e_preparacao_de_dados.pdf](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/02_data_analysis_visualization/reference_materials/02_etl_e_preparacao_de_dados.pdf)
+- **Practice notebook** · [02_etl_e_preparacao_de_dados.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/02_data_analysis_visualization/02_etl_e_preparacao_de_dados.ipynb)
 
 ## References
 

@@ -22,7 +22,7 @@ Na manutenção preditiva, um evento pode ocorrer após várias leituras correla
 
 Em pesquisa baseada em imagens, um método de segmentação pode ter escores semelhantes de sobreposição em duas amostras, mas falhar perto de fronteira cientificamente importante em uma. Valide na unidade experimental correta, quantifique variabilidade de anotação e inspecione estrutura dos erros. Para todos os casos, arquive pergunta, definições de dados, desenho de avaliação, resultados, limitações e via independente de validação. Os exemplos deste artigo são exercícios de raciocínio sintético e não relatam desempenho empírico.
 
-## Investigue uma mudança na diferença salarial
+## Investigue a evolução da remuneração horária média
 
 Suponha que a remuneração horária média passe de 20 para 22 em uma pesquisa. Confira a base de preços e a definição das horas antes de calcular o crescimento. Recalcule a média final com as participações ocupacionais iniciais. Se a média ajustada for 20,5, o crescimento observado de 10% cai para 2,5% com composição fixa. Essa decomposição fictícia depende dos pesos de referência e não identifica o efeito de mudar de ocupação.
 
@@ -37,7 +37,10 @@ Continue em [Inferência Causal e Econometria](https://github.com/eduardojr-pere
 
 Explore o [Portfólio](https://eduardojr-pereira.github.io/data-science-portfolio/) e confira como um projeto define a população e a métrica de avaliação.
 
-**Notebook para praticar** · [06_analises_praticas_e_interpretacao.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/02_data_analysis_visualization/06_analises_praticas_e_interpretacao.ipynb)
+## Materiais de estudo
+
+- **Guia técnico** · [06_analises_praticas_e_interpretacao.pdf](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/02_data_analysis_visualization/reference_materials/06_analises_praticas_e_interpretacao.pdf)
+- **Notebook prático** · [06_analises_praticas_e_interpretacao.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/02_data_analysis_visualization/06_analises_praticas_e_interpretacao.ipynb)
 
 ## Referências
 

@@ -42,7 +42,10 @@ Continue em [Séries Temporais e Previsão](https://github.com/eduardojr-pereira
 - [Probabilidade e Inferência Estatística](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Probabilidade-e-Infer%C3%AAncia-Estat%C3%ADstica)
 - [Validação e Avaliação de Modelos](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Valida%C3%A7%C3%A3o-e-Avalia%C3%A7%C3%A3o-de-Modelos)
 
-**Notebook para praticar** · [01_analise_exploratoria_de_dados.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/02_data_analysis_visualization/01_analise_exploratoria_de_dados.ipynb)
+## Materiais de estudo
+
+- **Guia técnico** · [01_analise_exploratoria_de_dados.pdf](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/02_data_analysis_visualization/reference_materials/01_analise_exploratoria_de_dados.pdf)
+- **Notebook prático** · [01_analise_exploratoria_de_dados.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/02_data_analysis_visualization/01_analise_exploratoria_de_dados.ipynb)
 
 ## Referências
 

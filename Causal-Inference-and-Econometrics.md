@@ -20,6 +20,11 @@ Only one outcome is observed per person. Motivation may affect both enrollment a
 
 In a synthetic panel, the same participants move from 1,800 to 2,100 monetary units on average. A comparison group moves from 2,000 to 2,150. Under parallel untreated trends, the counterfactual mean for participants is 1,950.
 
+| Group | Before | After |
+|---|---:|---:|
+| Participants | 1,800 | 2,100 |
+| Comparison | 2,000 | 2,150 |
+
 $$
 \widehat{\mathrm{DiD}}=(2100-1800)-(2150-2000)=150
 $$
@@ -34,7 +39,10 @@ Individual fixed effects absorb stable differences. Time effects absorb common s
 
 [Scientific Method and Research Design](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Research-Design) · [Probability and Statistical Inference](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Probability-and-Statistics) · [Model Interpretability](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Model-Interpretability)
 
-**Practice notebook** · [04_amostragem_e_experimentos.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/03_statistics/04_amostragem_e_experimentos.ipynb)
+## Study materials
+
+- **Technical guide** · [04_amostragem_e_experimentos.pdf](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/03_statistics/reference_materials/04_amostragem_e_experimentos.pdf)
+- **Practice notebook** · [04_amostragem_e_experimentos.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/03_statistics/04_amostragem_e_experimentos.ipynb) (research design prerequisite; does not reproduce the difference-in-differences example)
 
 ## References
 

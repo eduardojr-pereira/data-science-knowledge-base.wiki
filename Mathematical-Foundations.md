@@ -40,7 +40,10 @@ Continue with [Model Interpretability](https://github.com/eduardojr-pereira/data
 - [Machine Learning](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Machine-Learning)
 - [Deep Learning](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Deep-Learning)
 
-**Practice notebook** · [12_regressao_linear.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/05_machine_learning/12_regressao_linear.ipynb)
+## Study materials
+
+- **Technical guide** · [12_regressao_linear.pdf](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/05_machine_learning/reference_materials/12_regressao_linear.pdf)
+- **Practice notebook** · [12_regressao_linear.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/05_machine_learning/12_regressao_linear.ipynb)
 
 ## References
 

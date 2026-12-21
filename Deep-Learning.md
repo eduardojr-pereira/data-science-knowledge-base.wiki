@@ -41,7 +41,10 @@ Continue with [Generative AI and Large Language Models](https://github.com/eduar
 - [Computer Vision](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Computer-Vision)
 - [Natural Language Processing](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Natural-Language-Processing)
 
-**Practice notebook** · [06_backpropagation_mlp_xor.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/07_deep_learning/06_backpropagation_mlp_xor.ipynb)
+## Study materials
+
+- **Technical guide** · [06_backpropagation_mlp_xor.pdf](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/07_deep_learning/reference_materials/06_backpropagation_mlp_xor.pdf)
+- **Practice notebook** · [06_backpropagation_mlp_xor.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/07_deep_learning/06_backpropagation_mlp_xor.ipynb)
 
 ## References
 

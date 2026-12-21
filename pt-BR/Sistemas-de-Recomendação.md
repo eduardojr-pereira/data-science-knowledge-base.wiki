@@ -106,7 +106,10 @@ Dois sistemas podem alcançar pontuações semelhantes e expor catálogos muito 
 
 Continue em [Validação e Avaliação de Modelos](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Valida%C3%A7%C3%A3o-e-Avalia%C3%A7%C3%A3o-de-Modelos).
 
-**Notebook para praticar** · [12_metricas_ranking.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/09_recommender_systems/12_metricas_ranking.ipynb)
+## Materiais de estudo
+
+- **Guia técnico** · [12_metricas_ranking.pdf](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/09_recommender_systems/reference_materials/12_metricas_ranking.pdf)
+- **Notebook prático** · [12_metricas_ranking.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/09_recommender_systems/12_metricas_ranking.ipynb)
 
 <a id="part-9"></a>
 

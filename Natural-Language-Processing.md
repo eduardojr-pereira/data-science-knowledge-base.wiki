@@ -36,7 +36,12 @@ Continue with [Generative AI and Large Language Models](https://github.com/eduar
 - [Deep Learning](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Deep-Learning)
 - [Model Validation and Evaluation](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Model-Validation)
 
-**Practice notebook** · [12_transformers_atencao_bert.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/06_natural_language_processing/12_transformers_atencao_bert.ipynb)
+## Study materials
+
+- **Technical guide** · [06_bow_tfidf_ngramas.pdf](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/06_natural_language_processing/reference_materials/06_bow_tfidf_ngramas.pdf)
+- **Practice notebook** · [06_bow_tfidf_ngramas.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/06_natural_language_processing/06_bow_tfidf_ngramas.ipynb)
+
+**Further study** · [12_transformers_atencao_bert.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/06_natural_language_processing/12_transformers_atencao_bert.ipynb)
 
 ## References
 

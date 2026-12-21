@@ -41,7 +41,10 @@ Continue with [Model Interpretability](https://github.com/eduardojr-pereira/data
 - [Model Validation and Evaluation](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Model-Validation)
 - [Deep Learning](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Deep-Learning)
 
-**Practice notebook** · [07_regressao_logistica.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/05_machine_learning/07_regressao_logistica.ipynb)
+## Study materials
+
+- **Technical guide** · [07_regressao_logistica.pdf](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/05_machine_learning/reference_materials/07_regressao_logistica.pdf)
+- **Practice notebook** · [07_regressao_logistica.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/05_machine_learning/07_regressao_logistica.ipynb)
 
 ## References
 

@@ -58,7 +58,7 @@ flowchart TD
     C --> T
 ```
 
-As setas indicam pré-requisitos conceituais úteis, não uma ordem obrigatória de disciplinas. A tabela abaixo oferece uma alternativa textual e inclui percursos paralelos.
+As setas indicam pré-requisitos conceituais úteis, não uma ordem obrigatória de disciplinas. A tabela acima apresenta percursos paralelos. No diagrama, matemática e estatística fundamentam a modelagem preditiva; estatística e análise de dados fundamentam o desenho de pesquisa; programação fundamenta análise de dados e bancos de dados; análise de dados também fundamenta a modelagem preditiva. O desenho de pesquisa fundamenta a análise causal; a modelagem preditiva fundamenta a validação independente; validação e análise causal fundamentam os domínios especializados.
 
 <a id="part-4"></a>
 

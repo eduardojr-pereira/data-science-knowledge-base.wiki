@@ -36,7 +36,12 @@ Continue em [IA Generativa e Grandes Modelos de Linguagem](https://github.com/ed
 - [Aprendizado Profundo](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Aprendizado-Profundo)
 - [Validação e Avaliação de Modelos](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Valida%C3%A7%C3%A3o-e-Avalia%C3%A7%C3%A3o-de-Modelos)
 
-**Notebook para praticar** · [12_transformers_atencao_bert.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/06_natural_language_processing/12_transformers_atencao_bert.ipynb)
+## Materiais de estudo
+
+- **Guia técnico** · [06_bow_tfidf_ngramas.pdf](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/06_natural_language_processing/reference_materials/06_bow_tfidf_ngramas.pdf)
+- **Notebook prático** · [06_bow_tfidf_ngramas.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/06_natural_language_processing/06_bow_tfidf_ngramas.ipynb)
+
+**Aprofundamento** · [12_transformers_atencao_bert.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/06_natural_language_processing/12_transformers_atencao_bert.ipynb)
 
 ## Referências
 

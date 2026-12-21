@@ -32,7 +32,10 @@ Continue em [Engenharia e Qualidade de Dados](https://github.com/eduardojr-perei
 - [Bancos de Dados Relacionais e NoSQL](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Bancos-de-Dados-Relacionais-e-NoSQL)
 - [Big Data e Processamento Distribuído](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Big-Data-e-Processamento-Distribu%C3%ADdo)
 
-**Notebook para praticar** · [05_pandas.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/01_python_programming/05_pandas.ipynb)
+## Materiais de estudo
+
+- **Guia técnico** · [06_pandas.pdf](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/01_python_programming/reference_materials/06_pandas.pdf)
+- **Notebook prático** · [05_pandas.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/01_python_programming/05_pandas.ipynb)
 
 ## Referências
 

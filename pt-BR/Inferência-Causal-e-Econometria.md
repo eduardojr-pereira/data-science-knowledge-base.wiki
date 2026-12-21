@@ -20,6 +20,11 @@ Observamos apenas um resultado por pessoa. A motivação pode afetar tanto a mat
 
 Em um painel fictício, a renda média dos mesmos participantes passa de 1.800 para 2.100 unidades monetárias. No grupo de comparação, passa de 2.000 para 2.150. Sob tendências paralelas na ausência do curso, a média contrafactual dos participantes é 1.950.
 
+| Grupo | Antes | Depois |
+|---|---:|---:|
+| Participantes | 1.800 | 2.100 |
+| Comparação | 2.000 | 2.150 |
+
 $$
 \widehat{\mathrm{DiD}}=(2100-1800)-(2150-2000)=150
 $$
@@ -34,7 +39,10 @@ Efeitos fixos individuais absorvem diferenças estáveis. Efeitos de tempo absor
 
 [Método Científico e Desenho de Pesquisa](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/M%C3%A9todo-Cient%C3%ADfico-e-Desenho-de-Pesquisa) · [Probabilidade e Inferência Estatística](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Probabilidade-e-Infer%C3%AAncia-Estat%C3%ADstica) · [Interpretabilidade de Modelos](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Interpretabilidade-de-Modelos)
 
-**Notebook para praticar** · [04_amostragem_e_experimentos.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/03_statistics/04_amostragem_e_experimentos.ipynb)
+## Materiais de estudo
+
+- **Guia técnico** · [04_amostragem_e_experimentos.pdf](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/03_statistics/reference_materials/04_amostragem_e_experimentos.pdf)
+- **Notebook prático** · [04_amostragem_e_experimentos.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/03_statistics/04_amostragem_e_experimentos.ipynb) (pré-requisito de desenho de pesquisa; não reproduz o exemplo de diferenças em diferenças)
 
 ## Referências
 

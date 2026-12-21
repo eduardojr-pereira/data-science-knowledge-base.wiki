@@ -38,7 +38,10 @@ Continue em [Operações de Machine Learning](https://github.com/eduardojr-perei
 - [Validação e Avaliação de Modelos](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Valida%C3%A7%C3%A3o-e-Avalia%C3%A7%C3%A3o-de-Modelos)
 - [Aplicações Práticas](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Aplica%C3%A7%C3%B5es-Pr%C3%A1ticas)
 
-**Notebook para praticar** · [17_interpretabilidade_reprodutibilidade.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/05_machine_learning/17_interpretabilidade_reprodutibilidade.ipynb)
+## Materiais de estudo
+
+- **Guia técnico** · [17_interpretabilidade_reprodutibilidade.pdf](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/05_machine_learning/reference_materials/17_interpretabilidade_reprodutibilidade.pdf)
+- **Notebook prático** · [17_interpretabilidade_reprodutibilidade.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/05_machine_learning/17_interpretabilidade_reprodutibilidade.ipynb)
 
 ## Referências
 
