@@ -6,9 +6,9 @@
 
 ## From physical scenes to pixels
 
-Image filtering can replace each interior pixel with the mean of its neighbors. Compare a flat patch with a sharp edge. Where does smoothing erase detail?
-
 An image is a sampled measurement of light after interaction with a scene, optics, a sensor and processing. A pixel array does not uniquely determine the physical scene. Illumination, viewpoint, exposure, motion and sensor noise can alter appearance without changing object identity. Color spaces encode channels for different purposes; a grayscale conversion discards chromatic information. Sampling and resampling can introduce aliasing when high spatial frequencies are not sufficiently filtered.
+
+Image filtering can replace each interior pixel with the mean of its neighbors. Compare a flat patch with a sharp edge. Where does smoothing erase detail?
 
 Classical image processing uses local filters, gradients, morphology, geometric transformations and descriptors. Convolutional filtering combines neighboring measurements with a kernel. Boundary conditions change results near borders. A linear smoothing filter can suppress noise but blur edges; gradient filters emphasize local changes and may amplify noise. A visual representation must be selected according to the task and expected transformations rather than an assumption of universal invariance.
 

@@ -30,7 +30,7 @@ Para reproduzir 4,83, confira se a implementação suaviza as frequências docum
 
 ## Teste um par mínimo
 
-Compare “o atendimento foi bom” com “o atendimento nunca foi bom”. A contagem de “bom” permanece constante. Uma regra que elimina “nunca” pode tornar as entradas idênticas. Inspecione os tokens antes de comparar uma referência lexical com um codificador contextual. Mantenha paráfrases da mesma avaliação na mesma partição.
+Compare “o atendimento foi bom” com “o atendimento nunca foi bom”. “Bom” aparece uma vez nas duas avaliações. Qual palavra muda o sentido? Uma regra que elimina “nunca” pode tornar as entradas idênticas. Inspecione os tokens antes de comparar uma referência lexical com um codificador contextual. Mantenha paráfrases da mesma avaliação na mesma partição.
 
 Continue em [IA Generativa e Grandes Modelos de Linguagem](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/IA-Generativa-e-Grandes-Modelos-de-Linguagem).
 

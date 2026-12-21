@@ -6,11 +6,15 @@
 
 ## Fairness and accountability
 
-Calibration trade-offs arise when the same score must carry the same meaning across groups and a decision rule must also equalize error rates. Check these requirements separately.
+Calibration trade-offs arise when the same score must carry the same meaning across groups and a decision rule must also equalize error rates. Check these requirements separately. If the same score means the same risk in both groups, will the error rates match?
 
 Data and labels are products of measurement and institutional processes. Selection, historical decisions, incomplete coverage, proxy variables and labeling error can produce unequal consequences. Fairness is not a single universal scalar: demographic parity compares positive decision rates, equal opportunity compares true-positive rates, and equalized odds compares true- and false-positive rates across groups. Calibration concerns the relationship between predicted probabilities and observed event frequencies. These criteria can conflict, particularly under differing base rates and imperfect prediction. The chosen criterion must be justified in the decision context, with the affected populations and uncertainty explicitly considered.
 
 A model is only one part of a decision system. Document intended and excluded uses, error costs, appeal mechanisms, human oversight and consequences of feedback. A statistically accurate prediction may support a harmful or unjustified intervention. Removing a sensitive column does not prevent other inputs from acting as proxies.
+
+For example, in a synthetic audit, group A has 80 true positives among 100 actual positives and group B has 30 among 50. Their true-positive rates are 0.8 and 0.6, a gap of 0.2. This alone does not determine fairness: uncertainty, false-positive rates, selection of groups, label quality and downstream consequences must be examined. A documented disparity is evidence for investigation, not automatic proof of a specific cause.
+
+Now suppose A has 10 false positives among 200 actual negatives and B has 8 among 80. The false-positive rates are 5% and 10%. Which group faces more false alarms per 100 negatives? Explain why comparing counts alone reverses the conclusion.
 
 ## Privacy and governance
 
@@ -25,10 +29,6 @@ Ethical governance is broader than legal compliance. Applicable laws and license
 ## Reproducibility and independent evidence
 
 A reproducible analysis records data identities and access restrictions, transformations, environment, code, randomization, evaluation design, results and limitations. A checksum establishes identity of bytes, not scientific validity. A fixed seed may aid rerunning but does not guarantee identical results across all numerical platforms. Distinguish repeat execution of an analysis from independent replication of a scientific finding using new evidence. When data cannot be shared, document why and provide an authorized validation route rather than claiming unrestricted reproducibility.
-
-For example, in a synthetic audit, group A has 80 true positives among 100 actual positives and group B has 30 among 50. Their true-positive rates are 0.8 and 0.6, a gap of 0.2. This alone does not determine fairness: uncertainty, false-positive rates, selection of groups, label quality and downstream consequences must be examined. A documented disparity is evidence for investigation, not automatic proof of a specific cause.
-
-Now suppose A has 10 false positives among 200 actual negatives and B has 8 among 80. The false-positive rates are 5% and 10%. Which group faces more false alarms per 100 negatives? Explain why comparing counts alone reverses the conclusion.
 
 ## Make a result independently checkable
 

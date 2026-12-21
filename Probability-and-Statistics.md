@@ -26,7 +26,7 @@ A confidence interval is produced by a procedure with a specified repeated-sampl
 
 ## Worked example: base rates
 
-In a hypothetical population of 10,000 people, 100 have a condition. A test has 90% sensitivity and 95% specificity. In expectation there are 90 true positives and 495 false positives. The positive predictive value is only 90/585≈15.38%. This is a mathematical illustration, not evidence about any clinical test. The result changes with prevalence and test performance; population transport and sampling must be justified.
+In a hypothetical population of 10,000 people, 100 have a condition. A test has 90% sensitivity and 95% specificity. In expectation there are 90 true positives and 495 false positives. Among the 585 expected positive results, 90 are true positives. The positive predictive value is only 90/585≈15.38%. This is a mathematical illustration, not evidence about any clinical test. The result changes with prevalence and test performance; population transport and sampling must be justified.
 
 ## Update an uncertain rate
 

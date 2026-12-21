@@ -18,7 +18,11 @@ $$
 
 Ensembles combinam previsões de vários modelos. Bagging e boosting diferem na forma como os modelos aprendem com os dados.
 
-A regressão linear usa um preditor linear aditivo; a regressão logística aplica a inversa da função logit (função logística) ao preditor linear $\eta=\beta_0+\boldsymbol{x}^{\mathsf{T}}\boldsymbol{\beta}$ para modelar probabilidades binárias: $p=1/(1+e^{-\eta})$. Equivalentemente, a função de ligação logit é $\mathrm{logit}(p)=\ln(p/(1-p))=\eta$. Árvores particionam recursivamente o espaço de atributos, permitindo interações e não linearidades, mas com possível variância elevada. Bagging combina estimativas ajustadas em dados reamostrados; florestas aleatórias também aleatorizam a seleção de atributos. Boosting constrói sequencialmente um conjunto aditivo para melhorar uma perda. Métodos de kernel representam similaridade em um espaço de atributos induzido. Métodos de vizinhos próximos dependem criticamente da escala, distância e dimensionalidade.
+A regressão linear usa um preditor linear aditivo; a regressão logística aplica a inversa da função logit (função logística) ao preditor linear $\eta=\beta_0+\boldsymbol{x}^{\mathsf{T}}\boldsymbol{\beta}$ para modelar probabilidades binárias: $p=1/(1+e^{-\eta})$. Equivalentemente, a função de ligação logit é $\mathrm{logit}(p)=\ln(p/(1-p))=\eta$.
+
+Árvores particionam recursivamente o espaço de atributos, permitindo interações e não linearidades, mas com possível variância elevada. Bagging combina estimativas ajustadas em dados reamostrados; florestas aleatórias também aleatorizam a seleção de atributos. Boosting constrói sequencialmente um conjunto aditivo para melhorar uma perda.
+
+Métodos de kernel representam similaridade em um espaço de atributos induzido. Métodos de vizinhos próximos dependem criticamente da escala, distância e dimensionalidade.
 
 Métodos de agrupamento exigem uma noção de estrutura. K-means minimiza distâncias euclidianas quadráticas intragrupo e favorece grupos compactos sob sua geometria; métodos de densidade usam densidade de vizinhança e podem marcar pontos como ruído. Um agrupamento não é automaticamente uma classe real. Avalie estabilidade, sensibilidade ao pré-processamento e relevância para a pergunta científica, em vez de tratar uma métrica interna como verdade de referência.
 

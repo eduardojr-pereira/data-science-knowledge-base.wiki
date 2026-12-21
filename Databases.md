@@ -14,9 +14,9 @@ A query expresses operations such as selection, projection, joins and aggregatio
 
 ACID describes atomicity, consistency with invariants, isolation and durability. Isolation levels differ in the concurrent anomalies they prevent; serializability requires outcomes equivalent to some serial transaction order. Indexes trade write and storage overhead for access efficiency; query planners choose physical execution strategies based on available statistics and operators.
 
-Key-value stores prioritize lookup by key; document stores represent nested records; graph stores make traversals explicit; wide-column models organize data by access patterns. NoSQL does not imply absence of schema, transactions or consistency. Choose based on access paths, constraints, concurrency and failure behavior, not on a universal hierarchy of database technologies. Distributed guarantees are treated in the article on distributed processing.
-
 Atomicity means that a transaction takes effect as a whole or not at all. Consistency means that a correctly specified transaction preserves required invariants from a valid initial state. Isolation governs which effects of concurrent transactions can be observed, and durability means committed effects survive failures covered by the system guarantee. ACID does not guarantee that application logic expresses the correct scientific or business rules.
+
+Key-value stores prioritize lookup by key; document stores represent nested records; graph stores make traversals explicit; wide-column models organize data by access patterns. NoSQL does not imply absence of schema, transactions or consistency. Choose based on access paths, constraints, concurrency and failure behavior, not on a universal hierarchy of database technologies. Distributed guarantees are treated in the article on distributed processing.
 
 ## Worked example: join multiplication
 

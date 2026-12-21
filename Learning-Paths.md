@@ -33,7 +33,7 @@ Progress is demonstrated by explaining assumptions and deriving a result, not by
 
 Combine measurement, exploratory analysis, data modeling and scientific design. Explain the unit of analysis, detect a join that duplicates observations, compare rates with consistent denominators and distinguish prediction from causal identification. Then formulate a simple model, choose a loss and evaluation protocol, inspect residuals and quantify uncertainty. A valid negative result is preferable to an impressive score obtained from a contaminated evaluation.
 
-The dependency graph is conceptual rather than a rigid schedule. A learner who already knows calculus may study probability and database design concurrently. Causal analysis benefits from statistical inference and research design; predictive modeling benefits from mathematical optimization, data preparation and independent validation.
+A learner who already knows calculus may study probability and database design concurrently. Causal analysis benefits from statistical inference and research design; predictive modeling benefits from mathematical optimization, data preparation and independent validation.
 
 ```mermaid
 flowchart TD

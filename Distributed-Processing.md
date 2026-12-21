@@ -12,7 +12,7 @@ Partitioning divides data or work; replication creates copies for availability, 
 
 ## Failure and consistency
 
-Idempotency means that processing the same event again leaves the same final state. Test it by replaying a payment with its original event ID and checking the balance.
+Test idempotency by replaying a payment with its original event ID. Do the balance and notification count remain correct?
 
 Networks can delay, lose or partition communication; processes may fail independently. The CAP impossibility result concerns the simultaneous guarantees of atomic consistency (linearizability) and availability during network partitions in its specified model. It is not simply a permanent choice of any two marketing labels. Different operations and failure conditions can have different guarantees. Read consistency, transaction isolation and durability are distinct concepts.
 

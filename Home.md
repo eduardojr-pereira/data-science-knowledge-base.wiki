@@ -6,7 +6,7 @@
 
 ## A scientific perspective on data science
 
-Data science integrates mathematical reasoning, statistical inference, computation and knowledge of the domain to learn from observations and support decisions. A dataset is not a neutral description of reality: its variables, sampling process, measurement procedures and omissions determine what may reasonably be inferred. The first question is not which algorithm to use, but what question the evidence can answer.
+Data science integrates mathematical reasoning, statistical inference, computation and knowledge of the domain to learn from observations and support decisions. A dataset is not a neutral description of reality: its variables, sampling process, measurement procedures and omissions determine what may reasonably be inferred. Before choosing an algorithm, ask what the data can tell you: who was observed, what was measured and who was left out.
 
 Three goals recur across the field. Description summarizes observed patterns; prediction estimates unknown or future outcomes; causal inference investigates how outcomes would change under interventions. These goals may use overlapping techniques, but the evidence required for each is different. A predictive association does not establish the consequence of intervening on its predictors.
 

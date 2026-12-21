@@ -20,7 +20,7 @@ Plot the observations in time order and compare like seasons. A decomposition se
 
 In a rolling origin evaluation, advance the information cutoff and keep the forecast horizon fixed. Here each Monday starts a new two-week forecast.
 
-For each origin $t$, fit using only data available then. Compare the prediction for $t+h$ with the eventual observation. Move forward one period and repeat. Use the last known value or the corresponding season of the previous cycle as a baseline.
+For each Monday origin $t$, fit the model using only data available by the order deadline. Issue both weekly forecasts at that point. Compare the prediction for $t+h$ with the eventual observation. Move forward one period and repeat. Use the last known value or the corresponding season of the previous cycle as a baseline.
 
 $$
 e_{t,h}=y_{t+h}-\hat y_{t+h\mid t}

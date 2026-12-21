@@ -20,7 +20,7 @@ Trace as observações em ordem temporal e compare períodos sazonais equivalent
 
 Na avaliação com origem móvel, avance a data de corte dos dados e mantenha fixo o horizonte de previsão. Aqui, cada segunda-feira inicia uma nova previsão de duas semanas.
 
-Para cada origem $t$, ajuste com os dados disponíveis naquele instante. Compare a previsão para $t+h$ com a observação posterior. Avance um período e repita. Use o último valor conhecido ou a estação correspondente do ciclo anterior como referência.
+A cada segunda-feira, na origem $t$, ajuste o modelo apenas com os dados disponíveis até o prazo do pedido. Emita as duas previsões semanais nesse instante. Compare a previsão para $t+h$ com a observação posterior. Avance um período e repita. Use o último valor conhecido ou a estação correspondente do ciclo anterior como referência.
 
 $$
 e_{t,h}=y_{t+h}-\hat y_{t+h\mid t}

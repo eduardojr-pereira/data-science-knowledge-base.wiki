@@ -6,9 +6,9 @@
 
 ## De cenas físicas a pixels
 
-A filtragem de imagens pode substituir cada pixel interno pela média dos vizinhos. Compare uma região uniforme com uma borda nítida. Onde a suavização apaga detalhes?
-
 Uma imagem é uma medida amostrada da luz após interação com uma cena, óptica, sensor e processamento. Uma matriz de pixels não determina unicamente a cena física. Iluminação, ponto de vista, exposição, movimento e ruído do sensor podem alterar aparência sem mudar identidade do objeto. Espaços de cor codificam canais para finalidades distintas; converter para tons de cinza descarta informação cromática. Amostragem e reamostragem podem introduzir aliasing quando frequências espaciais elevadas não são suficientemente filtradas.
+
+A filtragem de imagens pode substituir cada pixel interno pela média dos vizinhos. Compare uma região uniforme com uma borda nítida. Onde a suavização apaga detalhes?
 
 O processamento clássico de imagens usa filtros locais, gradientes, morfologia, transformações geométricas e descritores. A filtragem por convolução combina medidas vizinhas com um kernel. Condições de contorno mudam resultados próximos às bordas. Um filtro linear de suavização pode reduzir ruído, mas desfocar bordas; filtros de gradiente enfatizam mudanças locais e podem amplificar ruído. Uma representação visual deve ser escolhida segundo a tarefa e as transformações esperadas, não por hipótese de invariância universal.
 

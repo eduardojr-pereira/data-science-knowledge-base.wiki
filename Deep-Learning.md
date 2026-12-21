@@ -26,7 +26,7 @@ Transfer learning reuses representations learned on a source task or distributio
 
 ## Worked example: a gradient step
 
-For one synthetic scalar observation x=2, y=1, let the model predict wx, and let L=(wx−y)²/2. At w=0.25 the prediction is 0.5, the loss is 0.125 and the gradient is (wx−y)x=−1. A gradient step with learning rate 0.1 gives w=0.35, prediction 0.7 and loss 0.045. The loss decreases on this example; no claim about generalization follows. For deep nonconvex networks, the same local rule does not guarantee descent for arbitrary step sizes or global optimality.
+For one synthetic scalar observation x=2, y=1, let the model predict wx, and let L=(wx−y)²/2. At w=0.25 the prediction is 0.5, the loss is 0.125 and the gradient is (wx−y)x=−1. The optimizer uses that gradient and a learning rate of 0.1 to update the weight to w=0.35, yielding prediction 0.7 and loss 0.045. The loss decreases on this example; no claim about generalization follows. For deep nonconvex networks, the same local rule does not guarantee descent for arbitrary step sizes or global optimality.
 
 ## Trace a gradient through depth
 

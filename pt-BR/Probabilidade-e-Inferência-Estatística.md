@@ -26,7 +26,7 @@ Um intervalo de confiança é produzido por um procedimento com cobertura especi
 
 ## Exemplo resolvido: taxas de base
 
-Em uma população hipotética de 10.000 pessoas, 100 têm uma condição. Um teste tem sensibilidade de 90% e especificidade de 95%. Em esperança há 90 verdadeiros positivos e 495 falsos positivos. O valor preditivo positivo é apenas 90/585≈15,38%. Trata-se de uma ilustração matemática, não de evidência sobre qualquer teste clínico. O resultado muda com a prevalência e o desempenho do teste; a transportabilidade entre populações e a amostragem devem ser justificadas.
+Em uma população hipotética de 10.000 pessoas, 100 têm uma condição. Um teste tem sensibilidade de 90% e especificidade de 95%. Em média, há 90 verdadeiros positivos e 495 falsos positivos. Entre os 585 resultados positivos esperados, 90 correspondem a pessoas com a condição. O valor preditivo positivo é apenas 90/585≈15,38%. Trata-se de uma ilustração matemática, não de evidência sobre qualquer teste clínico. O resultado muda com a prevalência e o desempenho do teste; a transportabilidade entre populações e a amostragem devem ser justificadas.
 
 ## Atualize uma taxa incerta
 

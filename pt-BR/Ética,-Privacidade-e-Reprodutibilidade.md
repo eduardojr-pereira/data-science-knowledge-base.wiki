@@ -6,11 +6,15 @@
 
 ## Equidade e responsabilidade
 
-Compromissos de calibração surgem quando se exige que um mesmo escore tenha o mesmo significado entre grupos e que a regra de decisão também iguale as taxas de erro. Avalie cada exigência separadamente.
+Compromissos de calibração surgem quando se exige que um mesmo escore tenha o mesmo significado entre grupos e que a regra de decisão também iguale as taxas de erro. Avalie cada exigência separadamente. Se o mesmo escore indicar o mesmo risco nos dois grupos, as taxas de erro também serão iguais?
 
 Dados e rótulos são produtos de mensuração e processos institucionais. Seleção, decisões históricas, cobertura incompleta, variáveis proxy e erro de rotulação podem gerar consequências desiguais. Equidade não é um escalar universal: paridade demográfica compara taxas de decisão positiva, igualdade de oportunidade compara taxas de verdadeiros positivos e equalized odds compara taxas de verdadeiros e falsos positivos entre grupos. Calibração trata da relação entre probabilidades previstas e frequências observadas. Esses critérios podem conflitar, particularmente sob taxas de base diferentes e predição imperfeita. O critério escolhido deve ser justificado no contexto decisório, com populações afetadas e incerteza explicitamente consideradas.
 
 Um modelo é apenas parte de um sistema de decisão. Documente usos pretendidos e excluídos, custos de erro, mecanismos de recurso, supervisão humana e consequências de retroalimentação. Uma previsão estatisticamente acurada pode sustentar intervenção nociva ou injustificada. Remover uma coluna sensível não impede outras entradas de atuar como proxies.
+
+Por exemplo, em uma auditoria sintética, o grupo A tem 80 verdadeiros positivos entre 100 positivos reais e o grupo B tem 30 entre 50. As taxas de verdadeiros positivos são 0,8 e 0,6, diferença de 0,2. Isso isoladamente não determina equidade: incerteza, taxas de falsos positivos, seleção dos grupos, qualidade dos rótulos e consequências posteriores devem ser examinadas. Disparidade documentada é evidência para investigação, não prova automática de causa específica.
+
+Suponha agora que A tenha 10 falsos positivos entre 200 negativos reais e B tenha 8 entre 80. As taxas de falsos positivos são 5% e 10%. Qual grupo enfrenta mais alarmes falsos por 100 negativos? Explique por que comparar apenas as contagens inverte a conclusão.
 
 ## Privacidade e governança
 
@@ -25,10 +29,6 @@ Governança ética é mais ampla que conformidade legal. Leis e licenças aplic�
 ## Reprodutibilidade e evidência independente
 
 Uma análise reprodutível registra identidades e restrições de acesso aos dados, transformações, ambiente, código, aleatorização, desenho avaliativo, resultados e limitações. Um checksum estabelece identidade de bytes, não validade científica. Uma semente fixa pode ajudar a reexecutar, mas não garante resultados idênticos em todas as plataformas numéricas. Diferencie repetição da execução de uma análise de replicação independente de uma descoberta científica com novas evidências. Quando dados não puderem ser compartilhados, documente a razão e ofereça via autorizada de validação em vez de alegar reprodutibilidade irrestrita.
-
-Por exemplo, em uma auditoria sintética, o grupo A tem 80 verdadeiros positivos entre 100 positivos reais e o grupo B tem 30 entre 50. As taxas de verdadeiros positivos são 0,8 e 0,6, diferença de 0,2. Isso isoladamente não determina equidade: incerteza, taxas de falsos positivos, seleção dos grupos, qualidade dos rótulos e consequências posteriores devem ser examinadas. Disparidade documentada é evidência para investigação, não prova automática de causa específica.
-
-Suponha agora que A tenha 10 falsos positivos entre 200 negativos reais e B tenha 8 entre 80. As taxas de falsos positivos são 5% e 10%. Qual grupo enfrenta mais alarmes falsos por 100 negativos? Explique por que comparar apenas as contagens inverte a conclusão.
 
 ## Permita a conferência independente
 

@@ -30,7 +30,7 @@ To reproduce 4.83, check whether the implementation smooths document frequencies
 
 ## Test a minimal pair
 
-Compare “the service was good” with “the service was never good”. The count of “good” stays fixed. A preprocessing rule that drops “never” can make the inputs identical. Inspect the tokens before comparing a lexical baseline with a contextual encoder. Keep paraphrases of the same review in the same split.
+Compare “the service was good” with “the service was never good”. Both reviews contain “good” once. Which word changes the meaning? A preprocessing rule that drops “never” can make the inputs identical. Inspect the tokens before comparing a lexical baseline with a contextual encoder. Keep paraphrases of the same review in the same split.
 
 Continue with [Generative AI and Large Language Models](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Generative-AI-and-Large-Language-Models).
 

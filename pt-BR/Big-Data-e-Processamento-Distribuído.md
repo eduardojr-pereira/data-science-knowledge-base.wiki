@@ -12,7 +12,7 @@ O particionamento divide dados ou trabalho; a replicação cria cópias para dis
 
 ## Falhas e consistência
 
-Idempotência significa que reprocessar o mesmo evento preserva o estado final. Teste essa propriedade reenviando um pagamento com o ID original e conferindo o saldo.
+Teste a idempotência reenviando um pagamento com o ID original. O saldo e o número de notificações continuam corretos?
 
 Redes podem atrasar, perder ou particionar comunicações; processos podem falhar independentemente. O resultado de impossibilidade CAP trata das garantias simultâneas de consistência atômica (linearizabilidade) e disponibilidade durante partições de rede no modelo especificado. Não é simplesmente escolha permanente de quaisquer dois rótulos comerciais. Operações e condições de falha distintas podem ter garantias diferentes. Consistência de leitura, isolamento transacional e durabilidade são conceitos distintos.
 

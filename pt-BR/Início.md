@@ -6,7 +6,7 @@
 
 ## Uma perspectiva científica da Ciência de Dados
 
-A Ciência de Dados integra raciocínio matemático, inferência estatística, computação e conhecimento do domínio para aprender com observações e subsidiar decisões. Um conjunto de dados não é uma descrição neutra da realidade: suas variáveis, processo amostral, procedimentos de mensuração e omissões determinam o que se pode razoavelmente inferir. A primeira pergunta não é qual algoritmo usar, mas qual pergunta as evidências permitem responder.
+A Ciência de Dados integra raciocínio matemático, inferência estatística, computação e conhecimento do domínio para aprender com observações e subsidiar decisões. Um conjunto de dados não é uma descrição neutra da realidade: suas variáveis, processo amostral, procedimentos de mensuração e omissões determinam o que se pode razoavelmente inferir. Antes de escolher um algoritmo, pergunte o que os dados permitem concluir: quem foi observado, o que se mediu e quem ficou de fora.
 
 Três objetivos são recorrentes na área. A descrição sintetiza padrões observados; a predição estima desfechos desconhecidos ou futuros; a inferência causal investiga como desfechos mudariam sob intervenções. Esses objetivos podem empregar técnicas semelhantes, mas exigem evidências diferentes. Uma associação preditiva não estabelece a consequência de intervir sobre seus preditores.
 

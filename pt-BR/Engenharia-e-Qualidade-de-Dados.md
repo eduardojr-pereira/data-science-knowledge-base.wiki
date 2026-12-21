@@ -32,7 +32,7 @@ O evento 103 aponta para o cliente 9, ausente do cadastro. A verificação de ca
 
 ## Reprocesse uma correção tardia
 
-Eventos tardios chegam após o período a que se referem. No exemplo a seguir, use os IDs A e B para as cobranças, B novamente para o reenvio e C para o estorno. Quais registros alteram o saldo?
+Considere agora outro lote, entregue ao longo de três dias. Eventos tardios chegam após o período a que se referem. No exemplo a seguir, use os IDs A e B para as cobranças, B novamente para o reenvio e C para o estorno. Quais registros alteram o saldo?
 
 Na segunda chegam cobranças de 1.000 e 600 centavos. Na terça uma tentativa de reenvio repete o segundo evento. Na quarta chega um estorno distinto de 200 centavos. O saldo líquido é 1.400 centavos. Somar todas as entregas produz 2.000. Deduplicar por valor em vez de identificador também descartaria compras legítimas de mesmo valor.
 

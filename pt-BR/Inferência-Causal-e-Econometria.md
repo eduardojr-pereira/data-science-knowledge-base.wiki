@@ -20,7 +20,7 @@ Observamos apenas um resultado por pessoa. A motivação pode afetar tanto a mat
 
 Neste exemplo, o método de diferenças em diferenças pressupõe tendências paralelas. Sem o curso, os dois grupos teriam a mesma variação média de renda. Os níveis iniciais podem diferir.
 
-Em um painel fictício, a renda média dos mesmos participantes passa de 1.800 para 2.100 unidades monetárias. No grupo de comparação, passa de 2.000 para 2.150. Sob tendências paralelas na ausência do curso, a média contrafactual dos participantes é 1.950.
+Em um painel fictício, a renda média dos mesmos participantes passa de 1.800 para 2.100 unidades monetárias. No grupo de comparação, passa de 2.000 para 2.150. A renda do grupo de comparação aumentou 150. Sob tendências paralelas na ausência do curso, somar esse acréscimo aos 1.800 iniciais dos participantes resulta em uma média contrafactual de 1.950.
 
 | Grupo | Antes | Depois |
 |---|---:|---:|

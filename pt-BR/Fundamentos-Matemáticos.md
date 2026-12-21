@@ -6,9 +6,9 @@
 
 ## Representação e geometria
 
-Para relacionar vetor e matriz, tome duas colunas de uma matriz como vetores. Verifique a ortogonalidade calculando o produto interno.
+Um vetor representa uma sequência ordenada de atributos numéricos; uma matriz representa uma transformação linear ou uma organização de observações. Em uma matriz de observações X com n linhas e p colunas, as linhas representam unidades observacionais e as colunas representam variáveis. Essa representação não torna todas as colunas comensuráveis: mudar uma unidade de medida pode alterar distâncias euclidianas, produtos internos e a importância relativa de uma variável em uma penalidade. A centralização remove a média amostral; dividir por um desvio padrão positivo produz valores adimensionais, mas é indefinido para variáveis constantes. Nenhuma dessas operações elimina confundimento.
 
-Um vetor representa um conjunto ordenado de atributos numéricos; uma matriz representa uma transformação linear ou uma organização de observações. Em uma matriz de observações X com n linhas e p colunas, as linhas representam unidades observacionais e as colunas representam variáveis. Essa representação não torna todas as colunas comensuráveis: mudar uma unidade de medida pode alterar distâncias euclidianas, produtos internos e a importância relativa de uma variável em uma penalidade. A centralização remove a média amostral; dividir por um desvio padrão positivo produz valores adimensionais, mas é indefinido para variáveis constantes. Nenhuma dessas operações elimina confundimento.
+Para relacionar vetor e matriz, tome duas colunas de uma matriz como vetores. Verifique a ortogonalidade calculando o produto interno.
 
 O produto interno conecta geometria e predição. Vetores ortogonais têm produto interno zero; colunas linearmente independentes fornecem coordenadas únicas em seu espaço gerado. O posto de uma matriz é a dimensão do espaço gerado por suas colunas ou, equivalentemente, por suas linhas. As colunas são linearmente independentes se a única combinação linear que resulta no vetor zero tem todos os coeficientes iguais a zero.
 

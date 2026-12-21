@@ -20,7 +20,7 @@ Only one outcome is observed per person. Motivation may affect both enrollment a
 
 Difference-in-differences relies here on parallel trends. Without training, the two groups would have experienced the same mean change in earnings. Their initial levels may differ.
 
-In a synthetic panel, the same participants move from 1,800 to 2,100 monetary units on average. A comparison group moves from 2,000 to 2,150. Under parallel untreated trends, the counterfactual mean for participants is 1,950.
+In a synthetic panel, the same participants move from 1,800 to 2,100 monetary units on average. A comparison group moves from 2,000 to 2,150. Earnings rose by 150 in the comparison group. Under parallel untreated trends, adding that change to the participants’ initial 1,800 gives a counterfactual mean of 1,950.
 
 | Group | Before | After |
 |---|---:|---:|

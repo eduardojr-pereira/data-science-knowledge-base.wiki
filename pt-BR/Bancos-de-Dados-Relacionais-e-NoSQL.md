@@ -14,9 +14,9 @@ Uma consulta expressa operações como seleção, projeção, junções e agrega
 
 ACID descreve atomicidade, consistência com invariantes, isolamento e durabilidade. Níveis de isolamento diferem nas anomalias concorrentes que evitam; a serializabilidade exige resultados equivalentes a alguma ordem serial de transações. Índices trocam sobrecarga de escrita e armazenamento por eficiência de acesso; planejadores escolhem estratégias físicas de execução segundo estatísticas e operadores disponíveis.
 
-Armazenamentos chave-valor priorizam busca por chave; bancos de documentos representam registros aninhados; bancos de grafos explicitam travessias; modelos de colunas largas organizam dados por padrões de acesso. NoSQL não implica ausência de esquema, transações ou consistência. Escolha segundo caminhos de acesso, restrições, concorrência e comportamento diante de falhas, não uma hierarquia universal de tecnologias. Garantias distribuídas são tratadas no artigo sobre processamento distribuído.
-
 Atomicidade significa que uma transação produz efeito integralmente ou não produz efeito. Consistência significa que uma transação corretamente especificada preserva invariantes exigidos a partir de um estado inicial válido. Isolamento rege quais efeitos de transações concorrentes podem ser observados, e durabilidade significa que os efeitos confirmados sobrevivem às falhas cobertas pela garantia do sistema. ACID não garante que a lógica da aplicação expresse as regras científicas ou de negócio corretas.
+
+Armazenamentos chave-valor priorizam busca por chave; bancos de documentos representam registros aninhados; bancos de grafos explicitam travessias; modelos de colunas largas organizam dados por padrões de acesso. NoSQL não implica ausência de esquema, transações ou consistência. Escolha segundo caminhos de acesso, restrições, concorrência e comportamento diante de falhas, não uma hierarquia universal de tecnologias. Garantias distribuídas são tratadas no artigo sobre processamento distribuído.
 
 ## Exemplo resolvido: multiplicação por junção
 

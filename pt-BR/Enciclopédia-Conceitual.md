@@ -6,7 +6,7 @@
 
 ## Índice conceitual
 
-Cada entrada direciona o leitor ao artigo responsável pela explicação. O mesmo conceito pode ser aplicado em vários domínios, mas sua definição não é duplicada aqui.
+Procure o termo pela inicial. Abra o artigo indicado para ler a explicação e use as relações ao fim do índice para continuar o estudo. Cada conceito tem um destino principal, mesmo quando se aplica a vários domínios.
 
 [A](#index-A) · [B](#index-B) · [C](#index-C) · [D](#index-D) · [E](#index-E) · [F](#index-F) · [G](#index-G) · [H](#index-H) · [I](#index-I) · [J](#index-J) · [L](#index-L) · [M](#index-M) · [N](#index-N) · [O](#index-O) · [P](#index-P) · [R](#index-R) · [S](#index-S) · [T](#index-T) · [V](#index-V)
 

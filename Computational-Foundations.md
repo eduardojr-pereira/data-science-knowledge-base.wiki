@@ -6,9 +6,9 @@
 
 ## Data structures and contracts
 
-Numerical precision matters when small increments disappear next to a large running total. Compare sums computed in opposite orders.
-
 Programming turns a conceptual algorithm into operations with defined inputs, outputs and invariants. Sequences preserve order; sets represent membership; mappings associate keys with values; graphs represent relationships. A data structure should reflect the required operations, not the popularity of a library. Mutability and aliasing matter: two references to the same mutable object may expose changes across apparently separate computations. An invariant is a property that remains true at specified points of an algorithm, such as before and after each loop iteration. A function with an explicit contract makes assumptions testable and reduces hidden state.
+
+Numerical precision matters when small increments disappear next to a large running total. Compare sums computed in opposite orders.
 
 A numerical algorithm additionally depends on finite precision, overflow, underflow and accumulation of rounding error. Floating-point equality is not a universal substitute for a tolerance appropriate to the quantity and its scale. Integer arithmetic is exact only within its represented range. An algorithm's mathematical correctness and an implementation's numerical reliability are distinct claims.
 
@@ -26,7 +26,7 @@ To compute a mean in one pass, maintain a sum and count, updating both for each 
 
 ## A test for a streaming mean
 
-Process 2, a missing value and 8 together. Now split the stream just before 8 and combine the two partial states. Both runs should give 5. Try a harder case with batches [2, 4] and [9]. Averaging the two batch means gives 6. Which information did that calculation discard?
+Process 2, a missing value and 8 together. Now split the stream just before 8 and combine the two partial states. Both runs should give 5. Try a harder case with batches [2, 4] and [9]. Averaging the two batch means gives 6. If you keep only the mean, how can you tell how many observations each batch represents?
 
 Continue with [Data Engineering and Quality](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Data-Engineering-and-Quality).
 

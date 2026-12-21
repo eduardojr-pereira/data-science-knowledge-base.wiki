@@ -6,9 +6,7 @@
 
 ## Separate three questions
 
-A local explanation concerns one prediction. In the example below, ask why the model flagged one trip.
-
-A model estimates delivery delays from distance, route and departure time. An analyst may ask which features support performance across the network, why a particular trip received a high score or whether rescheduling it would help. The first question concerns global behavior, the second concerns one prediction and the third requires evidence about an intervention.
+A model estimates delivery delays from distance, route and departure time. An analyst may ask which features support performance across the network, why a particular trip received a high score or whether rescheduling it would help. The first question concerns global behavior, the second concerns a local explanation of one prediction and the third requires evidence about an intervention.
 
 <a id="permutation-importance"></a>
 

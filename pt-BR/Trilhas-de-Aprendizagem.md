@@ -33,7 +33,7 @@ O progresso é demonstrado explicando hipóteses e derivando um resultado, não 
 
 Combine mensuração, análise exploratória, modelagem de dados e desenho científico. Explique a unidade de análise, detecte uma junção que duplica observações, compare taxas com denominadores consistentes e distinga predição de identificação causal. Em seguida, formule modelo simples, escolha perda e protocolo de avaliação, inspecione resíduos e quantifique incerteza. Um resultado negativo válido é preferível a escore impressionante obtido por avaliação contaminada.
 
-O grafo de dependências é conceitual, não cronograma rígido. Quem já conhece cálculo pode estudar probabilidade e desenho de bancos simultaneamente. A análise causal se beneficia de inferência estatística e desenho de pesquisa; a modelagem preditiva se beneficia de otimização matemática, preparação de dados e validação independente.
+Quem já conhece cálculo pode estudar probabilidade e desenho de bancos simultaneamente. A análise causal se beneficia de inferência estatística e desenho de pesquisa; a modelagem preditiva se beneficia de otimização matemática, preparação de dados e validação independente.
 
 ```mermaid
 flowchart TD

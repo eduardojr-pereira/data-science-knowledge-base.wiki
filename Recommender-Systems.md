@@ -67,7 +67,7 @@ Here $\lambda\geq0$ controls the penalty. The intercept is not penalized in this
 
 ## Retrieval, ranking and evaluation
 
-At scale, retrieving a manageable candidate set and then ranking it is a common design. Candidate retrieval limits what a ranker can recover: if a relevant item is omitted, re-ranking cannot make it appear. Evaluation should specify the candidate universe, eligibility filters, feedback definition, time horizon, and whether negatives are sampled. Results obtained from different candidate pools may not be directly comparable.
+At scale, retrieving a manageable candidate set and then ranking it is a common design. If retrieval leaves a relevant item out of the candidate set, the ranking stage cannot place it in the final list. Evaluation should specify the candidate universe, eligibility filters, feedback definition, time horizon, and whether negatives are sampled. Results obtained from different candidate pools may not be directly comparable.
 
 Let $A_K$ be the recommended set of $K$ distinct items and $G$ the set judged relevant under a declared evaluation protocol. For nonempty $G$,
 

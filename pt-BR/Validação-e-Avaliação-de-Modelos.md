@@ -48,7 +48,7 @@ $$
 \widehat R_{CV}=\frac{1}{n}\sum_{k=1}^{K}\sum_{i\in I_k}L(y_i,f^{(-k)}(x_i)).
 $$
 
-A expressão diz respeito ao procedimento de treinamento com o tamanho amostral de cada partição, e não necessariamente ao modelo exato reajustado com todas as observações. Os escores compartilham observações de treinamento; tratá-los como réplicas independentes subestima ou caracteriza inadequadamente a incerteza.
+Em cada rodada, o modelo é ajustado nas observações fora do bloco reservado para avaliação. A expressão diz respeito ao procedimento de treinamento com o tamanho amostral do conjunto de treinamento de cada rodada, e não necessariamente ao modelo exato reajustado com todas as observações. Os escores compartilham observações de treinamento; tratá-los como réplicas independentes subestima ou caracteriza inadequadamente a incerteza.
 
 Selecionar o menor erro de validação entre muitas configurações pode provocar sobreajuste ao próprio critério de seleção (Cawley e Talbot, 2010). A validação cruzada aninhada enfrenta esse problema selecionando todos os hiperparâmetros dentro de cada partição externa de treinamento por meio de validação interna. A partição externa de teste é usada apenas para avaliar o pipeline resultante. Para um ajuste final de produção, retreina-se segundo um procedimento de seleção definido separadamente com os dados de desenvolvimento disponíveis. Um holdout final intocado pode fornecer uma estimativa independente adicional; se usado no ajuste de decisões, deixa de ser intocado.
 

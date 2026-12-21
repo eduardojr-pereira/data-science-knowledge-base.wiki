@@ -6,8 +6,6 @@
 
 ## Dos tokens às respostas
 
-Um modelo autorregressivo constrói a sequência passo a passo. Cada token gerado passa a integrar o contexto da previsão seguinte.
-
 Um modelo de linguagem autorregressivo atribui probabilidades ao próximo token a partir do contexto e dos tokens anteriores. Um token pode representar parte de uma palavra. A probabilidade de uma sequência segue a regra da cadeia. Aqui $c$ inclui a pergunta e os materiais recuperados.
 
 $$
@@ -22,15 +20,15 @@ Na geração aumentada por recuperação (RAG), uma busca fornece trechos que o 
 
 Imagine dois guias fictícios de um curso. A edição de 2024 exige 20 horas e a de 2025 exige 24. A pergunta é sobre 2025. Divida os guias em trechos que mantenham edição, seção e fonte. Recupere candidatos, confira as datas e forneça os trechos selecionados ao gerador.
 
+O guia de 2025 exige 24 horas. Se a busca trouxer apenas a edição de 2024, confira o índice e o filtro de ano. Se o modelo receber as duas edições e responder “20 horas”, verifique qual trecho ele usou. Se nenhum trecho sustentar a resposta, indique o que falta. Uma citação só ajuda o leitor quando o trecho citado sustenta a afirmação.
+
 <a id="evaluate-evidence"></a>
 
 ## Avalie cada etapa
 
-## Avalie cada etapa
+Em um teste fictício com 20 perguntas respondíveis, a busca encontra evidência para 16. Dessas respostas, 12 estão corretas e fundamentadas. A taxa de recuperação é 80%, o acerto condicional é 75% e o acerto fundamentado de ponta a ponta é 60%. Conte também afirmações sem apoio. Fixe a versão do acervo, a profundidade da busca e a rubrica de avaliação ao comparar sistemas.
 
 Pergunte quantas horas a edição de 2026 exige. Nenhum dos guias cobre esse ano. Considere uma abstenção correta quando a resposta explicitar a falta de evidência. Calcule a taxa de abstenção nas perguntas sem resposta separadamente dos 20 casos respondíveis.
-
-Em um teste fictício com 20 perguntas respondíveis, a busca encontra evidência para 16. Dessas respostas, 12 estão corretas e fundamentadas. A taxa de recuperação é 80%, o acerto condicional é 75% e o acerto fundamentado de ponta a ponta é 60%. Teste separadamente perguntas sem resposta e conte afirmações sem apoio. Fixe a versão do acervo, a profundidade da busca e a rubrica de avaliação ao comparar sistemas.
 
 ## Artigos relacionados
 

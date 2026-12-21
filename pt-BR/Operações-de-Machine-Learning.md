@@ -12,7 +12,7 @@ Uma loja prevê devoluções em até 30 dias após a compra. Para cada previsão
 
 ## Diferencie falha na entrada de mudança na população
 
-Suponha que os prazos de entrega ausentes passem de 2% para 12% em dois lotes de 1.000 pedidos. São 100 ausências adicionais. Compare primeiro o cálculo das variáveis no treino e em produção para os mesmos pedidos. Se uma versão do aplicativo deixou de enviar horários, corrija a entrada e reprocesse os registros afetados antes de considerar novo treino.
+Em dois lotes de 1.000 pedidos cada, a quantidade de pedidos sem prazo de entrega registrado passa de 20 para 120, ou de 2% para 12%. São 100 ausências adicionais. O que mudou na coleta? Compare primeiro o cálculo das variáveis no treino e em produção para os mesmos pedidos. Se uma versão do aplicativo deixou de enviar horários, corrija a entrada e reprocesse os registros afetados antes de considerar novo treino.
 
 O drift nas entradas, uma mudança em $P(X)$, pode ocorrer com $P(Y\mid X)$ estável. Por outro lado, uma nova política de devolução pode alterar a relação condicional mesmo com entradas aparentemente familiares. Confira de imediato a qualidade das variáveis. Avalie calibração e custos dos erros apenas em grupos acompanhados por tempo suficiente para observar devoluções.
 

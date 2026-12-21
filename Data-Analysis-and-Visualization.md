@@ -16,7 +16,7 @@ $$
 P(R=r\mid Y=y)=P(R=r\mid Y_{\mathrm{obs}(r)}=y_{\mathrm{obs}(r)})
 $$
 
-In a survey, random loss of forms independent of responses could approximate MCAR; nonresponse depending only on recorded age could satisfy MAR if age accounts for all response dependence; nonresponse still depending on unreported income after conditioning on observed information would be MNAR. These are hypothetical mechanisms, not classifications inferred from the observed sample. MAR versus MNAR cannot generally be established from observed data alone. Use subject-matter knowledge and sensitivity analysis. Fit learned transformations only on the relevant training partition for predictive work; the validity of imputation for inference also depends on the missingness assumptions and analysis model.
+In a survey, loss of forms independent of all data could approximate MCAR. Nonresponse depending only on recorded age could satisfy MAR if age accounts for all response dependence. Withholding income because of its unreported value, even after conditioning on observed information, would be MNAR. These are hypothetical mechanisms, not classifications inferred from the observed sample. MAR versus MNAR cannot generally be established from observed data alone. Use subject-matter knowledge and sensitivity analysis. Fit learned transformations only on the relevant training partition for predictive work; the validity of imputation for inference also depends on the missingness assumptions and analysis model.
 
 ## Exploratory analysis and visual encoding
 

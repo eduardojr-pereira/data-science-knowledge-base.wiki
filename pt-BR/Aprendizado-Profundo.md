@@ -26,7 +26,7 @@ O aprendizado por transferência reutiliza representações aprendidas em uma ta
 
 ## Exemplo resolvido: passo de gradiente
 
-Para uma observação escalar sintética x=2, y=1, seja a previsão wx e a perda L=(wx−y)²/2. Em w=0,25 a previsão é 0,5, a perda é 0,125 e o gradiente é (wx−y)x=−1. Um passo de gradiente com taxa de aprendizagem 0,1 dá w=0,35, previsão 0,7 e perda 0,045. A perda diminui neste exemplo; disso não decorre afirmação sobre generalização. Para redes profundas não convexas, a mesma regra local não garante descida para passos arbitrários nem otimalidade global.
+Para uma observação escalar sintética x=2, y=1, seja a previsão wx e a perda L=(wx−y)²/2. Em w=0,25 a previsão é 0,5, a perda é 0,125 e o gradiente é (wx−y)x=−1. O otimizador usa esse gradiente e uma taxa de aprendizagem de 0,1 para atualizar o peso para w=0,35, com previsão de 0,7 e perda de 0,045. A perda diminui neste exemplo; disso não decorre afirmação sobre generalização. Para redes profundas não convexas, a mesma regra local não garante descida para passos arbitrários nem otimalidade global.
 
 ## Acompanhe o gradiente em profundidade
 

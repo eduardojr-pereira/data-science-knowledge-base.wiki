@@ -6,8 +6,6 @@
 
 ## From tokens to answers
 
-An autoregressive model builds a sequence one step at a time. Each generated token becomes part of the context for the next prediction.
-
 An autoregressive language model assigns probabilities to the next token given the context and preceding tokens. A token can represent part of a word. The probability of a sequence follows the chain rule. Here $c$ includes the question and any retrieved material.
 
 $$
@@ -22,15 +20,15 @@ In retrieval-augmented generation (RAG), a search step supplies passages that th
 
 Imagine two fictional course guides. The 2024 edition sets a 20-hour requirement and the 2025 edition sets 24 hours. A reader asks about 2025. Split the guides into passages that retain the edition, section and source. Retrieve candidates, check their dates and provide the selected passages to the generator.
 
+The 2025 guide requires 24 hours. If retrieval returns only the 2024 edition, check the index and the year filter. If the model receives both editions and answers “20 hours,” check which passage it used. If neither passage supports an answer, state what information is missing. A citation helps the reader only when the cited passage supports the claim.
+
 <a id="evaluate-evidence"></a>
 
 ## Evaluate each stage
 
-## Evaluate each stage
+In a synthetic test of 20 answerable questions, retrieval finds a supporting passage for 16. Twelve of those responses are correct and supported. Retrieval success is 80%, conditional success is 75% and end-to-end supported success is 60%. Also count unsupported answers. Keep the corpus version, retrieval depth and scoring rubric fixed across comparisons.
 
 Ask how many hours the 2026 edition requires. Neither guide covers that year. Score an explicit statement of insufficient evidence as a correct abstention. Report the abstention rate on unanswerable questions separately from the 20 answerable cases.
-
-In a synthetic test of 20 answerable questions, retrieval finds a supporting passage for 16. Twelve of those responses are correct and supported. Retrieval success is 80%, conditional success is 75% and end-to-end supported success is 60%. Also test unanswerable questions separately and count unsupported answers. Keep the corpus version, retrieval depth and scoring rubric fixed across comparisons.
 
 ## Related articles
 

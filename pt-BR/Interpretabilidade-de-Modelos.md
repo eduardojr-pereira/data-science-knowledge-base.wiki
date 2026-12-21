@@ -6,9 +6,7 @@
 
 ## Separe três perguntas
 
-Uma explicação local trata de uma previsão individual. No exemplo a seguir, pergunte por que o modelo sinalizou uma viagem específica.
-
-Um modelo estima atrasos a partir da distância, da rota e do horário de saída. Podemos perguntar quais variáveis sustentam o desempenho na rede, por que uma viagem recebeu pontuação alta ou se mudar o horário ajudaria. A primeira pergunta trata do comportamento global, a segunda de uma previsão e a terceira exige evidência sobre uma intervenção.
+Um modelo estima atrasos a partir da distância, da rota e do horário de saída. Podemos perguntar quais variáveis sustentam o desempenho na rede, por que uma viagem recebeu pontuação alta ou se mudar o horário ajudaria. A primeira pergunta trata do comportamento global, a segunda de uma explicação local da previsão e a terceira exige evidência sobre uma intervenção.
 
 <a id="permutation-importance"></a>
 

@@ -6,9 +6,9 @@
 
 ## Representation and geometry
 
-To connect vector and matrix notation, take two columns of a matrix as vectors. Test their orthogonality by computing their dot product.
+A vector represents an ordered sequence of numerical attributes; a matrix represents a linear transformation or an arrangement of observations. In an observation matrix X with n rows and p columns, rows represent observational units and columns represent variables. This representation does not make all columns commensurable: changing a measurement unit may change Euclidean distances, inner products and the relative importance of a variable in a penalty. Centering removes a sample mean; scaling by a positive standard deviation produces dimensionless values, but is undefined for constant variables. Neither operation removes confounding.
 
-A vector represents an ordered set of numerical attributes; a matrix represents a linear transformation or an arrangement of observations. In an observation matrix X with n rows and p columns, rows represent observational units and columns represent variables. This representation does not make all columns commensurable: changing a measurement unit may change Euclidean distances, inner products and the relative importance of a variable in a penalty. Centering removes a sample mean; scaling by a positive standard deviation produces dimensionless values, but is undefined for constant variables. Neither operation removes confounding.
+To connect vector and matrix notation, take two columns of a matrix as vectors. Test their orthogonality by computing their dot product.
 
 The dot product connects geometry with prediction. Orthogonal vectors have zero dot product; linearly independent columns provide unique coordinates within their span. The rank of a matrix is the dimension of its column space, equivalently its row space. Columns are linearly independent if their only linear combination equal to zero has all coefficients zero.
 

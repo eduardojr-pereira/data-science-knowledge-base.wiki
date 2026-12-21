@@ -67,7 +67,7 @@ Aqui $\lambda\geq0$ controla a penalização. O intercepto não é penalizado ne
 
 ## Recuperação, ordenação e avaliação
 
-Em escala, recuperar um conjunto manejável de candidatos e então ordená-lo é um desenho comum. A recuperação de candidatos limita o que um ordenador pode recuperar: se um item relevante for omitido, a reordenação não poderá fazê-lo aparecer. A avaliação deve especificar universo de candidatos, filtros de elegibilidade, definição de feedback, horizonte temporal e eventual amostragem de negativos. Resultados obtidos com diferentes conjuntos de candidatos podem não ser diretamente comparáveis.
+Em escala, recuperar um conjunto manejável de candidatos e então ordená-lo é um desenho comum. Se a busca deixar um item relevante fora da lista de candidatos, a etapa de ordenação não poderá incluí-lo na lista final. A avaliação deve especificar universo de candidatos, filtros de elegibilidade, definição de feedback, horizonte temporal e eventual amostragem de negativos. Resultados obtidos com diferentes conjuntos de candidatos podem não ser diretamente comparáveis.
 
 Sejam $A_K$ o conjunto recomendado de $K$ itens distintos e $G$ o conjunto considerado relevante segundo um protocolo declarado de avaliação. Para $G$ não vazio,
 

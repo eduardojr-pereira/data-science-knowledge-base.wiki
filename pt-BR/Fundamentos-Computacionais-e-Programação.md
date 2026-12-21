@@ -6,9 +6,9 @@
 
 ## Estruturas de dados e contratos
 
-A precisão numérica importa quando parcelas pequenas desaparecem diante de um total elevado. Compare somas calculadas em ordens opostas.
-
 A programação transforma um algoritmo conceitual em operações com entradas, saídas e invariantes definidos. Sequências preservam ordem; conjuntos representam pertencimento; mapeamentos associam chaves a valores; grafos representam relações. Uma estrutura de dados deve refletir as operações necessárias, não a popularidade de uma biblioteca. Mutabilidade e compartilhamento de referências importam: duas referências ao mesmo objeto mutável podem expor alterações entre cálculos aparentemente separados. Um invariante é uma propriedade que permanece verdadeira em pontos especificados de um algoritmo, como antes e depois de cada iteração de um laço. Uma função com contrato explícito torna as hipóteses testáveis e reduz estado oculto.
+
+A precisão numérica importa quando parcelas pequenas desaparecem diante de um total elevado. Compare somas calculadas em ordens opostas.
 
 Um algoritmo numérico depende ainda de precisão finita, estouro numérico (overflow), subfluxo numérico (underflow, quando magnitudes muito pequenas perdem precisão ou são arredondadas a zero) e acumulação de erros de arredondamento. A igualdade em ponto flutuante não substitui universalmente uma tolerância adequada à quantidade e à sua escala. A aritmética inteira é exata apenas dentro do intervalo representado. A correção matemática de um algoritmo e a confiabilidade numérica da implementação são afirmações distintas.
 
@@ -26,7 +26,7 @@ Para calcular uma média em uma passagem, mantenha uma soma e uma contagem, atua
 
 ## Um teste para a média em fluxo
 
-Processe 2, um valor ausente e 8 de uma só vez. Depois, divida o fluxo antes de 8 e combine os dois estados parciais. O resultado deve ser 5 nas duas execuções. Agora teste os lotes [2, 4] e [9]. A média das médias dos lotes é 6. Que informação esse cálculo descartou?
+Processe 2, um valor ausente e 8 de uma só vez. Depois, divida o fluxo antes de 8 e combine os dois estados parciais. O resultado deve ser 5 nas duas execuções. Agora teste os lotes [2, 4] e [9]. A média das médias dos lotes é 6. Ao guardar apenas a média, como saber quantos valores cada lote representa?
 
 Continue em [Engenharia e Qualidade de Dados](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Engenharia-e-Qualidade-de-Dados).
 

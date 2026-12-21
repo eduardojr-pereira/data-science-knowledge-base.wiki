@@ -48,7 +48,7 @@ $$
 \widehat R_{CV}=\frac{1}{n}\sum_{k=1}^{K}\sum_{i\in I_k}L(y_i,f^{(-k)}(x_i)).
 $$
 
-The expression concerns the training procedure at the fold-specific training size, not necessarily the exact model refitted on all observations. Fold scores share training observations; treating them as independent replicates understates or otherwise mischaracterizes uncertainty.
+In each round, the model trains on observations outside the held-out fold. The expression concerns the training procedure at the fold-specific training size, not necessarily the exact model refitted on all observations. Fold scores share training observations; treating them as independent replicates understates or otherwise mischaracterizes uncertainty.
 
 Selecting the lowest validation error among many configurations can overfit the selection criterion itself (Cawley and Talbot, 2010). Nested cross-validation addresses this by choosing all hyperparameters inside each outer training partition using inner validation. The outer test fold is used only for evaluating the resulting pipeline. For a final production fit, retrain using a separately defined selection procedure on available development data. An untouched final holdout can provide an additional independent estimate; once used for tuning, it is no longer an untouched holdout.
 

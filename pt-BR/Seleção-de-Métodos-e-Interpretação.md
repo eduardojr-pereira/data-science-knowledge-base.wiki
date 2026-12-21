@@ -32,7 +32,9 @@ Em uma regressão ajustada, o resíduo bruto é a resposta observada menos seu v
 
 A perda decisória atribui um custo a cada combinação de ação e resultado. Pondere os custos pelas respectivas probabilidades para comparar as ações.
 
-Suponha que um falso positivo custe 2 unidades, um falso negativo custe 8 unidades e decisões corretas tenham custo zero. Seja p=P(Y=1|X=x) a probabilidade condicional verdadeira do evento, dada toda a informação decisória X=x. Com custos constantes, agir tem perda esperada condicional 2(1−p), enquanto não agir tem perda 8p. Agir é ótimo no sentido de Bayes quando p>0,2, com empate em 0,2, na ausência de outras restrições. Se p for um escore calibrado de modo que P(Y=1|p)=p, o limiar minimiza a perda esperada entre regras que usam apenas esse escore; a calibração agregada não garante otimalidade entre regras que usam todo X. Probabilidades estimadas, custos heterogêneos e restrições de capacidade podem alterar a política ótima. Avalie a política decisória independentemente.
+Suponha que um falso positivo custe 2 unidades, um falso negativo custe 8 unidades e decisões corretas tenham custo zero. Seja p=P(Y=1|X=x) a probabilidade condicional verdadeira do evento, dada toda a informação decisória X=x. Com custos constantes, agir tem perda esperada condicional 2(1−p), enquanto não agir tem perda 8p. Agir é ótimo no sentido de Bayes quando p>0,2, na ausência de outras restrições. Em p=0,2, ambas as ações têm perda esperada de 1,6 unidade.
+
+Se p for um escore calibrado de modo que P(Y=1|p)=p, o limiar minimiza a perda esperada entre regras que usam apenas esse escore; a calibração agregada não garante otimalidade entre regras que usam todo X. Probabilidades estimadas, custos heterogêneos e restrições de capacidade podem alterar a política ótima. Avalie a política decisória independentemente.
 
 $$
 2(1-p)<8p\iff p>0.2

@@ -16,7 +16,7 @@ $$
 P(R=r\mid Y=y)=P(R=r\mid Y_{\mathrm{obs}(r)}=y_{\mathrm{obs}(r)})
 $$
 
-Em uma pesquisa, a perda aleatória de formulários, independente das respostas, poderia aproximar MCAR; a não resposta dependente apenas da idade registrada poderia satisfazer MAR se a idade explicasse toda a dependência da resposta; a não resposta ainda dependente da renda não informada após condicionar à informação observada seria MNAR. São mecanismos hipotéticos, não classificações inferidas da amostra observada. Em geral, não é possível distinguir MAR de MNAR apenas com os dados observados. Use conhecimento substantivo e análise de sensibilidade. Ajuste transformações aprendidas somente na partição de treinamento pertinente em trabalhos preditivos; a validade da imputação para inferência também depende das hipóteses sobre ausência e do modelo de análise.
+Em uma pesquisa, a perda de formulários independente de todos os dados poderia aproximar MCAR. A não resposta dependente apenas da idade registrada poderia satisfazer MAR se a idade explicasse toda a dependência da resposta. A omissão da renda que ainda depende do valor não informado, mesmo após condicionar à informação observada, seria MNAR. São mecanismos hipotéticos, não classificações inferidas da amostra observada. Em geral, não é possível distinguir MAR de MNAR apenas com os dados observados. Use conhecimento substantivo e análise de sensibilidade. Ajuste transformações aprendidas somente na partição de treinamento pertinente em trabalhos preditivos; a validade da imputação para inferência também depende das hipóteses sobre ausência e do modelo de análise.
 
 ## Análise exploratória e codificação visual
 

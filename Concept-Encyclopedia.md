@@ -6,7 +6,7 @@
 
 ## Concept index
 
-Each entry directs the reader to the article responsible for the explanation. The same concept may be applied across domains, but its definition is not duplicated here.
+Find a term by its first letter. Open the linked article for its explanation, then use the connections below to continue reading. Each concept has a primary destination even when it applies across domains.
 
 [A](#index-A) · [B](#index-B) · [C](#index-C) · [D](#index-D) · [E](#index-E) · [F](#index-F) · [G](#index-G) · [I](#index-I) · [J](#index-J) · [K](#index-K) · [L](#index-L) · [M](#index-M) · [N](#index-N) · [O](#index-O) · [P](#index-P) · [R](#index-R) · [S](#index-S) · [T](#index-T) · [V](#index-V)
 

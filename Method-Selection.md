@@ -32,7 +32,9 @@ For a fitted regression, the raw residual is the observed response minus its fit
 
 Decision loss assigns a cost to each action and outcome. Weight those costs by the corresponding probabilities to compare actions.
 
-Suppose a false positive costs 2 units, a false negative costs 8 units, and correct decisions have zero cost. Let p=P(Y=1|X=x) be the true conditional event probability given all decision information X=x. With constant costs, acting has conditional expected loss 2(1−p), while not acting has loss 8p. Acting is Bayes-optimal when p>0.2, with a tie at 0.2, if there are no further constraints. If p is instead a score calibrated so that P(Y=1|p)=p, the threshold minimizes expected loss among rules using only that score; aggregate calibration does not guarantee optimality among rules using all X. Estimated probabilities, heterogeneous costs and capacity constraints may change the optimal policy. Evaluate the decision policy independently.
+Suppose a false positive costs 2 units, a false negative costs 8 units, and correct decisions have zero cost. Let p=P(Y=1|X=x) be the true conditional event probability given all decision information X=x. With constant costs, acting has conditional expected loss 2(1−p), while not acting has loss 8p. Acting is Bayes-optimal when p>0.2, if there are no further constraints. At p=0.2, both actions have expected loss 1.6 units.
+
+If p is instead a score calibrated so that P(Y=1|p)=p, the threshold minimizes expected loss among rules using only that score; aggregate calibration does not guarantee optimality among rules using all X. Estimated probabilities, heterogeneous costs and capacity constraints may change the optimal policy. Evaluate the decision policy independently.
 
 $$
 2(1-p)<8p\iff p>0.2
