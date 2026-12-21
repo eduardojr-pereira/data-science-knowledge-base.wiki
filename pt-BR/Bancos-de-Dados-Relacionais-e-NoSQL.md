@@ -20,7 +20,7 @@ Armazenamentos chave-valor priorizam busca por chave; bancos de documentos repre
 
 ## Exemplo resolvido: multiplicação por junção
 
-Um cliente tem dois pedidos de 40 e 60 unidades. O mesmo cliente tem três chamados de suporte. Juntar pedidos e chamados pelo cliente produz seis linhas: cada pedido aparece três vezes, de modo que a soma ingênua é 300 em vez de 100. Agregue pedidos e chamados independentemente no nível do cliente antes da junção quando totais por cliente forem o alvo. Verifique unicidade e conservação de totais significativos. Um DISTINCT apenas sobre o valor não é reparo geral: pedidos distintos podem ter valores iguais.
+Um cliente tem dois pedidos de 40 e 60 unidades. O mesmo cliente tem três chamados de suporte. Juntar pedidos e chamados pelo cliente produz seis linhas: cada pedido aparece três vezes, de modo que a soma ingênua é 300 em vez de 100. Agregue pedidos e chamados independentemente no nível do cliente antes da junção quando totais por cliente forem o alvo. Verifique unicidade e conservação de totais significativos. Um DISTINCT apenas sobre o valor não é reparo geral: pedidos distintos podem ter valores iguais. Se os dois pedidos distintos valerem 50 cada, a soma ingênua continua sendo 300, mas SUM(DISTINCT amount) retorna 50 em vez dos 100 corretos.
 
 ## Examine um caminho de acesso
 

@@ -14,6 +14,8 @@ $$
 \mathrm{ATT}=E[Y(1)-Y(0)\mid D=1]
 $$
 
+**Onde:** $Y(1)$ e $Y(0)$ são os rendimentos potenciais com e sem capacitação. $D=1$ seleciona os participantes. A esperança condicional $E$ representa a média das diferenças individuais nesse grupo, o efeito médio do tratamento sobre os tratados (ATT).
+
 Observamos apenas um resultado por pessoa. A motivação pode afetar tanto a matrícula quanto a renda. Sua omissão pode correlacionar a participação com o erro da regressão, uma fonte de endogeneidade. Desenhe essas duas setas antes de escolher os controles. Ajustar pela colocação profissional posterior pode eliminar parte do efeito de interesse.
 
 ## Uma comparação no tempo
@@ -31,7 +33,11 @@ $$
 \widehat{\mathrm{DiD}}=(2100-1800)-(2150-2000)=150
 $$
 
+**Onde:** $\widehat{\mathrm{DiD}}$ é a estimativa de diferenças em diferenças. O primeiro par de parênteses mostra a variação do rendimento mensal dos participantes (+300) e o segundo, a do grupo de comparação (+150).
+
 A estimativa é 150 por mês. A abertura de uma fábrica apenas na cidade tratada no mesmo período poderia explicar toda a diferença. Examine tendências anteriores, antecipação, efeitos sobre o grupo de comparação e perdas de acompanhamento. Tendências anteriores semelhantes não comprovam a trajetória futura ausente.
+
+Suponha que os participantes teriam recebido um acréscimo adicional de 50 mesmo sem o curso, devido a um choque local que afeta seu grupo. A média contrafactual passa a 2.000 e o contraste ajustado é 100. Com um acréscimo adicional de 150, o contraste chega a zero. São cenários de sensibilidade, não estimativas do choque obtidas da tabela observada. Sob tendências paralelas sem tratamento e as demais hipóteses de identificação, o contraste original estima o efeito médio do tratamento entre os participantes.
 
 ## Quando o desenho muda
 

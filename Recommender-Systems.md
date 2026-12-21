@@ -41,27 +41,33 @@ Content-based filtering matches item attributes to a representation of a user or
 
 ## Similarity and latent factors
 
-For two nonzero feature vectors $a,b$, cosine similarity is
+Cosine similarity compares the directions of two nonzero vectors.
 
 $$
 \cos(a,b)=\frac{a^\top b}{\|a\|_2\|b\|_2}.
 $$
 
+**Where:** The vectors $a,b$ represent two objects. $a^\top b$ is their dot product. Dividing by their Euclidean lengths $\|a\|_2$ and $\|b\|_2$ makes the comparison depend on direction.
+
 The value is undefined for a zero-norm vector. In content-based recommendation, vectors can represent item attributes; in collaborative filtering, they can represent interaction patterns. Sparse shared observations make similarity estimates unstable, and a raw similarity is not necessarily a probability.
 
-A common explicit-rating factor model represents the predicted rating as
+A factor model predicts an explicit rating by combining baseline terms with an interaction.
 
 $$
 \widehat r_{ui}=\mu+b_u+b_i+p_u^\top q_i,
 $$
 
-where $\mu$ is a global intercept, $b_u,b_i$ are user and item biases, and $p_u,q_i$ are latent vectors. For observed rating pairs $\Omega$, an illustrative regularized objective is
+**Where:** $\widehat r_{ui}$ is the predicted rating by user $u$ for item $i$. $\mu$ is the global intercept. The biases $b_u,b_i$ adjust for the user and item, respectively. The dot product of the latent vectors $p_u,q_i$ captures their interaction.
+
+One way to fit the model is to minimize the regularized squared error.
 
 $$
 \min\sum_{(u,i)\in\Omega}(r_{ui}-\widehat r_{ui})^2+\lambda\left(\sum_u(\|p_u\|_2^2+b_u^2)+\sum_i(\|q_i\|_2^2+b_i^2)\right).
 $$
 
-Here $\lambda\geq0$ controls the penalty. The intercept is not penalized in this formulation. This objective fits observed numerical ratings; implicit feedback and ranking often require different objectives. Latent coordinates need not correspond to named human preferences (Koren, Bell and Volinsky, 2009).
+**Where:** $\Omega$ contains the user–item pairs with observed ratings $r_{ui}$. The first sum measures squared prediction errors. $\lambda\geq0$ controls the penalty on squared vector lengths and biases.
+
+The intercept is not penalized in this formulation. This objective fits observed numerical ratings; implicit feedback and ranking often require different objectives. Latent coordinates need not correspond to named human preferences (Koren, Bell and Volinsky, 2009).
 
 <a id="part-5"></a>
 
@@ -69,12 +75,14 @@ Here $\lambda\geq0$ controls the penalty. The intercept is not penalized in this
 
 At scale, retrieving a manageable candidate set and then ranking it is a common design. If retrieval leaves a relevant item out of the candidate set, the ranking stage cannot place it in the final list. Evaluation should specify the candidate universe, eligibility filters, feedback definition, time horizon, and whether negatives are sampled. Results obtained from different candidate pools may not be directly comparable.
 
-Let $A_K$ be the recommended set of $K$ distinct items and $G$ the set judged relevant under a declared evaluation protocol. For nonempty $G$,
+Precision and recall assess the same list against the relevance judgments in the evaluation protocol.
 
 $$
 \mathrm{Precision@K}=\frac{|A_K\cap G|}{K},\qquad
 \mathrm{Recall@K}=\frac{|A_K\cap G|}{|G|}.
 $$
+
+**Where:** $A_K$ contains the $K$ distinct recommendations and $G$ contains the items judged relevant. The bars count items. The intersection $A_K\cap G$ contains the relevant recommendations. Recall requires a nonempty $G$.
 
 These formulas assume the list has length $K>0$; shorter lists need an explicit convention. To reward higher ranks, define discounted cumulative gain with nonnegative graded relevance $g_j$,
 
@@ -82,13 +90,15 @@ $$
 DCG@K=\sum_{j=1}^{K}\frac{2^{g_j}-1}{\log_2(j+1)},\qquad NDCG@K=\frac{DCG@K}{IDCG@K},
 $$
 
-where $IDCG@K$ is the gain of the ideal ordering under the same relevance judgments. A zero ideal gain requires a reporting convention. NDCG depends on the gain and discount choices; it is not a complete measure of user welfare.
+**Where:** $j$ is the rank, starting at 1, and $g_j$ is the relevance grade at that rank. $DCG@K$ sums discounted gains through position $K$. $IDCG@K$ is the gain for the ideal order under the same judgments. Their ratio gives $NDCG@K$ when the ideal gain is positive.
+
+A zero ideal gain requires a reporting convention. NDCG depends on the gain and discount choices; it is not a complete measure of user welfare.
 
 <a id="part-6"></a>
 
 ## Worked example: ranking books
 
-Consider an illustrative list of three recommendations $(A,B,C)$ and a judged relevant set $G=\{A,C,D\}$. Then precision and recall at three are both $2/3$. With binary gains, the ranking has $DCG@3=1+0+1/2=1.5$. The ideal ordering has $IDCG@3=1+1/\log_2(3)+1/2\approx2.13093$, so $NDCG@3\approx0.704$. If the order changes to $(A,C,B)$, precision and recall remain unchanged but NDCG rises to approximately $0.765$ because the second relevant item moves from third to second position. All labels are synthetic and fully specified for teaching; real logs rarely provide complete relevance judgments.
+Consider an illustrative list of three recommendations $(A,B,C)$ and a judged relevant set $G=\{A,C,D\}$. Then precision and recall at three are both $2/3$. With binary gains, the ranking has $DCG@3=1+0+1/2=1.5$. The ideal ordering has $IDCG@3=1+1/\log_2(3)+1/2\approx2.13093$, so $NDCG@3\approx0.704$. If the order changes to $(A,C,B)$, precision and recall remain unchanged but NDCG rises to approximately $0.765$ because the second relevant item moves from third to second position. All labels are synthetic and fully specified for teaching; real logs rarely provide complete relevance judgments. If D is never retrieved as a candidate, recall at three cannot exceed 2/3 for this relevant set. Moving C ahead of B improves NDCG@3 but cannot recover D. Swapping A and C leaves the score unchanged because both have the same gain.
 
 <a id="part-7"></a>
 

@@ -38,6 +38,8 @@ Na segunda chegam cobranças de 1.000 e 600 centavos. Na terça uma tentativa de
 
 Processe o lote duas vezes e compare chaves, contagens e totais. Isole conteúdos conflitantes para o mesmo identificador. Registre a chegada separadamente da ocorrência para identificar os períodos fechados que precisam de revisão.
 
+Suponha, em vez disso, que o estorno C tenha ocorrido no último dia de um mês e chegado no segundo dia do mês seguinte. Um relatório fechado antes de sua chegada mostra 1.600 centavos. Sob uma política explícita de atribuição pela data de ocorrência que revisa períodos fechados, o relatório revisado mostra 1.400 centavos. Preserve as duas versões, o corte de ingestão e o motivo da revisão. Reprocessar C mantém o saldo revisado. Outras políticas de fechamento podem registrar o ajuste em outro período.
+
 ## Artigos relacionados
 
 [Bancos de Dados Relacionais e NoSQL](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Bancos-de-Dados-Relacionais-e-NoSQL) · [Big Data e Processamento Distribuído](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Big-Data-e-Processamento-Distribu%C3%ADdo) · [Operações de Machine Learning](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Opera%C3%A7%C3%B5es-de-Machine-Learning)

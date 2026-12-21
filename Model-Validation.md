@@ -12,11 +12,13 @@
 
 A predictive model is useful only insofar as its performance transfers to the situations for which it was designed. Validation is the process of estimating that transfer using evidence not consumed by the fitting or selection process. Evaluation is broader: it defines the target population, losses, decision thresholds, uncertainty and practical consequences of using the model.
 
-Let $X$ denote predictors, $Y$ an outcome and $f$ a prediction rule. For a target distribution $P$, the expected predictive risk under loss $L$ is
+The predictive risk is the average loss we expect on a new observation from the target population.
 
 $$
 R_P(f)=\mathbb{E}_{(X,Y)\sim P}[L(Y,f(X))].
 $$
+
+**Where:** $X$ contains the predictors and $Y$ is the outcome. The rule $f$ gives the prediction $f(X)$. $R_P(f)$ is the expected loss $L$ when the pair $(X,Y)$ follows the target distribution $P$.
 
 An independent, representative test sample of size $n$ estimates this risk by $\widehat R(f)=n^{-1}\sum_{i=1}^n L(y_i,f(x_i))$. The estimate is conditional on the fitted rule and on the sampling design; a test set from the wrong population cannot establish generalization to the intended population.
 
@@ -36,6 +38,10 @@ The unit of independence is dictated by the scientific problem, not by the numbe
 
 Data leakage occurs when information unavailable at prediction time or reserved for evaluation influences model fitting or selection. Fitting imputation, normalization, feature selection, oversampling or target encoding before partitioning can cause leakage. Each learned transformation must be fitted within the corresponding training partition, then applied to the validation partition without refitting. Deterministic operations may precede splitting only if their inputs cannot convey forbidden information.
 
+![Wine classification accuracy for seen and unseen profiles](https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/figures/leakage-diagnostic.en.svg)
+
+*Figure 1 — In random folds, accuracy reaches 98% for previously seen profiles and 58% for unseen ones. The overall score hides this gap.* [Source](https://github.com/eduardojr-pereira/data-science-portfolio/blob/2ab80213c2b64f609a3f21fe3b49cfc4742ed2b3/projects/wine_data_analysis/outputs/figures/leakage_diagnostic.json).
+
 <a id="part-3"></a>
 
 ## Cross-validation and selection
@@ -47,6 +53,8 @@ In $K$-fold cross-validation, partition the data into disjoint folds $I_1,\ldots
 $$
 \widehat R_{CV}=\frac{1}{n}\sum_{k=1}^{K}\sum_{i\in I_k}L(y_i,f^{(-k)}(x_i)).
 $$
+
+**Where:** $I_k$ contains the indices of observations in fold $k$ of $K$. For observation $i$, the loss compares the outcome $y_i$ with the prediction for $x_i$ from the model trained without that fold. Dividing by $n$ gives each observation equal weight.
 
 In each round, the model trains on observations outside the held-out fold. The expression concerns the training procedure at the fold-specific training size, not necessarily the exact model refitted on all observations. Fold scores share training observations; treating them as independent replicates understates or otherwise mischaracterizes uncertainty.
 
@@ -60,13 +68,19 @@ Resampling constructs repeated samples or partitions of observed data to study a
 
 Choose evaluation metrics by asking which errors matter and which cases belong in each denominator.
 
-For regression, absolute error is in target units; squared error places greater weight on large deviations. For classification, the confusion matrix is threshold-dependent. With true positives $TP$, false positives $FP$, false negatives $FN$ and true negatives $TN$,
+For regression, absolute error is in target units; squared error places greater weight on large deviations. For classification, the confusion matrix is threshold-dependent. Two ratios summarize different aspects of performance at a given threshold.
 
 $$
 \mathrm{Precision}=\frac{TP}{TP+FP},\qquad \mathrm{Recall}=\frac{TP}{TP+FN}.
 $$
 
-Denominators equal to zero require an explicit reporting convention. Accuracy may be misleading when classes are imbalanced. Ranking metrics assess ordering; calibration assesses whether predicted probabilities correspond to observed frequencies. Neither property implies the other. For probability predictions $p_i$ of binary outcomes, the Brier score is $n^{-1}\sum_i(p_i-y_i)^2$; smaller is better, but it reflects both calibration and discrimination-related properties.
+**Where:** $TP$, $FP$ and $FN$ count true positives, false positives and false negatives. Precision uses all predicted positives as its denominator. Recall uses all actual positives. True negatives ($TN$) enter neither ratio.
+
+Denominators equal to zero require an explicit reporting convention. Accuracy may be misleading when classes are imbalanced. Ranking metrics assess ordering; calibration assesses whether predicted probabilities correspond to observed frequencies. Neither property implies the other. For probability predictions $p_i$ and observed binary outcomes $y_i$ (0 or 1), the Brier score is $n^{-1}\sum_i(p_i-y_i)^2$; smaller is better, but it reflects both calibration and discrimination-related properties.
+
+![True positive rate against false positive rate across thresholds](https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/figures/roc-curves.en.svg)
+
+*Figure 2 — In the breast tumor classification project, curves near the upper left indicate strong discrimination. The inner selection procedure chose SVM in all five outer folds, so their curves coincide.* [Source](https://github.com/eduardojr-pereira/data-science-portfolio/blob/2ab80213c2b64f609a3f21fe3b49cfc4742ed2b3/projects/breast_cancer_classification/outputs/figures/roc_curves.json).
 
 <a id="part-5"></a>
 
@@ -82,6 +96,10 @@ Consider a synthetic evaluation sample of 100 people, of whom 10 have the target
 | Specificity | $78/(78+12)$ | 86.67% |
 
 An always-negative rule reaches 90% accuracy but zero recall. Thus the lower-accuracy model may be preferable when missing a positive has substantial consequences. This example does not establish clinical usefulness: the intended population, calibration, downstream confirmation, capacity constraints and harms must be assessed separately. The figures are illustrative, not results of a medical study.
+
+![Precision versus recall across thresholds in the tumor project](https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/figures/precision-recall-curves.en.svg)
+
+*Figure 3 — Returning to the tumor data, precision drops near full recall. The selected procedure follows the SVM curve. These data differ from the 100 synthetic cases above.* [Source](https://github.com/eduardojr-pereira/data-science-portfolio/blob/2ab80213c2b64f609a3f21fe3b49cfc4742ed2b3/projects/breast_cancer_classification/outputs/figures/precision_recall_curves.json).
 
 <a id="part-6"></a>
 
@@ -104,6 +122,12 @@ Group 100 held-out predictions near 0.30. If their mean is 0.30 and 18 events oc
 | High | 100 | 70% | 80 | 80% | +10 pp |
 
 In this illustrative extension, 110 events occur among 300 cases, exactly the expected total. The gaps cancel in aggregate. Which group would receive the largest overestimate if you used its mean prediction to plan capacity?
+
+For the intermediate group, a 95% Wilson interval for 18 events in 100 is approximately 11.7% to 26.7%, under an independent binomial sampling approximation with a common event probability. The mean prediction of 30% lies above that interval. Investigate the discrepancy rather than treating the interval as a complete calibration test: it does not account for model fitting, bin selection, heterogeneous probabilities or dependent observations.
+
+![Observed proportions against mean predictions for the tumor data](https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/figures/calibration-curves.en.svg)
+
+*Figure 4 — In this separate example, points below the diagonal indicate overprediction. The SVM and selected procedure coincide. The Dummy baseline appears as one point.* [Source](https://github.com/eduardojr-pereira/data-science-portfolio/blob/2ab80213c2b64f609a3f21fe3b49cfc4742ed2b3/projects/breast_cancer_classification/outputs/figures/calibration_curves.json).
 
 Continue with [Machine Learning Operations](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Machine-Learning-Operations).
 

@@ -26,6 +26,12 @@ In image-based research, a segmentation method may have similar overlap scores f
 
 Suppose average hourly pay rises from 20 to 22 in a survey. Check the price basis and the definition of hours before computing growth. Then recompute the later mean using the earlier occupational shares. If the adjusted mean is 20.5, the observed 10% increase shrinks to 2.5% under fixed composition. This synthetic decomposition depends on the reference weights and cannot identify the effect of switching occupations.
 
+For example, consider two occupations with initial hourly pay of 15 and 25 and equal shares of 50%. Later pay is 15.5 and 25.5, with shares of 35% and 65%. The initial mean is 20, the later mean is 22, and the later mean at initial shares is 20.5. The increase of 2 decomposes into 0.5 at fixed shares and 1.5 from changing shares evaluated at later pay. Relative to the initial mean, these are 2.5 and 7.5 percentage points of growth. Neither component identifies an individual causal effect.
+
+![Weighted hourly income by sex and region in Brazil](https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/figures/hourly-means.en.svg)
+
+*Figure 1 — This cross-sectional comparison shows group means and their confidence intervals. The national mean of R$22.60 per hour summarizes the entire sample, including the groups shown.* [Source](https://github.com/eduardojr-pereira/data-science-portfolio/blob/2ab80213c2b64f609a3f21fe3b49cfc4742ed2b3/projects/labor_market_and_wage_modeling/outputs/figures/hourly_means.json).
+
 Continue with [Causal Inference and Econometrics](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Causal-Inference-and-Econometrics).
 
 ## Related articles

@@ -12,6 +12,10 @@ Image filtering can replace each interior pixel with the mean of its neighbors. 
 
 Classical image processing uses local filters, gradients, morphology, geometric transformations and descriptors. Convolutional filtering combines neighboring measurements with a kernel. Boundary conditions change results near borders. A linear smoothing filter can suppress noise but blur edges; gradient filters emphasize local changes and may amplify noise. A visual representation must be selected according to the task and expected transformations rather than an assumption of universal invariance.
 
+![Coins, Sobel gradient, Canny edges and a morphological mask](https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/figures/edge-detection.en.svg)
+
+*Figure 1 — Sobel highlights intensity changes and Canny traces thin edges. The final mask comes from thresholding followed by opening and closing.* [Source](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/b8f591c3a27d21dcee2bdb953b605e2719f48c2f/08_image_analysis_classification/05_bordas_gradientes_morfologia.ipynb) · [Brooklyn Museum / scikit-image](https://scikit-image.org/docs/stable/api/skimage.data.html#skimage.data.coins).
+
 ## Task definitions and validation
 
 Classification assigns an image-level category. Detection localizes and labels individual instances, typically with bounding boxes. Semantic segmentation labels pixels by class; instance segmentation distinguishes separate objects of the same class. The output determines which errors matter. A classifier cannot be judged as a detector merely because it predicts the correct image category.
@@ -22,9 +26,15 @@ $$
 IoU(A,B)=\frac{|A\cap B|}{|A\cup B|}
 $$
 
+**Where:** $A$ is the predicted region and $B$ is the reference region. The bars measure area or count pixels. The intersection $A\cap B$ covers their overlap and the union $A\cup B$ covers either region, counting the overlap once.
+
+![Coin photograph alongside the binary mask](https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/figures/segmentation-mask.en.svg)
+
+*Figure 2 — Some background pixels survive thresholding and small-object removal. Evaluating this candidate mask requires an independent reference.* [Source](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/b8f591c3a27d21dcee2bdb953b605e2719f48c2f/08_image_analysis_classification/06_limiarizacao_segmentacao_contornos.ipynb) · [Brooklyn Museum / scikit-image](https://scikit-image.org/docs/stable/api/skimage.data.html#skimage.data.coins).
+
 ## Worked example: overlap
 
-Suppose a synthetic reference mask contains 80 pixels, a prediction contains 100 pixels, and their intersection contains 60 pixels. Their union contains 120 pixels, so IoU=0.5. The Dice coefficient is 2×60/(80+100)≈0.667. Both describe overlap rather than clinical or operational usefulness; two errors with the same overlap can differ in their location and consequences. The annotation protocol and inter-annotator variability matter as much as the scoring formula.
+Suppose a synthetic reference mask contains 80 pixels, a prediction contains 100 pixels, and their intersection contains 60 pixels. Their union contains 120 pixels, so IoU=0.5. The Dice coefficient is 2×60/(80+100)≈0.667. Both describe overlap rather than clinical or operational usefulness; two errors with the same overlap can differ in their location and consequences. The annotation protocol and inter-annotator variability matter as much as the scoring formula. If both masks are empty, IoU is undefined by the ratio because its denominator is zero. One explicit reporting convention is to count these cases separately and exclude them from the overlap mean, stating its denominator. If only one mask is empty, IoU is zero.
 
 ## Keep related images together
 

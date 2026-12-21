@@ -16,13 +16,19 @@ $$
 P(R=r\mid Y=y)=P(R=r\mid Y_{\mathrm{obs}(r)}=y_{\mathrm{obs}(r)})
 $$
 
-Em uma pesquisa, a perda de formulários independente de todos os dados poderia aproximar MCAR. A não resposta dependente apenas da idade registrada poderia satisfazer MAR se a idade explicasse toda a dependência da resposta. A omissão da renda que ainda depende do valor não informado, mesmo após condicionar à informação observada, seria MNAR. São mecanismos hipotéticos, não classificações inferidas da amostra observada. Em geral, não é possível distinguir MAR de MNAR apenas com os dados observados. Use conhecimento substantivo e análise de sensibilidade. Ajuste transformações aprendidas somente na partição de treinamento pertinente em trabalhos preditivos; a validade da imputação para inferência também depende das hipóteses sobre ausência e do modelo de análise.
+**Onde:** $R=r$ indica quais entradas foram observadas. $Y=y$ fixa todos os valores, inclusive os ausentes. O índice $\mathrm{obs}(r)$ seleciona apenas as entradas observadas sob o padrão $r$. A barra vertical significa “dado que”.
+
+Em uma pesquisa, a perda de formulários independente de todos os dados poderia aproximar MCAR. A não resposta dependente apenas da idade registrada poderia satisfazer MAR se a idade explicasse toda a dependência da resposta. A omissão da renda que ainda depende do valor não informado, mesmo após condicionar à informação observada, seria MNAR. São mecanismos hipotéticos, não classificações inferidas da amostra observada. Em geral, não é possível distinguir MAR de MNAR apenas com os dados observados. Use conhecimento substantivo e análise de sensibilidade. Ajuste transformações aprendidas somente na partição de treinamento pertinente em trabalhos preditivos; a validade da imputação para inferência também depende das hipóteses sobre ausência e do modelo de análise. Suponha que oito de dez respostas previstas tenham média 100. Se os dois valores ausentes tiverem média 60 ou 140, a média completa seria 92 ou 108, respectivamente. Esses cenários quantificam a sensibilidade; não identificam o mecanismo de ausência.
 
 ## Análise exploratória e codificação visual
 
 A EDA examina distribuições, observações incomuns, relações, subgrupos e estrutura temporal. Histogramas dependem da definição das classes; box plots resumem características distribucionais, mas podem ocultar multimodalidade; diagramas de dispersão mostram estrutura conjunta, mas a sobreposição pode ocultar densidade. Uma linha conecta observações ordenadas e não deve insinuar continuidade significativa entre categorias sem ordem. Compare denominadores e escalas equivalentes, mostre unidades e tamanhos amostrais, use posição ou comprimento para comparações quantitativas precisas e cor como codificação complementar. A cor não deve ser o único meio de transmitir distinções essenciais. Incerteza e dados ausentes pertencem à explicação visual quando pertinentes.
 
 A correlação resume associação sob sua definição. A correlação de Pearson mede associação linear, pode ser distorcida por valores extremos e é indefinida para variáveis constantes. A correlação por postos capta associação monotônica. Nenhuma estabelece causalidade. Examine relações estratificadas e resíduos em vez de interpretar um coeficiente isoladamente.
+
+![Largura e comprimento das pétalas por espécie de íris](https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/figures/petal-scatter.pt-BR.svg)
+
+*Figura 1 — Setosa forma um grupo distinto. Versicolor e virginica se sobrepõem nessas duas medidas.* [Fonte](https://github.com/eduardojr-pereira/data-science-portfolio/blob/2ab80213c2b64f609a3f21fe3b49cfc4742ed2b3/projects/iris_species_classification/outputs/figures/pt-BR/petal_scatter.json).
 
 ## Estrutura temporal e previsão
 

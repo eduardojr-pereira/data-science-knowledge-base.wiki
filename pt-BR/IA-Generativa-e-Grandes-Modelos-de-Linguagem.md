@@ -12,6 +12,8 @@ $$
 P(x_{1:T}\mid c)=\prod_{t=1}^{T}P(x_t\mid x_{1:t-1},c)
 $$
 
+**Onde:** $x_{1:T}$ é uma sequência de $T$ tokens. Na posição $t$, o modelo atribui uma probabilidade ao token $x_t$ com base no contexto $c$ e nos tokens anteriores $x_{1:t-1}$. Em $t=1$, esse prefixo é vazio. O produtório multiplica essas probabilidades condicionais.
+
 A atenção combina informações entre posições. A decodificação determina como escolher o próximo token. Uma continuação provável pode trazer um valor desatualizado. Reduzir a variabilidade da amostragem pode fazer o mesmo erro se repetir de forma consistente.
 
 ## Localize uma falha de recuperação
@@ -29,6 +31,8 @@ O guia de 2025 exige 24 horas. Se a busca trouxer apenas a edição de 2024, con
 Em um teste fictício com 20 perguntas respondíveis, a busca encontra evidência para 16. Dessas respostas, 12 estão corretas e fundamentadas. A taxa de recuperação é 80%, o acerto condicional é 75% e o acerto fundamentado de ponta a ponta é 60%. Conte também afirmações sem apoio. Fixe a versão do acervo, a profundidade da busca e a rubrica de avaliação ao comparar sistemas.
 
 Pergunte quantas horas a edição de 2026 exige. Nenhum dos guias cobre esse ano. Considere uma abstenção correta quando a resposta explicitar a falta de evidência. Calcule a taxa de abstenção nas perguntas sem resposta separadamente dos 20 casos respondíveis.
+
+Das 20 perguntas respondíveis, examine separadamente as quatro com evidência recuperada e resposta malsucedida e as quatro sem evidência recuperada. No primeiro grupo, confira o uso dos trechos e a avaliação; no segundo, a cobertura do acervo, a indexação e a busca. Uma resposta factualmente correta sem apoio recuperado não conta como sucesso fundamentado nesse critério. Em um conjunto separado de cinco perguntas sem resposta no acervo, quatro abstenções adequadas e uma afirmação sem apoio resultam em taxa de abstenção de 80%. Abster-se sempre produziria 100% nesse conjunto, mas nenhum sucesso fundamentado nas perguntas respondíveis.
 
 ## Artigos relacionados
 

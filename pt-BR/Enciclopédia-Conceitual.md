@@ -68,7 +68,7 @@ Procure o termo pela inicial. Abra o artigo indicado para ler a explicação e u
 <a id="index-M"></a>
 
 **M**  <br>
-[Métricas de avaliação](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Valida%C3%A7%C3%A3o-e-Avalia%C3%A7%C3%A3o-de-Modelos#m%C3%A9tricas-e-limiares-de-decis%C3%A3o) · [Modelagem de linguagem](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Processamento-de-Linguagem-Natural#modelagem-e-avalia%C3%A7%C3%A3o) · [Modelo autorregressivo](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/IA-Generativa-e-Grandes-Modelos-de-Linguagem#dos-tokens-%C3%A0s-respostas)
+[Métricas de avaliação (incluindo precisão de classificação)](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Valida%C3%A7%C3%A3o-e-Avalia%C3%A7%C3%A3o-de-Modelos#m%C3%A9tricas-e-limiares-de-decis%C3%A3o) · [Modelagem de linguagem](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Processamento-de-Linguagem-Natural#modelagem-e-avalia%C3%A7%C3%A3o) · [Modelo autorregressivo](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/IA-Generativa-e-Grandes-Modelos-de-Linguagem#dos-tokens-%C3%A0s-respostas)
 
 <a id="index-N"></a>
 

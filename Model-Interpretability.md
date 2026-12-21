@@ -20,11 +20,17 @@ $$
 I_j=s_0-\frac{1}{R}\sum_{r=1}^{R}s_{j,r}
 $$
 
+**Where:** $I_j$ is the importance of feature $j$. $s_0$ is the original score and $s_{j,r}$ is the score after shuffling that feature in repetition $r$ of $R$. The difference is in the same units as the score.
+
 With a baseline score of 0.82 and shuffled scores of 0.76, 0.78 and 0.77, importance is 0.05 score units. The spread across shuffles measures randomness in this procedure conditional on the sample and fitted model. It omits uncertainty from sampling and training.
+
+![Ten features ranked by the decrease in average precision](https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/figures/permutation-importance.en.svg)
+
+*Figure 1 — Permuting texture_worst yields the largest mean drop in average precision. Bars show the mean and whiskers show one standard deviation across outer folds.* [Source](https://github.com/eduardojr-pereira/data-science-portfolio/blob/2ab80213c2b64f609a3f21fe3b49cfc4742ed2b3/projects/breast_cancer_classification/outputs/figures/permutation_importance.json).
 
 ## Test the explanation
 
-Route may reveal most of the distance. A small drop after permuting distance could reflect redundancy. Conversely, shuffling can create impossible trips. Compare grouped permutations and inspect realistic cases within routes. Report the metric and the population alongside the ranking.
+Route may reveal most of the distance. A small drop after permuting distance could reflect redundancy. Conversely, shuffling can create impossible trips. Compare grouped permutations and inspect realistic cases within routes. Report the metric and the population alongside the ranking. For a joint permutation, apply the same row permutation to distance and route, preserving their internal pairing. Compare the score drop with individual permutations; relationships with other features may still be broken.
 
 For a local additive explanation, identify the reference prediction and scale. Contributions expressed in log-odds cannot be added directly to a probability. Change the reference group and check which conclusions survive.
 

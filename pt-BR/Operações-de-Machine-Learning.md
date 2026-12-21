@@ -14,7 +14,7 @@ Uma loja prevê devoluções em até 30 dias após a compra. Para cada previsão
 
 Em dois lotes de 1.000 pedidos cada, a quantidade de pedidos sem prazo de entrega registrado passa de 20 para 120, ou de 2% para 12%. São 100 ausências adicionais. O que mudou na coleta? Compare primeiro o cálculo das variáveis no treino e em produção para os mesmos pedidos. Se uma versão do aplicativo deixou de enviar horários, corrija a entrada e reprocesse os registros afetados antes de considerar novo treino.
 
-O drift nas entradas, uma mudança em $P(X)$, pode ocorrer com $P(Y\mid X)$ estável. Por outro lado, uma nova política de devolução pode alterar a relação condicional mesmo com entradas aparentemente familiares. Confira de imediato a qualidade das variáveis. Avalie calibração e custos dos erros apenas em grupos acompanhados por tempo suficiente para observar devoluções.
+Aqui, $X$ representa os atributos do pedido e $Y$ indica se houve devolução em até 30 dias. O drift nas entradas, uma mudança em $P(X)$, pode ocorrer com $P(Y\mid X)$ estável. Por outro lado, uma nova política de devolução pode alterar a relação condicional mesmo com entradas aparentemente familiares. Confira de imediato a qualidade das variáveis. Avalie calibração e custos dos erros apenas em grupos acompanhados por tempo suficiente para observar devoluções. Para um alvo definido como devolução em até 30 dias, um pedido acompanhado por apenas dez dias sem devolução ainda não é um negativo confirmado. Esse desfecho ainda não maturado difere de um horário de entrada ausente.
 
 <a id="shadow-deployment"></a>
 

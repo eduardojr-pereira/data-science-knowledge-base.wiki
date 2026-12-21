@@ -12,6 +12,8 @@ $$
 P(x_{1:T}\mid c)=\prod_{t=1}^{T}P(x_t\mid x_{1:t-1},c)
 $$
 
+**Where:** $x_{1:T}$ is a sequence of $T$ tokens. At position $t$, the model assigns a probability to token $x_t$ given context $c$ and prefix $x_{1:t-1}$. The prefix is empty at $t=1$. The product multiplies these conditional probabilities.
+
 Attention combines information across positions. Decoding determines how the next token is selected. A probable continuation can contain an outdated figure. Reducing sampling variability can make the same error recur consistently.
 
 ## Trace a retrieval failure
@@ -29,6 +31,8 @@ The 2025 guide requires 24 hours. If retrieval returns only the 2024 edition, ch
 In a synthetic test of 20 answerable questions, retrieval finds a supporting passage for 16. Twelve of those responses are correct and supported. Retrieval success is 80%, conditional success is 75% and end-to-end supported success is 60%. Also count unsupported answers. Keep the corpus version, retrieval depth and scoring rubric fixed across comparisons.
 
 Ask how many hours the 2026 edition requires. Neither guide covers that year. Score an explicit statement of insufficient evidence as a correct abstention. Report the abstention rate on unanswerable questions separately from the 20 answerable cases.
+
+Of the 20 answerable questions, inspect the four with retrieved evidence but unsuccessful answers separately from the four without retrieved evidence. The first group calls for checking passage use and scoring; the second calls for checking corpus coverage, indexing and retrieval. A factually correct answer without retrieved support does not count as supported success under this rubric. In a separate set of five unanswerable questions, four appropriate abstentions and one unsupported assertion yield an 80% abstention rate. Always abstaining would score 100% on that set but zero supported success on the answerable set.
 
 ## Related articles
 

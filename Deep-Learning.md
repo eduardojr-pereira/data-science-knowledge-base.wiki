@@ -12,15 +12,19 @@ $$
 h_{l+1}=\phi(W_lh_l+b_l)
 $$
 
+**Where:** $h_l$ is the input to layer $l$ and $h_{l+1}$ is its output. The layer multiplies the input by the weight matrix $W_l$, adds the bias vector $b_l$ and applies the activation function $\phi$.
+
 Backpropagation applies the chain rule to compute derivatives efficiently through the computational graph. It computes gradients; an optimizer uses them to update parameters. Mini-batch gradients approximate the full empirical gradient, with variability influenced by the sampling procedure. Initialization, activation scaling, normalization and residual connections affect gradient propagation. A small training loss does not establish useful representations or performance beyond the training distribution.
 
 ## Architectural inductive biases
 
-Convolution shares local filters across spatial positions; recurrence reuses a state transition over ordered inputs. Attention computes a weighted combination of values using scores derived from queries and keys. Scaled dot-product attention divides by the square root of key dimension dₖ, then applies row-wise softmax. Without positional information or other structure, self-attention alone does not encode sequence order. Masks can restrict which positions are visible.
+Convolution shares local filters across spatial positions; recurrence reuses a state transition over ordered inputs. Attention computes a weighted combination of values using scores derived from queries and keys. Scaled dot-product attention divides by the square root of key dimension dₖ, then applies row-wise softmax. Without positional information or other structure, self-attention alone does not encode sequence order. Masks can restrict which positions are visible. When predicting the third token from the first two, a causal mask prevents access to the target token and later tokens in the prediction context. Otherwise the training objective could reward access to information unavailable at generation time.
 
 $$
 \mathrm{Attention}(Q,K,V)=\mathrm{softmax}\left(\frac{QK^T}{\sqrt{d_k}}\right)V
 $$
+
+**Where:** $Q$, $K$ and $V$ hold queries, keys and values. $K^T$ is the transpose of the key matrix. $d_k$ is the number of components per key. Softmax turns each row of scaled scores into weights for combining the values.
 
 Transfer learning reuses representations learned on a source task or distribution; fine-tuning adapts parameters. Negative transfer remains possible when domains differ. Regularization, dropout, data augmentation and early stopping alter training or model selection; early stopping requires a validation signal distinct from the final test. Compare with simpler baselines and account for computational resources and variability across training runs.
 

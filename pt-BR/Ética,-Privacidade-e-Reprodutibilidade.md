@@ -12,7 +12,7 @@ Dados e rótulos são produtos de mensuração e processos institucionais. Sele�
 
 Um modelo é apenas parte de um sistema de decisão. Documente usos pretendidos e excluídos, custos de erro, mecanismos de recurso, supervisão humana e consequências de retroalimentação. Uma previsão estatisticamente acurada pode sustentar intervenção nociva ou injustificada. Remover uma coluna sensível não impede outras entradas de atuar como proxies.
 
-Por exemplo, em uma auditoria sintética, o grupo A tem 80 verdadeiros positivos entre 100 positivos reais e o grupo B tem 30 entre 50. As taxas de verdadeiros positivos são 0,8 e 0,6, diferença de 0,2. Isso isoladamente não determina equidade: incerteza, taxas de falsos positivos, seleção dos grupos, qualidade dos rótulos e consequências posteriores devem ser examinadas. Disparidade documentada é evidência para investigação, não prova automática de causa específica.
+Por exemplo, em uma auditoria sintética, o grupo A tem 80 verdadeiros positivos entre 100 positivos reais e o grupo B tem 30 entre 50. As taxas de verdadeiros positivos são 0,8 e 0,6, diferença de 0,2. Isso isoladamente não determina equidade: incerteza, taxas de falsos positivos, seleção dos grupos, qualidade dos rótulos e consequências posteriores devem ser examinadas. Disparidade documentada é evidência para investigação, não prova automática de causa específica. Portanto, ambos os grupos têm 20 falsos negativos, mas suas taxas de falsos negativos são 20% e 40%. Pergunte quem suporta as consequências dos positivos não identificados e como a regra decisória os afeta.
 
 Suponha agora que A tenha 10 falsos positivos entre 200 negativos reais e B tenha 8 entre 80. As taxas de falsos positivos são 5% e 10%. Qual grupo enfrenta mais alarmes falsos por 100 negativos? Explique por que comparar apenas as contagens inverte a conclusão.
 
@@ -23,6 +23,8 @@ Minimização de dados, limitação de finalidade, controles de acesso, polític
 $$
 P[M(D)\in S]\le e^\varepsilon P[M(D')\in S]
 $$
+
+**Onde:** $D$ e $D'$ são bases de dados vizinhas. $M$ é o mecanismo aleatório e $S$ é um conjunto de saídas possíveis. $P$ refere-se à aleatoriedade de $M$. O parâmetro de privacidade $\varepsilon$ determina o limite multiplicativo $e^\varepsilon$.
 
 Governança ética é mais ampla que conformidade legal. Leis e licenças aplicáveis devem ser verificadas segundo jurisdição, uso e data; não decorre autorização legal universal da disponibilidade de dados.
 

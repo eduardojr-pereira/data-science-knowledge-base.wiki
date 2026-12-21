@@ -14,6 +14,10 @@ Seasonality is a pattern that recurs at a regular interval. To investigate a wee
 
 Plot the observations in time order and compare like seasons. A decomposition separates trend, recurring patterns and a remainder. A centered smoother uses future observations, so computing it on the entire series before splitting can leak information. Weak stationarity requires a constant mean and finite covariance that depends only on lag.
 
+![Hourly bicycle rentals by rider type](https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/figures/plot-hourly-profile.en.svg)
+
+*Figure 1 — Registered riders account for much of the morning and evening peaks. Casual rentals follow a flatter profile.* [Source](https://github.com/eduardojr-pereira/data-science-portfolio/blob/2ab80213c2b64f609a3f21fe3b49cfc4742ed2b3/projects/bike_sharing/outputs/figures/plot_hourly_profile.json).
+
 <a id="rolling-origin"></a>
 
 ## Backtest at the decision horizon
@@ -26,13 +30,23 @@ $$
 e_{t,h}=y_{t+h}-\hat y_{t+h\mid t}
 $$
 
+**Where:** $t$ is the forecast origin and $h$ is the horizon. $y_{t+h}$ is the observed value and $\hat y_{t+h\mid t}$ is the forecast made at $t$ for that same date. A positive error $e_{t,h}$ means the forecast was too low.
+
 For two weeks of stock, use both forecasts issued at the same origin. If the weekly errors are +8 and −3 units, demand exceeds the forecast by 5 units over the full period.
 
 $$
 E_{t,2}=\sum_{j=1}^{2}\left(y_{t+j}-\hat{y}_{t+j\mid t}\right)=e_{t,1}+e_{t,2}
 $$
 
+**Where:** $j$ counts weeks after the same origin $t$. $E_{t,2}$ is the total error in units of demand. The weekly errors $e_{t,1}$ and $e_{t,2}$ retain their signs and can offset each other.
+
 For three synthetic origins, total two-week demand is 100, 120 and 90. Forecasts of 95, 130 and 85 give signed errors of 5, −10 and 5. Their mean is zero, yet mean absolute error is 6.67 units. A baseline with absolute errors of 7, 8 and 9 averages 8 units. Three origins illustrate the calculation but provide little evidence of stable superiority.
+
+At the start of week 3, assume demand through the previous Sunday is available without delay. The forecast issued in week 1 covers weeks 1 and 2, so its two-week target is complete. The forecast issued in week 2 covers weeks 2 and 3, so its target is still incomplete. Only the first origin can supply a completed two-week training label. Already observed weekly values may serve as features when available at the relevant prediction cutoff. If reporting is delayed, use the actual availability date rather than the event date to determine eligibility.
+
+![Daily observed and estimated bicycle rentals in the test period](https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/figures/plot-holdout.en.svg)
+
+*Figure 2 — The estimates miss a sharp drop in observed demand. Investigate what information was available on that date before attributing the error to the model.* [Source](https://github.com/eduardojr-pereira/data-science-portfolio/blob/2ab80213c2b64f609a3f21fe3b49cfc4742ed2b3/projects/bike_sharing/outputs/figures/plot_holdout.json).
 
 ## Check what remains
 

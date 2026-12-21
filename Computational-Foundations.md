@@ -26,7 +26,7 @@ To compute a mean in one pass, maintain a sum and count, updating both for each 
 
 ## A test for a streaming mean
 
-Process 2, a missing value and 8 together. Now split the stream just before 8 and combine the two partial states. Both runs should give 5. Try a harder case with batches [2, 4] and [9]. Averaging the two batch means gives 6. If you keep only the mean, how can you tell how many observations each batch represents?
+Process 2, a missing value and 8 together. Now split the stream just before 8 and combine the two partial states. Both runs should give 5. Try a harder case with batches [2, 4] and [9]. Averaging the two batch means gives 6. If you keep only the mean, how can you tell how many observations each batch represents? Combine the states (6, 2) and (9, 1) by adding sums and counts: (15, 3). The global mean is 5, not 6.
 
 Continue with [Data Engineering and Quality](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Data-Engineering-and-Quality).
 

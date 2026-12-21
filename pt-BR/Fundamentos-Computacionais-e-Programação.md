@@ -26,7 +26,7 @@ Para calcular uma média em uma passagem, mantenha uma soma e uma contagem, atua
 
 ## Um teste para a média em fluxo
 
-Processe 2, um valor ausente e 8 de uma só vez. Depois, divida o fluxo antes de 8 e combine os dois estados parciais. O resultado deve ser 5 nas duas execuções. Agora teste os lotes [2, 4] e [9]. A média das médias dos lotes é 6. Ao guardar apenas a média, como saber quantos valores cada lote representa?
+Processe 2, um valor ausente e 8 de uma só vez. Depois, divida o fluxo antes de 8 e combine os dois estados parciais. O resultado deve ser 5 nas duas execuções. Agora teste os lotes [2, 4] e [9]. A média das médias dos lotes é 6. Ao guardar apenas a média, como saber quantos valores cada lote representa? Combine os estados (6, 2) e (9, 1) somando totais e contagens: (15, 3). A média global é 5, não 6.
 
 Continue em [Engenharia e Qualidade de Dados](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Engenharia-e-Qualidade-de-Dados).
 

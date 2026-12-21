@@ -14,6 +14,12 @@ $$
 \mathrm{tfidf}(t,d)=\mathrm{tf}(t,d)\log\frac{N}{df(t)}
 $$
 
+**Onde:** $\mathrm{tf}(t,d)$ é a frequência do termo $t$ no documento $d$. Dos $N$ documentos do corpus, $df(t)$ contêm o termo pelo menos uma vez. O logaritmo dá mais peso aos termos raros.
+
+![Comprimento das palavras em dois vocabulários de jogo](https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/figures/lengths.pt-BR.svg)
+
+*Figura 1 — As duas listas têm pico em oito letras, mas diferem nas proporções de palavras mais curtas. A seleção do vocabulário limita as conclusões sobre cada idioma.* [Fonte](https://github.com/eduardojr-pereira/data-science-portfolio/blob/2ab80213c2b64f609a3f21fe3b49cfc4742ed2b3/projects/python_hangman_game/outputs/figures/pt-BR/lengths.json).
+
 ## Modelagem e avaliação
 
 A modelagem de linguagem atribui probabilidades a sequências de tokens. Compare a probabilidade da mesma palavra após dois inícios de frase diferentes.
@@ -27,6 +33,8 @@ Avalie conforme a tarefa: precisão e revocação por classe para classificaçã
 Em um corpus sintético de 10 documentos, um termo ocorre em 2 documentos e aparece 3 vezes em um deles. Usando contagem bruta e logaritmo natural, seu peso TF–IDF nesse documento é 3 log(5)≈4,83. Um termo presente nos 10 documentos recebe frequência inversa zero sob essa definição sem suavização. O resultado expressa uma estatística relativa ao corpus, não importância semântica: negação, citação e ironia podem inverter o significado sem mudar a contagem de um termo-chave.
 
 Para reproduzir 4,83, confira se a implementação suaviza as frequências documentais, soma uma constante ao IDF ou normaliza o vetor do documento. Por exemplo, substituir 10/2 por 11/3 altera o logaritmo antes mesmo da normalização.
+
+Com frequência bruta e sem normalização vetorial, somar 1 ao IDF sem suavização resulta em 3 × [1 + ln(10/2)] ≈ 7,83. Aplicar também a suavização resulta em 3 × [1 + ln(11/3)] ≈ 6,90. Essas convenções explicam por que desativar apenas a suavização não necessariamente reproduz 4,83. Para obter a coordenada normalizada pela norma L2, divida pela norma do vetor ponderado completo do documento; são necessários os pesos dos demais termos.
 
 ## Teste um par mínimo
 

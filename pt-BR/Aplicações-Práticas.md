@@ -26,6 +26,12 @@ Em pesquisa baseada em imagens, um método de segmentação pode ter escores sem
 
 Suponha que a remuneração horária média passe de 20 para 22 em uma pesquisa. Confira a base de preços e a definição das horas antes de calcular o crescimento. Recalcule a média final com as participações ocupacionais iniciais. Se a média ajustada for 20,5, o crescimento observado de 10% cai para 2,5% com composição fixa. Essa decomposição fictícia depende dos pesos de referência e não identifica o efeito de mudar de ocupação.
 
+Por exemplo, considere duas ocupações com remuneração horária inicial de 15 e 25 e participações iguais de 50%. As remunerações finais são 15,5 e 25,5, com participações de 35% e 65%. A média inicial é 20, a final é 22 e a final com as participações iniciais é 20,5. O aumento de 2 se decompõe em 0,5 com participações fixas e 1,5 pela mudança de composição avaliada às remunerações finais. Em relação à média inicial, são 2,5 e 7,5 pontos percentuais de crescimento. Nenhum componente identifica um efeito causal individual.
+
+![Rendimento horário ponderado por sexo e região no Brasil](https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/figures/hourly-means.pt-BR.svg)
+
+*Figura 1 — Este recorte transversal compara médias de grupos e seus intervalos de confiança. A média nacional de R$ 22,60 por hora resume toda a amostra, incluindo os grupos apresentados.* [Fonte](https://github.com/eduardojr-pereira/data-science-portfolio/blob/2ab80213c2b64f609a3f21fe3b49cfc4742ed2b3/projects/labor_market_and_wage_modeling/outputs/figures/pt-BR/hourly_means.json).
+
 Continue em [Inferência Causal e Econometria](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Infer%C3%AAncia-Causal-e-Econometria).
 
 ## Artigos relacionados

@@ -10,6 +10,10 @@ Uma pergunta científica especifica fenômeno, população, desfecho, comparaç�
 
 Quem pode entrar na amostra? A base amostral é a lista ou o mecanismo operacional pelo qual unidades elegíveis da população podem ser selecionadas. Defina os critérios de inclusão, a unidade de observação e a unidade de análise. A amostragem probabilística permite inferência baseada no desenho quando as probabilidades de inclusão e o desenho são respeitados. A amostragem por conveniência pode introduzir viés de seleção; aumentar seu tamanho reduz parte da variação aleatória, mas não corrige subcobertura sistemática. Desenhos estratificados, por conglomerados e com medidas repetidas exigem estimadores e métodos de incerteza adequados à dependência e aos pesos. A amostragem aleatória favorece a generalização populacional; a alocação aleatória de tratamento favorece a comparabilidade causal. Não são intercambiáveis.
 
+![Registros da pesquisa de trabalho após cada filtro de elegibilidade](https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/figures/sample-flow.pt-BR.svg)
+
+*Figura 1 — A maior redução ocorre ao restringir a amostra às pessoas ocupadas. A estimativa de rendimento passa a responder a uma pergunta sobre essa população.* [Fonte](https://github.com/eduardojr-pereira/data-science-portfolio/blob/2ab80213c2b64f609a3f21fe3b49cfc4742ed2b3/projects/labor_market_and_wage_modeling/outputs/figures/pt-BR/sample_flow.json).
+
 ## Identificação causal
 
 O confundimento pode surgir quando a experiência prévia influencia tanto a matrícula quanto a renda posterior. Compare os grupos antes do início do curso.
@@ -20,7 +24,9 @@ $$
 ATE=E[Y(1)-Y(0)]
 $$
 
-Um confundidor é uma causa comum do tratamento e do desfecho em um modelo causal. Um colisor é um efeito comum de duas variáveis em um caminho causal; condicionar a ele pode abrir um caminho antes bloqueado e induzir associação. Um mediador está em um caminho causal entre tratamento e desfecho; ajustar por ele pode mudar o efeito-alvo. Um diagrama causal ajuda a explicitar essas hipóteses. A randomização elimina diferenças sistemáticas de alocação em esperança, mas não garante grupos realizados idênticos, adesão, acompanhamento completo ou validade externa.
+**Onde:** $Y(1)$ e $Y(0)$ são os desfechos potenciais da mesma unidade com e sem tratamento. $E$ representa a média dessa diferença na população-alvo, o efeito médio do tratamento (ATE).
+
+Um confundidor é uma causa comum do tratamento e do desfecho em um modelo causal. Um colisor é um efeito comum de duas variáveis em um caminho causal; condicionar a ele pode abrir um caminho antes bloqueado e induzir associação. Um mediador está em um caminho causal entre tratamento e desfecho; ajustar por ele pode mudar o efeito-alvo. Um diagrama causal ajuda a explicitar essas hipóteses. A randomização elimina diferenças sistemáticas de alocação em esperança, mas não garante grupos realizados idênticos, adesão, acompanhamento completo ou validade externa. Suponha que cada estudante seja alocado por sorteio a um de dois formatos de curso. Tanto o formato atribuído quanto a motivação prévia afetam a probabilidade de concluir o curso. Entre os concluintes, o formato e a motivação podem estar associados mesmo com a alocação aleatória. A conclusão é o colisor.
 
 ## Exemplo resolvido: comparação randomizada
 

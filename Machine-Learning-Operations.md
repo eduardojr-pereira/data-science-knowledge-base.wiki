@@ -14,7 +14,7 @@ A retailer forecasts returns within 30 days of purchase. For each prediction, re
 
 Across two batches of 1,000 orders each, the number missing a delivery time rises from 20 to 120, or from 2% to 12%. That is 100 additional missing values. What changed in data collection? First compare feature calculations in training and serving on the same orders. If one application version stopped sending timestamps, fix the input and replay affected records before considering retraining.
 
-Input drift, a change in $P(X)$, can occur while $P(Y\mid X)$ stays stable. Conversely, a new return policy can alter the conditional relationship even if the observed inputs look familiar. Check feature quality immediately. Evaluate calibration and error costs only on cohorts with enough follow-up to observe returns.
+Here $X$ represents the order features and $Y$ indicates whether the order is returned within 30 days. Input drift, a change in $P(X)$, can occur while $P(Y\mid X)$ stays stable. Conversely, a new return policy can alter the conditional relationship even if the observed inputs look familiar. Check feature quality immediately. Evaluate calibration and error costs only on cohorts with enough follow-up to observe returns. For a target defined as return within 30 days, an order observed for only ten days without a return is not yet a confirmed negative. This immature outcome differs from a missing input timestamp.
 
 <a id="shadow-deployment"></a>
 

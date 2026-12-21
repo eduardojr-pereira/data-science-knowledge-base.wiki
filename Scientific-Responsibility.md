@@ -12,7 +12,7 @@ Data and labels are products of measurement and institutional processes. Selecti
 
 A model is only one part of a decision system. Document intended and excluded uses, error costs, appeal mechanisms, human oversight and consequences of feedback. A statistically accurate prediction may support a harmful or unjustified intervention. Removing a sensitive column does not prevent other inputs from acting as proxies.
 
-For example, in a synthetic audit, group A has 80 true positives among 100 actual positives and group B has 30 among 50. Their true-positive rates are 0.8 and 0.6, a gap of 0.2. This alone does not determine fairness: uncertainty, false-positive rates, selection of groups, label quality and downstream consequences must be examined. A documented disparity is evidence for investigation, not automatic proof of a specific cause.
+For example, in a synthetic audit, group A has 80 true positives among 100 actual positives and group B has 30 among 50. Their true-positive rates are 0.8 and 0.6, a gap of 0.2. This alone does not determine fairness: uncertainty, false-positive rates, selection of groups, label quality and downstream consequences must be examined. A documented disparity is evidence for investigation, not automatic proof of a specific cause. Both groups therefore have 20 false negatives, but their false-negative rates are 20% and 40%. Ask who bears the consequences of missed positives and how the decision rule affects them.
 
 Now suppose A has 10 false positives among 200 actual negatives and B has 8 among 80. The false-positive rates are 5% and 10%. Which group faces more false alarms per 100 negatives? Explain why comparing counts alone reverses the conclusion.
 
@@ -23,6 +23,8 @@ Data minimization, purpose limitation, access controls, retention policies and p
 $$
 P[M(D)\in S]\le e^\varepsilon P[M(D')\in S]
 $$
+
+**Where:** $D$ and $D'$ are neighboring datasets. $M$ is the randomized mechanism and $S$ is a set of possible outputs. $P$ refers to randomness in $M$. The privacy parameter $\varepsilon$ sets the multiplicative bound $e^\varepsilon$.
 
 Ethical governance is broader than legal compliance. Applicable laws and licenses must be checked for the particular jurisdiction, use and date; no universal legal authorization follows from data availability.
 

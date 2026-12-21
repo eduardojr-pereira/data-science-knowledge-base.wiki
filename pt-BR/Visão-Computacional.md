@@ -12,6 +12,10 @@ A filtragem de imagens pode substituir cada pixel interno pela média dos vizinh
 
 O processamento clássico de imagens usa filtros locais, gradientes, morfologia, transformações geométricas e descritores. A filtragem por convolução combina medidas vizinhas com um kernel. Condições de contorno mudam resultados próximos às bordas. Um filtro linear de suavização pode reduzir ruído, mas desfocar bordas; filtros de gradiente enfatizam mudanças locais e podem amplificar ruído. Uma representação visual deve ser escolhida segundo a tarefa e as transformações esperadas, não por hipótese de invariância universal.
 
+![Moedas, gradiente de Sobel, bordas de Canny e máscara morfológica](https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/figures/edge-detection.pt-BR.svg)
+
+*Figura 1 — Sobel realça mudanças de intensidade e Canny traça bordas finas. A máscara final resulta da limiarização seguida de abertura e fechamento.* [Fonte](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/b8f591c3a27d21dcee2bdb953b605e2719f48c2f/08_image_analysis_classification/05_bordas_gradientes_morfologia.ipynb) · [Brooklyn Museum / scikit-image](https://scikit-image.org/docs/stable/api/skimage.data.html#skimage.data.coins).
+
 ## Definições de tarefas e validação
 
 A classificação atribui categoria no nível da imagem. A detecção localiza e rotula instâncias individuais, tipicamente com caixas delimitadoras. A segmentação semântica rotula pixels por classe; a segmentação de instâncias distingue objetos separados da mesma classe. A saída determina quais erros importam. Um classificador não pode ser avaliado como detector apenas por prever a categoria correta da imagem.
@@ -22,9 +26,15 @@ $$
 IoU(A,B)=\frac{|A\cap B|}{|A\cup B|}
 $$
 
+**Onde:** $A$ é a região prevista e $B$ é a região de referência. As barras indicam área ou contagem de pixels. A interseção $A\cap B$ corresponde à sobreposição e a união $A\cup B$ cobre as duas regiões, contando a sobreposição uma única vez.
+
+![Fotografia das moedas ao lado da máscara binária](https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/figures/segmentation-mask.pt-BR.svg)
+
+*Figura 2 — Alguns pixels de fundo permanecem após a limiarização e a remoção de objetos pequenos. Avaliar essa máscara exige uma referência independente.* [Fonte](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/b8f591c3a27d21dcee2bdb953b605e2719f48c2f/08_image_analysis_classification/06_limiarizacao_segmentacao_contornos.ipynb) · [Brooklyn Museum / scikit-image](https://scikit-image.org/docs/stable/api/skimage.data.html#skimage.data.coins).
+
 ## Exemplo resolvido: sobreposição
 
-Suponha que uma máscara de referência sintética contenha 80 pixels, uma previsão contenha 100 pixels e a interseção contenha 60 pixels. A união contém 120 pixels, então IoU=0,5. O coeficiente Dice é 2×60/(80+100)≈0,667. Ambos descrevem sobreposição, não utilidade clínica ou operacional; dois erros com a mesma sobreposição podem diferir em localização e consequências. O protocolo de anotação e a variabilidade entre anotadores importam tanto quanto a fórmula de pontuação.
+Suponha que uma máscara de referência sintética contenha 80 pixels, uma previsão contenha 100 pixels e a interseção contenha 60 pixels. A união contém 120 pixels, então IoU=0,5. O coeficiente Dice é 2×60/(80+100)≈0,667. Ambos descrevem sobreposição, não utilidade clínica ou operacional; dois erros com a mesma sobreposição podem diferir em localização e consequências. O protocolo de anotação e a variabilidade entre anotadores importam tanto quanto a fórmula de pontuação. Se ambas as máscaras estiverem vazias, a IoU é indefinida pela razão, pois seu denominador é zero. Uma convenção explícita é contar esses casos separadamente e excluí-los da média de sobreposição, informando seu denominador. Se apenas uma máscara estiver vazia, a IoU é zero.
 
 ## Mantenha imagens relacionadas juntas
 

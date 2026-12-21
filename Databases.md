@@ -20,7 +20,7 @@ Key-value stores prioritize lookup by key; document stores represent nested reco
 
 ## Worked example: join multiplication
 
-A customer has two orders worth 40 and 60 units. The same customer has three support tickets. Joining orders and tickets by customer produces six rows: each order appears three times, so the naive sum is 300 instead of 100. Aggregate orders and tickets independently at customer level before joining when customer-level totals are the target. Verify both uniqueness and the conservation of meaningful totals. A DISTINCT over amount alone is not a general repair: different orders may have identical amounts.
+A customer has two orders worth 40 and 60 units. The same customer has three support tickets. Joining orders and tickets by customer produces six rows: each order appears three times, so the naive sum is 300 instead of 100. Aggregate orders and tickets independently at customer level before joining when customer-level totals are the target. Verify both uniqueness and the conservation of meaningful totals. A DISTINCT over amount alone is not a general repair: different orders may have identical amounts. If both distinct orders are worth 50, the naive sum is still 300, but SUM(DISTINCT amount) gives 50 rather than the correct 100.
 
 ## Check an access path
 

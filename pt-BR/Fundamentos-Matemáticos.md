@@ -16,6 +16,10 @@ Se posto(X)<p, existe um vetor não nulo v tal que Xv=0; logo, β e β+v produze
 
 A decomposição em valores singulares (SVD) separa uma matriz em direções ortogonais e valores singulares não negativos. Para dados centralizados, a análise de componentes principais (PCA) usa os vetores singulares à direita para definir direções de variância amostral máxima. Variância elevada não equivale a relevância preditiva ou explicação científica.
 
+![Variância por componente principal no Iris](https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/figures/pca-explained-variance.pt-BR.svg)
+
+*Figura 1 — Os dois primeiros eixos capturam cerca de 96% da variância. Essa proporção, por si só, diz pouco sobre a separação das classes.* [Fonte](https://github.com/eduardojr-pereira/data-science-portfolio/blob/2ab80213c2b64f609a3f21fe3b49cfc4742ed2b3/projects/iris_species_classification/outputs/figures/pt-BR/pca_explained_variance.json).
+
 ## Derivadas e otimização
 
 Uma derivada mede sensibilidade local; um gradiente reúne derivadas parciais de uma função escalar. Minimizar uma perda diferenciável L em parâmetros θ sem restrições fornece a condição necessária de estacionariedade ∇L(θ)=0 em um mínimo local interior, não uma condição suficiente em geral. O gradiente descendente atualiza os parâmetros com passo positivo η. Para perdas convexas diferenciáveis, um ponto estacionário é minimizador global; a convexidade estrita garante no máximo um minimizador. Perdas não convexas podem admitir pontos de sela, mínimos locais e direções planas. O condicionamento determina a sensibilidade a perturbações; um problema teoricamente solucionável pode ser numericamente instável.
@@ -23,6 +27,8 @@ Uma derivada mede sensibilidade local; um gradiente reúne derivadas parciais de
 $$
 \theta_{t+1}=\theta_t-\eta\nabla L(\theta_t)
 $$
+
+**Onde:** $t$ indica a iteração. $\theta_t$ é o vetor de parâmetros atual e $\theta_{t+1}$ é o vetor atualizado. $\nabla L(\theta_t)$ é o gradiente da perda $L$ nesse ponto. A taxa de aprendizagem $\eta$ controla o tamanho do passo.
 
 Em um domínio convexo, uma função convexa satisfaz L((1−t)a+tb) ≤ (1−t)L(a)+tL(b) para 0≤t≤1. Seu gráfico fica sobre ou abaixo da corda entre dois pontos. A convexidade estrita torna a desigualdade estrita para pontos distintos e t estritamente entre zero e um; por si só, não garante a existência de um minimizador.
 
@@ -34,9 +40,11 @@ $$
 \hat\beta=\frac{\sum_i x_i y_i}{\sum_i x_i^2}=\frac{20}{14}=\frac{10}{7}
 $$
 
+**Onde:** $\hat\beta$ é a inclinação estimada da reta que passa pela origem. Cada par $(x_i,y_i)$ reúne o preditor e a resposta da observação $i$. As duas somas percorrem as três observações.
+
 ## Quando duas colunas contam a mesma história
 
-Uma regressão inclui uma distância em metros e a mesma distância em quilômetros. A segunda coluna é a primeira dividida por 1.000. Aumentar em uma unidade o coeficiente dos metros e reduzir em 1.000 o dos quilômetros mantém todas as previsões. Os valores ajustados podem ser únicos mesmo quando os coeficientes são indeterminados. Retire a representação redundante. Para colunas quase dependentes, examine os valores singulares e use QR ou SVD em vez de inverter explicitamente a matriz das equações normais.
+Uma regressão inclui uma distância em metros e a mesma distância em quilômetros. A segunda coluna é a primeira dividida por 1.000. Aumentar em uma unidade o coeficiente dos metros e reduzir em 1.000 o dos quilômetros mantém todas as previsões. Os valores ajustados podem ser únicos mesmo quando os coeficientes são indeterminados. Retire a representação redundante. Para colunas quase dependentes, examine os valores singulares e use QR ou SVD em vez de inverter explicitamente a matriz das equações normais. Para uma distância de 1.000 m (1 km), os pares de coeficientes (1, 0) e (0, 1.000) contribuem ambos com 1.000 para a previsão. Qual coeficiente individual pode ser identificado apenas com essas colunas redundantes? Nenhum.
 
 Continue em [Interpretabilidade de Modelos](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Interpretabilidade-de-Modelos).
 

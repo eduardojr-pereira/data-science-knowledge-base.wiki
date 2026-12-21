@@ -14,6 +14,10 @@ Sazonalidade é um padrão que se repete em intervalos regulares. Para investiga
 
 Trace as observações em ordem temporal e compare períodos sazonais equivalentes. Uma decomposição separa tendência, padrões recorrentes e resíduo. Uma média móvel centrada utiliza observações futuras. Calculá-la na série completa antes da divisão pode gerar vazamento. Estacionariedade fraca exige média constante e covariância finita que dependa apenas da defasagem.
 
+![Locações de bicicletas por hora e tipo de usuário](https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/figures/plot-hourly-profile.pt-BR.svg)
+
+*Figura 1 — Usuários cadastrados respondem por boa parte dos picos da manhã e do fim da tarde. As locações avulsas variam menos ao longo do dia.* [Fonte](https://github.com/eduardojr-pereira/data-science-portfolio/blob/2ab80213c2b64f609a3f21fe3b49cfc4742ed2b3/projects/bike_sharing/outputs/figures/pt-BR/plot_hourly_profile.json).
+
 <a id="rolling-origin"></a>
 
 ## Simule decisões no horizonte correto
@@ -26,13 +30,23 @@ $$
 e_{t,h}=y_{t+h}-\hat y_{t+h\mid t}
 $$
 
+**Onde:** $t$ é a origem da previsão e $h$ é o horizonte. $y_{t+h}$ é o valor observado e $\hat y_{t+h\mid t}$ é a previsão feita em $t$ para a mesma data. Um erro positivo $e_{t,h}$ indica que a previsão ficou abaixo do valor observado.
+
 Para abastecer duas semanas, use as duas previsões emitidas na mesma origem. Se os erros semanais forem +8 e −3 unidades, a demanda superará a previsão em 5 unidades no total do período.
 
 $$
 E_{t,2}=\sum_{j=1}^{2}\left(y_{t+j}-\hat{y}_{t+j\mid t}\right)=e_{t,1}+e_{t,2}
 $$
 
+**Onde:** $j$ conta as semanas após a mesma origem $t$. $E_{t,2}$ é o erro total em unidades de demanda. Os erros semanais $e_{t,1}$ e $e_{t,2}$ mantêm os sinais e podem se compensar.
+
 Em três origens simuladas, a demanda acumulada em duas semanas é 100, 120 e 90. Previsões de 95, 130 e 85 geram erros de 5, −10 e 5. A média é zero, mas o erro absoluto médio é 6,67 unidades. Uma referência com erros absolutos de 7, 8 e 9 tem média 8. Três origens ilustram o cálculo, mas oferecem pouca evidência de superioridade estável.
+
+No início da semana 3, suponha que a demanda até o domingo anterior esteja disponível sem atraso. A previsão emitida na semana 1 cobre as semanas 1 e 2, portanto seu alvo quinzenal está completo. A previsão emitida na semana 2 cobre as semanas 2 e 3, portanto seu alvo ainda está incompleto. Apenas a primeira origem pode fornecer um alvo quinzenal completo para o treinamento. Valores semanais já observados podem servir como atributos quando disponíveis no corte da previsão correspondente. Se houver atraso no registro, use a data efetiva de disponibilidade, e não a data do evento, para determinar a elegibilidade.
+
+![Locações diárias observadas e estimadas no período de teste](https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/figures/plot-holdout.pt-BR.svg)
+
+*Figura 2 — As estimativas não acompanham uma queda brusca na demanda observada. Confira quais informações estavam disponíveis na data antes de atribuir o erro ao modelo.* [Fonte](https://github.com/eduardojr-pereira/data-science-portfolio/blob/2ab80213c2b64f609a3f21fe3b49cfc4742ed2b3/projects/bike_sharing/outputs/figures/pt-BR/plot_holdout.json).
 
 ## Examine o que sobrou
 

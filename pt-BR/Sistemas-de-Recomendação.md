@@ -41,27 +41,33 @@ A filtragem baseada em conteúdo associa atributos dos itens a uma representaç�
 
 ## Similaridade e fatores latentes
 
-Para dois vetores de atributos não nulos $a,b$, a similaridade cosseno é
+A similaridade de cosseno compara as direções de dois vetores não nulos.
 
 $$
 \cos(a,b)=\frac{a^\top b}{\|a\|_2\|b\|_2}.
 $$
 
+**Onde:** Os vetores $a,b$ representam dois objetos. $a^\top b$ é o produto escalar. A divisão pelos comprimentos euclidianos $\|a\|_2$ e $\|b\|_2$ faz a comparação depender da direção.
+
 O valor é indefinido para um vetor de norma zero. Na recomendação baseada em conteúdo, os vetores podem representar atributos de itens; na filtragem colaborativa, podem representar padrões de interação. Poucas observações compartilhadas tornam as estimativas de similaridade instáveis, e uma similaridade bruta não é necessariamente uma probabilidade.
 
-Um modelo comum de fatores para avaliações explícitas representa a avaliação prevista como
+Um modelo de fatores combina termos de referência e uma interação para prever uma nota explícita.
 
 $$
 \widehat r_{ui}=\mu+b_u+b_i+p_u^\top q_i,
 $$
 
-em que $\mu$ é um intercepto global, $b_u,b_i$ são vieses de usuário e item, e $p_u,q_i$ são vetores latentes. Para os pares de avaliações observadas $\Omega$, um objetivo regularizado ilustrativo é
+**Onde:** $\widehat r_{ui}$ é a nota prevista do usuário $u$ para o item $i$. $\mu$ é o intercepto global. Os vieses $b_u,b_i$ ajustam a previsão para o usuário e o item, respectivamente. O produto escalar dos vetores latentes $p_u,q_i$ representa a interação entre eles.
+
+Uma forma de ajustar o modelo é minimizar o erro quadrático regularizado.
 
 $$
 \min\sum_{(u,i)\in\Omega}(r_{ui}-\widehat r_{ui})^2+\lambda\left(\sum_u(\|p_u\|_2^2+b_u^2)+\sum_i(\|q_i\|_2^2+b_i^2)\right).
 $$
 
-Aqui $\lambda\geq0$ controla a penalização. O intercepto não é penalizado nessa formulação. Esse objetivo ajusta avaliações numéricas observadas; feedback implícito e ranking frequentemente exigem outros objetivos. Coordenadas latentes não precisam corresponder a preferências humanas nomeadas (Koren, Bell e Volinsky, 2009).
+**Onde:** $\Omega$ reúne os pares de usuário e item com notas observadas $r_{ui}$. A primeira soma mede os erros quadráticos de previsão. $\lambda\geq0$ controla a penalização sobre os quadrados das normas dos vetores e dos vieses.
+
+O intercepto não é penalizado nessa formulação. Esse objetivo ajusta avaliações numéricas observadas; feedback implícito e ranking frequentemente exigem outros objetivos. Coordenadas latentes não precisam corresponder a preferências humanas nomeadas (Koren, Bell e Volinsky, 2009).
 
 <a id="part-5"></a>
 
@@ -69,12 +75,14 @@ Aqui $\lambda\geq0$ controla a penalização. O intercepto não é penalizado ne
 
 Em escala, recuperar um conjunto manejável de candidatos e então ordená-lo é um desenho comum. Se a busca deixar um item relevante fora da lista de candidatos, a etapa de ordenação não poderá incluí-lo na lista final. A avaliação deve especificar universo de candidatos, filtros de elegibilidade, definição de feedback, horizonte temporal e eventual amostragem de negativos. Resultados obtidos com diferentes conjuntos de candidatos podem não ser diretamente comparáveis.
 
-Sejam $A_K$ o conjunto recomendado de $K$ itens distintos e $G$ o conjunto considerado relevante segundo um protocolo declarado de avaliação. Para $G$ não vazio,
+A precisão e a revocação avaliam a mesma lista com base nos julgamentos de relevância do protocolo de avaliação.
 
 $$
 \mathrm{Precision@K}=\frac{|A_K\cap G|}{K},\qquad
 \mathrm{Recall@K}=\frac{|A_K\cap G|}{|G|}.
 $$
+
+**Onde:** $A_K$ reúne as $K$ recomendações distintas e $G$ reúne os itens considerados relevantes. As barras indicam contagens. A interseção $A_K\cap G$ reúne as recomendações relevantes. Para calcular a revocação, $G$ precisa conter pelo menos um item.
 
 As fórmulas pressupõem lista de comprimento $K>0$; listas menores exigem uma convenção explícita. Para premiar posições mais altas, define-se o ganho cumulativo descontado com relevância graduada não negativa $g_j$,
 
@@ -82,13 +90,15 @@ $$
 DCG@K=\sum_{j=1}^{K}\frac{2^{g_j}-1}{\log_2(j+1)},\qquad NDCG@K=\frac{DCG@K}{IDCG@K},
 $$
 
-em que $IDCG@K$ é o ganho da ordenação ideal sob os mesmos julgamentos de relevância. Ganho ideal nulo exige convenção de apresentação. O NDCG depende das escolhas de ganho e desconto; não é uma medida completa do bem-estar do usuário.
+**Onde:** $j$ indica a posição, a partir de 1, e $g_j$ é o grau de relevância nessa posição. $DCG@K$ soma os ganhos descontados até a posição $K$. $IDCG@K$ é o ganho da ordem ideal com os mesmos julgamentos. A razão entre os dois fornece $NDCG@K$ quando o ganho ideal é positivo.
+
+Ganho ideal nulo exige convenção de apresentação. O NDCG depende das escolhas de ganho e desconto; não é uma medida completa do bem-estar do usuário.
 
 <a id="part-6"></a>
 
 ## Exemplo resolvido: ordenação de livros
 
-Considere uma lista ilustrativa de três recomendações $(A,B,C)$ e um conjunto julgado relevante $G=\{A,C,D\}$. Precisão e revocação em três são ambas $2/3$. Com ganhos binários, a ordenação tem $DCG@3=1+0+1/2=1,5$. A ordenação ideal tem $IDCG@3=1+1/\log_2(3)+1/2\approx2,13093$, logo $NDCG@3\approx0,704$. Se a ordem mudar para $(A,C,B)$, precisão e revocação permanecem iguais, mas o NDCG sobe para aproximadamente $0,765$, pois o segundo item relevante passa da terceira para a segunda posição. Todos os rótulos são sintéticos e totalmente especificados para ensino; registros reais raramente fornecem julgamentos completos de relevância.
+Considere uma lista ilustrativa de três recomendações $(A,B,C)$ e um conjunto julgado relevante $G=\{A,C,D\}$. Precisão e revocação em três são ambas $2/3$. Com ganhos binários, a ordenação tem $DCG@3=1+0+1/2=1,5$. A ordenação ideal tem $IDCG@3=1+1/\log_2(3)+1/2\approx2,13093$, logo $NDCG@3\approx0,704$. Se a ordem mudar para $(A,C,B)$, precisão e revocação permanecem iguais, mas o NDCG sobe para aproximadamente $0,765$, pois o segundo item relevante passa da terceira para a segunda posição. Todos os rótulos são sintéticos e totalmente especificados para ensino; registros reais raramente fornecem julgamentos completos de relevância. Se D nunca for recuperado como candidato, o recall em três posições não pode superar 2/3 para esse conjunto relevante. Colocar C antes de B melhora o NDCG@3, mas não recupera D. Trocar A e C entre si mantém a pontuação porque ambos têm o mesmo ganho.
 
 <a id="part-7"></a>
 

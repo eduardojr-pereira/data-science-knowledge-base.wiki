@@ -12,11 +12,13 @@
 
 Um modelo preditivo é útil na medida em que seu desempenho se transfere às situações para as quais foi concebido. Validação é o processo de estimar essa transferência com evidências não utilizadas no ajuste ou na seleção. A avaliação é mais abrangente: define população-alvo, perdas, limiares de decisão, incerteza e consequências práticas do uso do modelo.
 
-Sejam $X$ os preditores, $Y$ o desfecho e $f$ uma regra de predição. Para uma distribuição-alvo $P$, o risco preditivo esperado sob a perda $L$ é
+O risco preditivo é a perda média esperada para uma nova observação da população-alvo.
 
 $$
 R_P(f)=\mathbb{E}_{(X,Y)\sim P}[L(Y,f(X))].
 $$
+
+**Onde:** $X$ reúne os preditores e $Y$ é o desfecho. A regra $f$ produz a previsão $f(X)$. $R_P(f)$ é a perda esperada segundo a função $L$ quando o par $(X,Y)$ segue a distribuição-alvo $P$.
 
 Uma amostra de teste independente e representativa de tamanho $n$ estima esse risco por $\widehat R(f)=n^{-1}\sum_{i=1}^n L(y_i,f(x_i))$. A estimativa é condicional à regra ajustada e ao desenho amostral; um conjunto de teste de outra população não demonstra generalização à população pretendida.
 
@@ -36,6 +38,10 @@ A unidade de independência é determinada pelo problema científico, e não pel
 
 O vazamento de dados (data leakage) ocorre quando informações indisponíveis no momento da predição ou reservadas para avaliação influenciam o ajuste ou a seleção do modelo. Ajustar imputação, normalização, seleção de atributos, sobreamostragem ou codificação pelo alvo antes do particionamento pode provocar vazamento. Cada transformação aprendida deve ser ajustada na partição de treinamento correspondente e aplicada à partição de validação sem novo ajuste. Operações determinísticas podem anteceder a divisão somente se suas entradas não transmitirem informação indevida.
 
+![Acurácia na classificação de vinhos para perfis vistos e inéditos](https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/figures/leakage-diagnostic.pt-BR.svg)
+
+*Figura 1 — Em partições aleatórias, a acurácia chega a 98% nos perfis já vistos e a 58% nos inéditos. O resultado agregado esconde essa diferença.* [Fonte](https://github.com/eduardojr-pereira/data-science-portfolio/blob/2ab80213c2b64f609a3f21fe3b49cfc4742ed2b3/projects/wine_data_analysis/outputs/figures/pt-BR/leakage_diagnostic.json).
+
 <a id="part-3"></a>
 
 ## Validação cruzada e seleção
@@ -47,6 +53,8 @@ Na validação cruzada com $K$ partições, dividem-se os dados em subconjuntos 
 $$
 \widehat R_{CV}=\frac{1}{n}\sum_{k=1}^{K}\sum_{i\in I_k}L(y_i,f^{(-k)}(x_i)).
 $$
+
+**Onde:** $I_k$ reúne os índices das observações da parte $k$ entre as $K$ partes. Para a observação $i$, a perda compara o desfecho $y_i$ com a previsão para $x_i$ do modelo treinado sem essa parte. A divisão por $n$ dá o mesmo peso a cada observação.
 
 Em cada rodada, o modelo é ajustado nas observações fora do bloco reservado para avaliação. A expressão diz respeito ao procedimento de treinamento com o tamanho amostral do conjunto de treinamento de cada rodada, e não necessariamente ao modelo exato reajustado com todas as observações. Os escores compartilham observações de treinamento; tratá-los como réplicas independentes subestima ou caracteriza inadequadamente a incerteza.
 
@@ -60,13 +68,19 @@ A reamostragem constrói amostras ou partições repetidas dos dados observados 
 
 Escolha as métricas de avaliação identificando quais erros importam e quais casos entram em cada denominador.
 
-Em regressão, o erro absoluto está nas unidades do alvo; o erro quadrático atribui maior peso a grandes desvios. Em classificação, a matriz de confusão depende do limiar. Com verdadeiros positivos $TP$, falsos positivos $FP$, falsos negativos $FN$ e verdadeiros negativos $TN$,
+Em regressão, o erro absoluto está nas unidades do alvo; o erro quadrático atribui maior peso a grandes desvios. Em classificação, a matriz de confusão depende do limiar. Duas razões resumem aspectos distintos do desempenho em um dado limiar.
 
 $$
 \mathrm{Precision}=\frac{TP}{TP+FP},\qquad \mathrm{Recall}=\frac{TP}{TP+FN}.
 $$
 
-Denominadores iguais a zero exigem uma convenção explícita de apresentação. A acurácia pode ser enganosa quando as classes são desbalanceadas. Métricas de ranking avaliam ordenação; calibração avalia se probabilidades previstas correspondem a frequências observadas. Uma propriedade não implica a outra. Para probabilidades previstas $p_i$ de desfechos binários, o escore de Brier é $n^{-1}\sum_i(p_i-y_i)^2$; valores menores são preferíveis, mas a métrica reflete tanto calibração quanto propriedades relacionadas à discriminação.
+**Onde:** $TP$, $FP$ e $FN$ contam verdadeiros positivos, falsos positivos e falsos negativos. O denominador da precisão reúne os casos previstos como positivos. O da revocação reúne os positivos reais. Verdadeiros negativos ($TN$) ficam fora das duas razões.
+
+Denominadores iguais a zero exigem uma convenção explícita de apresentação. A acurácia pode ser enganosa quando as classes são desbalanceadas. Métricas de ranking avaliam ordenação; calibração avalia se probabilidades previstas correspondem a frequências observadas. Uma propriedade não implica a outra. Para probabilidades previstas $p_i$ e desfechos binários observados $y_i$ (0 ou 1), o escore de Brier é $n^{-1}\sum_i(p_i-y_i)^2$; valores menores são preferíveis, mas a métrica reflete tanto calibração quanto propriedades relacionadas à discriminação.
+
+![Taxa de verdadeiros positivos em função da taxa de falsos positivos](https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/figures/roc-curves.pt-BR.svg)
+
+*Figura 2 — No projeto de classificação de tumores mamários, curvas próximas ao canto superior esquerdo indicam boa discriminação. A seleção interna escolheu a SVM nas cinco partições externas, por isso as curvas coincidem.* [Fonte](https://github.com/eduardojr-pereira/data-science-portfolio/blob/2ab80213c2b64f609a3f21fe3b49cfc4742ed2b3/projects/breast_cancer_classification/outputs/figures/pt-BR/roc_curves.json).
 
 <a id="part-5"></a>
 
@@ -82,6 +96,10 @@ Considere uma amostra sintética de avaliação de 100 pessoas, das quais 10 apr
 | Especificidade | $78/(78+12)$ | 86,67% |
 
 Uma regra sempre negativa alcança 90% de acurácia, mas sensibilidade nula. Assim, o modelo de menor acurácia pode ser preferível quando deixar de detectar um positivo tem consequências relevantes. O exemplo não demonstra utilidade clínica: população pretendida, calibração, confirmação posterior, restrições de capacidade e danos devem ser avaliados separadamente. Os números são ilustrativos, não resultados de um estudo médico.
+
+![Precisão em função da revocação no projeto de tumores](https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/figures/precision-recall-curves.pt-BR.svg)
+
+*Figura 3 — De volta aos dados de tumores, a precisão cai quando a revocação se aproxima de 100%. O procedimento selecionado segue a curva da SVM. Os dados diferem dos 100 casos sintéticos acima.* [Fonte](https://github.com/eduardojr-pereira/data-science-portfolio/blob/2ab80213c2b64f609a3f21fe3b49cfc4742ed2b3/projects/breast_cancer_classification/outputs/figures/pt-BR/precision_recall_curves.json).
 
 <a id="part-6"></a>
 
@@ -104,6 +122,12 @@ Agrupe 100 previsões de avaliação próximas de 0,30. Se a média é 0,30 e oc
 | Alta | 100 | 70% | 80 | 80% | +10 p.p. |
 
 Nesta extensão ilustrativa, ocorrem 110 eventos em 300 casos, exatamente o total esperado. As diferenças se anulam no agregado. Em qual faixa o uso da previsão média mais superestimaria a demanda ao planejar a capacidade?
+
+Para a faixa intermediária, um intervalo de Wilson de 95% para 18 eventos em 100 é de aproximadamente 11,7% a 26,7%, sob uma aproximação binomial com observações independentes e probabilidade comum do evento. A previsão média de 30% fica acima desse intervalo. Investigue a discrepância sem tratar o intervalo como um teste completo de calibração: ele não incorpora o ajuste do modelo, a escolha das faixas, probabilidades heterogêneas ou observações dependentes.
+
+![Proporções observadas e previsões médias nos dados de tumores](https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/figures/calibration-curves.pt-BR.svg)
+
+*Figura 4 — Neste exemplo independente da tabela, pontos abaixo da diagonal indicam superestimação. A SVM e o procedimento selecionado coincidem. A referência Dummy aparece como um único ponto.* [Fonte](https://github.com/eduardojr-pereira/data-science-portfolio/blob/2ab80213c2b64f609a3f21fe3b49cfc4742ed2b3/projects/breast_cancer_classification/outputs/figures/pt-BR/calibration_curves.json).
 
 Continue em [Operações de Machine Learning](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Opera%C3%A7%C3%B5es-de-Machine-Learning).
 

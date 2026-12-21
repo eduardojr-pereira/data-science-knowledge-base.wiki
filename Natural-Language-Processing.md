@@ -14,6 +14,12 @@ $$
 \mathrm{tfidf}(t,d)=\mathrm{tf}(t,d)\log\frac{N}{df(t)}
 $$
 
+**Where:** $\mathrm{tf}(t,d)$ is the frequency of term $t$ within document $d$. Of the $N$ documents in the corpus, $df(t)$ contain the term at least once. The logarithm gives rarer terms more weight.
+
+![Word lengths in two game vocabularies](https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/figures/lengths.en.svg)
+
+*Figure 1 — Both lists peak at eight letters, but the shares at shorter lengths differ. Vocabulary selection limits what we can infer about either language.* [Source](https://github.com/eduardojr-pereira/data-science-portfolio/blob/2ab80213c2b64f609a3f21fe3b49cfc4742ed2b3/projects/python_hangman_game/outputs/figures/lengths.json).
+
 ## Modeling and evaluation
 
 Language modeling assigns probabilities to token sequences. Compare the probability of the same word after two different prefixes.
@@ -27,6 +33,8 @@ Evaluate by task: class-wise precision and recall for classification, span-level
 In a synthetic corpus of 10 documents, a term occurs in 2 documents and appears 3 times in one of them. Using raw count and natural logarithm, its TF–IDF weight in that document is 3 log(5)≈4.83. A term occurring in all 10 documents gets zero inverse document frequency under this unsmoothed definition. The result expresses a corpus-relative statistic, not semantic importance: negation, quotation and irony can reverse meaning without changing the count of a key term.
 
 To reproduce 4.83, check whether the implementation smooths document frequencies, adds a constant to IDF or normalizes the document vector. For example, replacing 10/2 with 11/3 changes the logarithm even before normalization.
+
+With raw term count and no vector normalization, adding 1 to the unsmoothed IDF gives 3 × [1 + ln(10/2)] ≈ 7.83. Adding smoothing as well gives 3 × [1 + ln(11/3)] ≈ 6.90. These conventions explain why disabling smoothing alone need not reproduce 4.83. To obtain the L2-normalized coordinate, divide by the norm of the entire weighted document vector; the other term weights are needed.
 
 ## Test a minimal pair
 
