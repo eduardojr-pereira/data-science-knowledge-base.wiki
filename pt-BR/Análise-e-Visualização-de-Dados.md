@@ -6,6 +6,8 @@
 
 ## Ciclo de vida e mensuração
 
+As escalas de mensuração determinam como interpretar um zero. Em uma contagem de vendas, diferencie uma loja sem vendas da ausência de dados sobre a loja.
+
 O ciclo de vida conecta pergunta, aquisição, validação, transformação, análise, comunicação e revisão posterior. Cada observação deve ter unidade, referência temporal, significado e proveniência definidos. Um tipo de dado descreve a representação, enquanto uma escala de mensuração define operações significativas: categorias nominais permitem igualdade, ordinais permitem ordem, escalas intervalares permitem diferenças e escalas de razão permitem razões significativas. Um identificador armazenado como inteiro não é automaticamente uma medida quantitativa.
 
 Verifique chaves, unidades, domínios, duplicatas, ordem temporal e ausência de valores antes da modelagem. Registros repetidos podem ser medidas repetidas válidas, não erros. Seja Y o conjunto de dados completos e R o padrão de observação (1 para observado, 0 para ausente). Para cada padrão possível r, Y_obs(r) denota os componentes observados correspondentes e Y_mis(r) os ausentes. MCAR exige que a probabilidade de cada padrão seja independente dos dados completos Y. MAR admite dependência de Y_obs(r), mas não de Y_mis(r) quando Y_obs(r) é fixado, para cada padrão r. MNAR significa que essa condição MAR não é satisfeita. A fatorização correspondente a MAR é
@@ -32,7 +34,7 @@ Um serviço hipotético registra 20 falhas em 100 operações no período A e 30
 
 ## Escolha a comparação visual
 
-Uma filial recebe 12 reclamações em 100 pedidos e outra recebe 30 em 1.000. Ordene por contagem para planejar a capacidade de atendimento e por taxa para comparar frequências. Mostre os denominadores ao lado de 12% e 3%. Barras precisam de uma base zero porque o comprimento representa a magnitude. Um gráfico de pontos com intervalos explícitos pode mostrar melhor diferenças pequenas entre estimativas.
+A filial A recebeu 12 reclamações em 100 pedidos e a B recebeu 30 em 1.000. Qual precisa de mais atendentes se cada reclamação exige o mesmo tempo? Represente as contagens em barras com origem em zero. Depois, use pontos para mostrar reclamações por 100 pedidos e indique o tamanho de cada amostra. A demanda de atendimento é maior em B, enquanto A registra 12 reclamações por 100 pedidos contra 3 em B. Explique a inversão da ordem.
 
 Continue em [Séries Temporais e Previsão](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/S%C3%A9ries-Temporais-e-Previs%C3%A3o).
 

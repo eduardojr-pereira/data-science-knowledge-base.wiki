@@ -10,11 +10,15 @@ A store orders stock each Monday for the following two weeks. Define the target 
 
 ## Read the series before fitting
 
+Seasonality is a pattern that recurs at a regular interval. To investigate a weekly cycle in daily orders, compare Mondays across weeks.
+
 Plot the observations in time order and compare like seasons. A decomposition separates trend, recurring patterns and a remainder. A centered smoother uses future observations, so computing it on the entire series before splitting can leak information. Weak stationarity requires a constant mean and finite covariance that depends only on lag.
 
 <a id="rolling-origin"></a>
 
 ## Backtest at the decision horizon
+
+In a rolling origin evaluation, advance the information cutoff and keep the forecast horizon fixed. Here each Monday starts a new two-week forecast.
 
 For each origin $t$, fit using only data available then. Compare the prediction for $t+h$ with the eventual observation. Move forward one period and repeat. Use the last known value or the corresponding season of the previous cycle as a baseline.
 
@@ -22,7 +26,11 @@ $$
 e_{t,h}=y_{t+h}-\hat y_{t+h\mid t}
 $$
 
-For the inventory decision, sum the two weekly observations and their point forecasts; the error is the difference between these totals, not the error at week two alone.
+For two weeks of stock, use both forecasts issued at the same origin. If the weekly errors are +8 and −3 units, demand exceeds the forecast by 5 units over the full period.
+
+$$
+E_{t,2}=\sum_{j=1}^{2}\left(y_{t+j}-\hat{y}_{t+j\mid t}\right)=e_{t,1}+e_{t,2}
+$$
 
 For three synthetic origins, total two-week demand is 100, 120 and 90. Forecasts of 95, 130 and 85 give signed errors of 5, −10 and 5. Their mean is zero, yet mean absolute error is 6.67 units. A baseline with absolute errors of 7, 8 and 9 averages 8 units. Three origins illustrate the calculation but provide little evidence of stable superiority.
 

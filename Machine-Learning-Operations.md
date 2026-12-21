@@ -14,15 +14,17 @@ A retailer forecasts returns within 30 days of purchase. For each prediction, re
 
 Suppose missing delivery times increase from 2% to 12% in two batches of 1,000 orders. That is 100 additional missing values. First compare feature calculations in training and serving on the same orders. If one application version stopped sending timestamps, fix the input and replay affected records before considering retraining.
 
-A change in $P(X)$ can occur while $P(Y\mid X)$ stays stable. Conversely, a new return policy can alter the conditional relationship even if the observed inputs look familiar. Check feature quality immediately. Evaluate calibration and error costs only on cohorts with enough follow-up to observe returns.
+Input drift, a change in $P(X)$, can occur while $P(Y\mid X)$ stays stable. Conversely, a new return policy can alter the conditional relationship even if the observed inputs look familiar. Check feature quality immediately. Evaluate calibration and error costs only on cohorts with enough follow-up to observe returns.
 
 <a id="shadow-deployment"></a>
 
+## Test the candidate in parallel
+
+In **shadow deployment**, the candidate scores the same requests as the live model. Only the live model drives decisions. Compare missing predictions, latency and disagreement by segment.
+
 ## Rehearse a rollback
 
-Run the candidate beside the current model on the same requests without changing decisions. Compare missing predictions, latency and disagreement by segment. Define who can stop the rollout, which release to restore and how to verify recovery. Rolling back weights alone can fail when the feature schema has changed.
-
-A shadow run measures technical behavior. To estimate the effect of a new policy on returns, design a separate comparison of outcomes under the two policies.
+Assign an operator to restore the previous model, transformations and input schema in a test environment. Replay a fixed set of requests. Verify that every expected prediction returns within the agreed latency limit and matches the archived score within a predefined tolerance. A shadow run alone cannot establish the effect of a new return policy.
 
 ## Related articles
 

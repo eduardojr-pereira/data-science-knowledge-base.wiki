@@ -20,6 +20,8 @@ Comece com uma referência simples e aumente a complexidade apenas quando ela re
 
 ## Interpretação e raciocínio diagnóstico
 
+Na interpretação de modelos, identifique primeiro a grandeza analisada. Uma variação unitária no logaritmo das chances tem outro significado na escala de probabilidade.
+
 Um coeficiente descreve uma relação dependente do modelo sob sua parametrização. Em regressão linear aditiva, uma inclinação descreve uma diferença ajustada mantendo os demais preditores fixos; isso pode não descrever uma intervenção experimentalmente viável. Preditores correlacionados podem desestabilizar estimativas de coeficientes. Gráficos de resíduos podem revelar heterocedasticidade, padrões não lineares ou dependência; não encontrar padrão não prova que as hipóteses valem.
 
 A interpretação global resume o comportamento do modelo em uma população; a local explica uma previsão específica em relação a uma referência definida. A importância por permutação mede uma mudança de desempenho sob perturbação de uma entrada, não importância intrínseca ou causal. Atributos correlacionados podem compartilhar ou distorcer essa importância. A dependência parcial pode calcular a média das previsões em regiões com pouco suporte nos dados. Explique a distribuição de referência e avalie a estabilidade entre amostras válidas.
@@ -27,6 +29,8 @@ A interpretação global resume o comportamento do modelo em uma população; a 
 Em uma regressão ajustada, o resíduo bruto é a resposta observada menos seu valor ajustado, eᵢ=yᵢ−ŷᵢ. Um resíduo não é o erro populacional não observado; outras definições de resíduo são úteis em modelos não gaussianos. Resíduos de treinamento não estimam, por si sós, o erro em novas observações.
 
 ## Exemplo resolvido: custos decisórios
+
+A perda decisória atribui um custo a cada combinação de ação e resultado. Pondere os custos pelas respectivas probabilidades para comparar as ações.
 
 Suponha que um falso positivo custe 2 unidades, um falso negativo custe 8 unidades e decisões corretas tenham custo zero. Seja p=P(Y=1|X=x) a probabilidade condicional verdadeira do evento, dada toda a informação decisória X=x. Com custos constantes, agir tem perda esperada condicional 2(1−p), enquanto não agir tem perda 8p. Agir é ótimo no sentido de Bayes quando p>0,2, com empate em 0,2, na ausência de outras restrições. Se p for um escore calibrado de modo que P(Y=1|p)=p, o limiar minimiza a perda esperada entre regras que usam apenas esse escore; a calibração agregada não garante otimalidade entre regras que usam todo X. Probabilidades estimadas, custos heterogêneos e restrições de capacidade podem alterar a política ótima. Avalie a política decisória independentemente.
 

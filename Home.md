@@ -19,7 +19,7 @@ Three goals recur across the field. Description summarizes observed patterns; pr
 | How do I forecast future values? | [Time Series and Forecasting](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Time-Series-and-Forecasting) → [Model Validation and Evaluation](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Model-Validation) |
 | Can I trust these data? | [Data Engineering and Quality](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Data-Engineering-and-Quality) → [Ethics, Privacy and Reproducibility](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Scientific-Responsibility) |
 | How do I explain a prediction? | [Machine Learning](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Machine-Learning) → [Model Interpretability](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Model-Interpretability) |
-| How do I evaluate an AI answer? | [Generative AI and Large Language Models](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Generative-AI-and-Large-Language-Models) → [Practical Applications](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Practical-Applications) |
+| How do I evaluate an AI answer? | [Generative AI and Large Language Models](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Generative-AI-and-Large-Language-Models) → [Check the evidence for each claim](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Generative-AI-and-Large-Language-Models#evaluate-evidence) |
 
 ## How to study
 

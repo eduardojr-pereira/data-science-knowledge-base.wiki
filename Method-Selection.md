@@ -20,6 +20,8 @@ Start with a simple baseline and increase complexity only when it addresses a di
 
 ## Interpretation and diagnostic reasoning
 
+For model interpretation, specify the quantity first. A change of one unit on a log-odds scale has a different meaning on the probability scale.
+
 A coefficient describes a model-dependent relationship under its parameterization. In a linear additive regression, a slope describes a fitted difference holding other predictors fixed; this may not describe an experimentally feasible intervention. Correlated predictors can destabilize coefficient estimates. Residual plots can reveal heteroscedasticity, nonlinear patterns or dependence; failure to find a pattern is not proof that assumptions hold.
 
 Global interpretation summarizes model behavior over a population; local interpretation explains a particular prediction relative to a specified reference. Permutation importance measures a performance change under a perturbation of an input, not intrinsic or causal importance. Correlated features can share or distort such importance. Partial dependence may average predictions in regions with little data support. Explain the reference distribution and assess stability across valid samples.
@@ -27,6 +29,8 @@ Global interpretation summarizes model behavior over a population; local interpr
 For a fitted regression, the raw residual is the observed response minus its fitted value, eᵢ=yᵢ−ŷᵢ. A residual is not the unobserved population error, and other residual definitions are useful for non-Gaussian models. Training residuals do not by themselves estimate error on new observations.
 
 ## Worked example: decision costs
+
+Decision loss assigns a cost to each action and outcome. Weight those costs by the corresponding probabilities to compare actions.
 
 Suppose a false positive costs 2 units, a false negative costs 8 units, and correct decisions have zero cost. Let p=P(Y=1|X=x) be the true conditional event probability given all decision information X=x. With constant costs, acting has conditional expected loss 2(1−p), while not acting has loss 8p. Acting is Bayes-optimal when p>0.2, with a tie at 0.2, if there are no further constraints. If p is instead a score calibrated so that P(Y=1|p)=p, the threshold minimizes expected loss among rules using only that score; aggregate calibration does not guarantee optimality among rules using all X. Estimated probabilities, heterogeneous costs and capacity constraints may change the optimal policy. Evaluate the decision policy independently.
 

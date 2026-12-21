@@ -18,6 +18,8 @@ Observamos apenas um resultado por pessoa. A motivação pode afetar tanto a mat
 
 ## Uma comparação no tempo
 
+Neste exemplo, o método de diferenças em diferenças pressupõe tendências paralelas. Sem o curso, os dois grupos teriam a mesma variação média de renda. Os níveis iniciais podem diferir.
+
 Em um painel fictício, a renda média dos mesmos participantes passa de 1.800 para 2.100 unidades monetárias. No grupo de comparação, passa de 2.000 para 2.150. Sob tendências paralelas na ausência do curso, a média contrafactual dos participantes é 1.950.
 
 | Grupo | Antes | Depois |
@@ -32,6 +34,8 @@ $$
 A estimativa é 150 por mês. A abertura de uma fábrica apenas na cidade tratada no mesmo período poderia explicar toda a diferença. Examine tendências anteriores, antecipação, efeitos sobre o grupo de comparação e perdas de acompanhamento. Tendências anteriores semelhantes não comprovam a trajetória futura ausente.
 
 ## Quando o desenho muda
+
+Variáveis instrumentais exploram uma fonte externa de variação na participação para identificar um efeito causal sob hipóteses adicionais.
 
 Efeitos fixos individuais absorvem diferenças estáveis. Efeitos de tempo absorvem choques comuns. A fábrica continua sendo um problema. Se os convites fossem sorteados, estime primeiro o efeito do convite. Usá-lo como instrumento para a frequência exige também relevância, exclusão e, para um efeito local entre quem adere por causa do convite, monotonicidade. Uma indicação de emprego junto com o convite ameaça a exclusão.
 

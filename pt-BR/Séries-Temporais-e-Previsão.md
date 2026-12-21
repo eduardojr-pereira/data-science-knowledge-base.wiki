@@ -10,11 +10,15 @@ Uma loja repõe o estoque toda segunda para as duas semanas seguintes. Defina o 
 
 ## Leia a série antes do ajuste
 
+Sazonalidade é um padrão que se repete em intervalos regulares. Para investigar um ciclo semanal nos pedidos diários, compare as segundas-feiras de várias semanas.
+
 Trace as observações em ordem temporal e compare períodos sazonais equivalentes. Uma decomposição separa tendência, padrões recorrentes e resíduo. Uma média móvel centrada utiliza observações futuras. Calculá-la na série completa antes da divisão pode gerar vazamento. Estacionariedade fraca exige média constante e covariância finita que dependa apenas da defasagem.
 
 <a id="rolling-origin"></a>
 
 ## Simule decisões no horizonte correto
+
+Na avaliação com origem móvel, avance a data de corte dos dados e mantenha fixo o horizonte de previsão. Aqui, cada segunda-feira inicia uma nova previsão de duas semanas.
 
 Para cada origem $t$, ajuste com os dados disponíveis naquele instante. Compare a previsão para $t+h$ com a observação posterior. Avance um período e repita. Use o último valor conhecido ou a estação correspondente do ciclo anterior como referência.
 
@@ -22,7 +26,11 @@ $$
 e_{t,h}=y_{t+h}-\hat y_{t+h\mid t}
 $$
 
-Para a decisão de estoque, some as duas observações semanais e suas previsões pontuais; o erro é a diferença entre esses totais, não apenas o erro da segunda semana.
+Para abastecer duas semanas, use as duas previsões emitidas na mesma origem. Se os erros semanais forem +8 e −3 unidades, a demanda superará a previsão em 5 unidades no total do período.
+
+$$
+E_{t,2}=\sum_{j=1}^{2}\left(y_{t+j}-\hat{y}_{t+j\mid t}\right)=e_{t,1}+e_{t,2}
+$$
 
 Em três origens simuladas, a demanda acumulada em duas semanas é 100, 120 e 90. Previsões de 95, 130 e 85 geram erros de 5, −10 e 5. A média é zero, mas o erro absoluto médio é 6,67 unidades. Uma referência com erros absolutos de 7, 8 e 9 tem média 8. Três origens ilustram o cálculo, mas oferecem pouca evidência de superioridade estável.
 

@@ -12,6 +12,8 @@ Define the sampling frame (the operational list or mechanism through which eligi
 
 ## Causal identification
 
+Confounding can arise when prior experience influences both enrollment and later earnings. Compare the groups before training begins.
+
 Let Y(1) and Y(0) be the potential outcomes for a well-defined intervention and its comparator. The average treatment effect is their expected difference. For any one unit, only the outcome under the realized intervention is observed. Under consistency, exchangeability and positivity, an observational contrast adjusted for appropriate pre-treatment covariates may identify the effect. These assumptions are scientific and cannot be established by predictive accuracy alone. Interference between units requires an explicit extension of the treatment definition and assumptions.
 
 $$

@@ -40,6 +40,8 @@ O vazamento de dados (data leakage) ocorre quando informações indisponíveis n
 
 ## Validação cruzada e seleção
 
+Na validação aninhada, um ciclo interno seleciona a configuração e um ciclo externo avalia todo o procedimento de seleção em observações reservadas.
+
 Na validação cruzada com $K$ partições, dividem-se os dados em subconjuntos disjuntos $I_1,\ldots,I_K$. Ajusta-se uma regra $f^{(-k)}$ sem a partição $k$ e avalia-se nessa partição. Uma estimativa ponderada pelo número de observações é
 
 $$
@@ -55,6 +57,8 @@ A reamostragem constrói amostras ou partições repetidas dos dados observados 
 <a id="part-4"></a>
 
 ## Métricas e limiares de decisão
+
+Escolha as métricas de avaliação identificando quais erros importam e quais casos entram em cada denominador.
 
 Em regressão, o erro absoluto está nas unidades do alvo; o erro quadrático atribui maior peso a grandes desvios. Em classificação, a matriz de confusão depende do limiar. Com verdadeiros positivos $TP$, falsos positivos $FP$, falsos negativos $FN$ e verdadeiros negativos $TN$,
 
@@ -95,7 +99,11 @@ Agrupe 100 previsões de avaliação próximas de 0,30. Se a média é 0,30 e oc
 
 | Grupo | Previsões | Probabilidade média | Eventos | Frequência observada | Diferença (observada − prevista) |
 |---|---:|---:|---:|---:|---:|
-| Avaliação | 100 | 30% | 18 | 18% | −12 p.p. |
+| Baixa | 100 | 10% | 12 | 12% | +2 p.p. |
+| Intermediária | 100 | 30% | 18 | 18% | −12 p.p. |
+| Alta | 100 | 70% | 80 | 80% | +10 p.p. |
+
+Nesta extensão ilustrativa, ocorrem 110 eventos em 300 casos, exatamente o total esperado. As diferenças se anulam no agregado. Em qual faixa o uso da previsão média mais superestimaria a demanda ao planejar a capacidade?
 
 Continue em [Operações de Machine Learning](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Opera%C3%A7%C3%B5es-de-Machine-Learning).
 

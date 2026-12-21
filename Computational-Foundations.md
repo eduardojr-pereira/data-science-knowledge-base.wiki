@@ -6,11 +6,15 @@
 
 ## Data structures and contracts
 
+Numerical precision matters when small increments disappear next to a large running total. Compare sums computed in opposite orders.
+
 Programming turns a conceptual algorithm into operations with defined inputs, outputs and invariants. Sequences preserve order; sets represent membership; mappings associate keys with values; graphs represent relationships. A data structure should reflect the required operations, not the popularity of a library. Mutability and aliasing matter: two references to the same mutable object may expose changes across apparently separate computations. An invariant is a property that remains true at specified points of an algorithm, such as before and after each loop iteration. A function with an explicit contract makes assumptions testable and reduces hidden state.
 
 A numerical algorithm additionally depends on finite precision, overflow, underflow and accumulation of rounding error. Floating-point equality is not a universal substitute for a tolerance appropriate to the quantity and its scale. Integer arithmetic is exact only within its represented range. An algorithm's mathematical correctness and an implementation's numerical reliability are distinct claims.
 
 ## Complexity and verification
+
+Asymptotic complexity and testing answer different questions. How does the number of operations grow, and which inputs expose an incorrect result?
 
 Asymptotic notation describes growth as input size increases. A linear scan is O(n); binary search in a sorted random-access sequence is O(log n); sorting by comparisons generally needs Ω(n log n) comparisons in the worst case. These bounds describe a computational model, not wall-clock time. Memory allocation, locality and input distribution can dominate real performance. Hash-table lookup may have expected constant time under suitable hashing assumptions, but this is not a universal worst-case guarantee.
 
@@ -22,7 +26,7 @@ To compute a mean in one pass, maintain a sum and count, updating both for each 
 
 ## A test for a streaming mean
 
-Process the values 2, missing and 8 in one batch, then as two separate batches. A rule that skips missing values should return 5 in both cases. Retain a running sum and a count of valid values. This takes constant auxiliary space. Test an entirely missing batch separately because its mean is undefined. Vectorized operations can shorten the implementation while allocating temporary arrays, so measure peak memory as well as runtime.
+Process 2, a missing value and 8 together. Now split the stream just before 8 and combine the two partial states. Both runs should give 5. Try a harder case with batches [2, 4] and [9]. Averaging the two batch means gives 6. Which information did that calculation discard?
 
 Continue with [Data Engineering and Quality](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Data-Engineering-and-Quality).
 

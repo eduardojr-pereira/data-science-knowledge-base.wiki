@@ -6,9 +6,15 @@
 
 ## Representation and geometry
 
+To connect vector and matrix notation, take two columns of a matrix as vectors. Test their orthogonality by computing their dot product.
+
 A vector represents an ordered set of numerical attributes; a matrix represents a linear transformation or an arrangement of observations. In an observation matrix X with n rows and p columns, rows represent observational units and columns represent variables. This representation does not make all columns commensurable: changing a measurement unit may change Euclidean distances, inner products and the relative importance of a variable in a penalty. Centering removes a sample mean; scaling by a positive standard deviation produces dimensionless values, but is undefined for constant variables. Neither operation removes confounding.
 
-The dot product connects geometry with prediction. Orthogonal vectors have zero dot product; linearly independent columns provide unique coordinates within their span. The rank of a matrix is the dimension of its column space, equivalently its row space. Columns are linearly independent if their only linear combination equal to zero has all coefficients zero. If rank(X)<p, a nonzero vector v satisfies Xv=0, so β and β+v yield identical fitted values. Thus a rank-deficient design cannot identify all unpenalized least-squares coefficients uniquely; the fitted vector is nonetheless the unique orthogonal projection onto the column space. For example, if the second column is twice the first, only β₁+2β₂ is identified from the fitted values. Full column rank ensures a unique least-squares solution, but not causal identification or good numerical conditioning. Singular value decomposition (SVD) separates a matrix into orthogonal directions and nonnegative singular values. For centered data, principal component analysis (PCA) uses the right singular vectors to define directions of maximal sample variance. Large variance is not equivalent to relevance for prediction or scientific explanation.
+The dot product connects geometry with prediction. Orthogonal vectors have zero dot product; linearly independent columns provide unique coordinates within their span. The rank of a matrix is the dimension of its column space, equivalently its row space. Columns are linearly independent if their only linear combination equal to zero has all coefficients zero.
+
+If rank(X)<p, a nonzero vector v satisfies Xv=0, so β and β+v yield identical fitted values. Thus a rank-deficient design cannot identify all unpenalized least-squares coefficients uniquely; the fitted vector is nonetheless the unique orthogonal projection onto the column space. For example, if the second column is twice the first, only β₁+2β₂ is identified from the fitted values. Full column rank ensures a unique least-squares solution, but not causal identification or good numerical conditioning.
+
+Singular value decomposition (SVD) separates a matrix into orthogonal directions and nonnegative singular values. For centered data, principal component analysis (PCA) uses the right singular vectors to define directions of maximal sample variance. Large variance is not equivalent to relevance for prediction or scientific explanation.
 
 ## Derivatives and optimization
 

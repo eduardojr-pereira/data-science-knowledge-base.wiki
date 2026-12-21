@@ -14,13 +14,17 @@ Uma loja prevê devoluções em até 30 dias após a compra. Para cada previsão
 
 Suponha que os prazos de entrega ausentes passem de 2% para 12% em dois lotes de 1.000 pedidos. São 100 ausências adicionais. Compare primeiro o cálculo das variáveis no treino e em produção para os mesmos pedidos. Se uma versão do aplicativo deixou de enviar horários, corrija a entrada e reprocesse os registros afetados antes de considerar novo treino.
 
-Uma mudança em $P(X)$ pode ocorrer com $P(Y\mid X)$ estável. Por outro lado, uma nova política de devolução pode alterar a relação condicional mesmo com entradas aparentemente familiares. Confira de imediato a qualidade das variáveis. Avalie calibração e custos dos erros apenas em grupos acompanhados por tempo suficiente para observar devoluções.
+O drift nas entradas, uma mudança em $P(X)$, pode ocorrer com $P(Y\mid X)$ estável. Por outro lado, uma nova política de devolução pode alterar a relação condicional mesmo com entradas aparentemente familiares. Confira de imediato a qualidade das variáveis. Avalie calibração e custos dos erros apenas em grupos acompanhados por tempo suficiente para observar devoluções.
+
+<a id="shadow-deployment"></a>
+
+## Teste o candidato em paralelo
+
+Na **execução paralela** (*shadow deployment*), o candidato processa as mesmas solicitações que o modelo em produção. Somente o modelo em produção orienta as decisões. Compare previsões ausentes, latência e divergências por segmento.
 
 ## Ensaie a reversão
 
-Execute o candidato ao lado do modelo atual nas mesmas solicitações, sem mudar decisões. Compare previsões ausentes, latência e divergências por segmento. Defina quem pode interromper a implantação, qual versão restaurar e como verificar a recuperação. Reverter apenas os pesos pode falhar se o esquema das variáveis mudou.
-
-A execução paralela mede o comportamento técnico. Para estimar o efeito da nova política nas devoluções, planeje uma comparação separada dos desfechos sob as duas políticas.
+Designe um responsável para restaurar o modelo anterior, as transformações e o esquema de entrada em ambiente de teste. Reprocesse um conjunto fixo de solicitações. Confira se cada previsão esperada chega no prazo acordado e reproduz o valor arquivado dentro da tolerância definida previamente. A execução paralela por si só não estabelece o efeito de uma nova política de devolução.
 
 ## Artigos relacionados
 

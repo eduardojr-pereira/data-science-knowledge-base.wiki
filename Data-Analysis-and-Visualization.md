@@ -6,6 +6,8 @@
 
 ## Data lifecycle and measurement
 
+Measurement scales determine how to interpret a zero. For a sales count, distinguish zero sales from a missing report.
+
 The lifecycle connects question, acquisition, validation, transformation, analysis, communication and subsequent review. Each observation should have a defined unit, time reference, meaning and provenance. A data type describes representation, whereas a measurement scale defines which operations are meaningful: nominal categories support equality, ordinal categories support order, interval scales support differences, and ratio scales support meaningful ratios. An identifier stored as an integer is not automatically a quantitative measurement.
 
 Check keys, units, domains, duplicates, time order and missingness before modeling. Repeated records may be valid repeated measurements, not errors. Let Y denote the complete data and R the observation pattern (1 for observed, 0 for missing). For each possible pattern r, Y_obs(r) denotes the corresponding observed components and Y_mis(r) the missing components. MCAR requires the probability of each pattern to be independent of the complete data Y. MAR permits dependence on Y_obs(r), but not on Y_mis(r) once Y_obs(r) is fixed, for each pattern r. MNAR means that this MAR condition fails. The corresponding factorization for MAR is
@@ -32,7 +34,7 @@ A hypothetical service records 20 failures in 100 operations during period A and
 
 ## Choose the visual comparison
 
-A branch receives 12 complaints from 100 orders and another receives 30 from 1,000. Rank by counts to plan support capacity and by rates to compare complaint frequency. Show denominators next to 12% and 3%. A zero baseline matters for bars because their lengths encode magnitude. A dot plot with explicit intervals can better display small differences in estimates.
+Branch A received 12 complaints for 100 orders and B received 30 for 1,000. Which branch needs more staff if each complaint takes the same time? Draw bars starting at zero for the counts. Then plot complaints per 100 orders as dots and label each sample size. B has the larger workload, while A records 12 complaints per 100 orders against 3 at B. Explain why the ranking reverses.
 
 Continue with [Time Series and Forecasting](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Time-Series-and-Forecasting).
 

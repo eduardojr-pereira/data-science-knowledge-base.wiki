@@ -6,11 +6,15 @@
 
 ## Separe três perguntas
 
+Uma explicação local trata de uma previsão individual. No exemplo a seguir, pergunte por que o modelo sinalizou uma viagem específica.
+
 Um modelo estima atrasos a partir da distância, da rota e do horário de saída. Podemos perguntar quais variáveis sustentam o desempenho na rede, por que uma viagem recebeu pontuação alta ou se mudar o horário ajudaria. A primeira pergunta trata do comportamento global, a segunda de uma previsão e a terceira exige evidência sobre uma intervenção.
 
 <a id="permutation-importance"></a>
 
-## Meça a dependência de uma variável
+<a id="meça-a-dependência-de-uma-variável"></a>
+
+## Importância por permutação e dependência global do modelo
 
 Para um modelo fixo e uma métrica em que valores maiores são melhores, calcule a pontuação em dados separados para avaliação. Embaralhe uma coluna entre observações, refaça as previsões e meça a queda. Repita o procedimento $R$ vezes. Para uma perda, inverta a subtração.
 

@@ -16,6 +16,8 @@ $$
 
 ## Modelagem e avaliação
 
+A modelagem de linguagem atribui probabilidades a sequências de tokens. Compare a probabilidade da mesma palavra após dois inícios de frase diferentes.
+
 A classificação atribui rótulos a documentos ou trechos; rotulação sequencial atribui rótulos a posições; recuperação ordena itens relevantes; geração prediz sequências condicionadas ao contexto. Modelos de linguagem estimam distribuições condicionais de tokens. Arquiteturas recorrentes mantêm estado entre posições; arquiteturas de atenção ponderam interações entre posições. Embeddings contextuais permitem representar o mesmo token de modo diferente em frases distintas. Verossimilhança ou fluência não estabelece verdade, fidelidade semântica ou comportamento seguro.
 
 Avalie conforme a tarefa: precisão e revocação por classe para classificação, correspondência de trechos para extração, relevância ordenada para recuperação e avaliação semântica e factual adequada à tarefa para geração. Perplexidade depende da tokenização e da distribuição de avaliação; comparações entre tokenizações incompatíveis podem enganar. Controle documentos quase duplicados, sobreposição de autores e períodos, variação linguística e ambiguidade de anotação. Relate desempenho por subgrupos pertinentes, não apenas um agregado.
@@ -23,6 +25,8 @@ Avalie conforme a tarefa: precisão e revocação por classe para classificaçã
 ## Exemplo resolvido: evidência lexical
 
 Em um corpus sintético de 10 documentos, um termo ocorre em 2 documentos e aparece 3 vezes em um deles. Usando contagem bruta e logaritmo natural, seu peso TF–IDF nesse documento é 3 log(5)≈4,83. Um termo presente nos 10 documentos recebe frequência inversa zero sob essa definição sem suavização. O resultado expressa uma estatística relativa ao corpus, não importância semântica: negação, citação e ironia podem inverter o significado sem mudar a contagem de um termo-chave.
+
+Para reproduzir 4,83, confira se a implementação suaviza as frequências documentais, soma uma constante ao IDF ou normaliza o vetor do documento. Por exemplo, substituir 10/2 por 11/3 altera o logaritmo antes mesmo da normalização.
 
 ## Teste um par mínimo
 

@@ -19,7 +19,7 @@ Três objetivos são recorrentes na área. A descrição sintetiza padrões obse
 | Como prever valores futuros? | [Séries Temporais e Previsão](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/S%C3%A9ries-Temporais-e-Previs%C3%A3o) → [Validação e Avaliação de Modelos](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Valida%C3%A7%C3%A3o-e-Avalia%C3%A7%C3%A3o-de-Modelos) |
 | Posso confiar nos dados? | [Engenharia e Qualidade de Dados](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Engenharia-e-Qualidade-de-Dados) → [Ética, Privacidade e Reprodutibilidade](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/%C3%89tica%2C-Privacidade-e-Reprodutibilidade) |
 | Como explicar uma previsão? | [Aprendizado de Máquina](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Aprendizado-de-M%C3%A1quina) → [Interpretabilidade de Modelos](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Interpretabilidade-de-Modelos) |
-| Como avaliar uma resposta de IA? | [IA Generativa e Grandes Modelos de Linguagem](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/IA-Generativa-e-Grandes-Modelos-de-Linguagem) → [Aplicações Práticas](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Aplica%C3%A7%C3%B5es-Pr%C3%A1ticas) |
+| Como avaliar uma resposta de IA? | [IA Generativa e Grandes Modelos de Linguagem](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/IA-Generativa-e-Grandes-Modelos-de-Linguagem) → [Confira a evidência de cada afirmação](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/IA-Generativa-e-Grandes-Modelos-de-Linguagem#evaluate-evidence) |
 
 ## Como estudar
 

@@ -12,6 +12,8 @@ Defina a base amostral (a lista ou mecanismo operacional pelo qual unidades eleg
 
 ## Identificação causal
 
+O confundimento pode surgir quando a experiência prévia influencia tanto a matrícula quanto a renda posterior. Compare os grupos antes do início do curso.
+
 Sejam Y(1) e Y(0) os desfechos potenciais para uma intervenção bem definida e seu comparador. O efeito médio do tratamento é a diferença esperada entre eles. Para uma unidade, observa-se apenas o desfecho sob a intervenção realizada. Sob consistência, permutabilidade (exchangeability) e positividade, um contraste observacional ajustado por covariáveis pré-tratamento adequadas pode identificar o efeito. Essas hipóteses são científicas e não podem ser estabelecidas apenas pela acurácia preditiva. Interferência entre unidades exige extensão explícita da definição de tratamento e das hipóteses.
 
 $$

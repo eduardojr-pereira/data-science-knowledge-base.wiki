@@ -6,11 +6,15 @@
 
 ## Separate three questions
 
+A local explanation concerns one prediction. In the example below, ask why the model flagged one trip.
+
 A model estimates delivery delays from distance, route and departure time. An analyst may ask which features support performance across the network, why a particular trip received a high score or whether rescheduling it would help. The first question concerns global behavior, the second concerns one prediction and the third requires evidence about an intervention.
 
 <a id="permutation-importance"></a>
 
-## Measure reliance on a feature
+<a id="measure-reliance-on-a-feature"></a>
+
+## Permutation importance and global model reliance
 
 For a fixed model and a score where larger is better, compute the score on held-out data. Shuffle one column across observations, predict again and measure the drop. Repeat the shuffle $R$ times. For a loss, reverse the subtraction.
 

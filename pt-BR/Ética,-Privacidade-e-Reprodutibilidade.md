@@ -6,6 +6,8 @@
 
 ## Equidade e responsabilidade
 
+Compromissos de calibração surgem quando se exige que um mesmo escore tenha o mesmo significado entre grupos e que a regra de decisão também iguale as taxas de erro. Avalie cada exigência separadamente.
+
 Dados e rótulos são produtos de mensuração e processos institucionais. Seleção, decisões históricas, cobertura incompleta, variáveis proxy e erro de rotulação podem gerar consequências desiguais. Equidade não é um escalar universal: paridade demográfica compara taxas de decisão positiva, igualdade de oportunidade compara taxas de verdadeiros positivos e equalized odds compara taxas de verdadeiros e falsos positivos entre grupos. Calibração trata da relação entre probabilidades previstas e frequências observadas. Esses critérios podem conflitar, particularmente sob taxas de base diferentes e predição imperfeita. O critério escolhido deve ser justificado no contexto decisório, com populações afetadas e incerteza explicitamente consideradas.
 
 Um modelo é apenas parte de um sistema de decisão. Documente usos pretendidos e excluídos, custos de erro, mecanismos de recurso, supervisão humana e consequências de retroalimentação. Uma previsão estatisticamente acurada pode sustentar intervenção nociva ou injustificada. Remover uma coluna sensível não impede outras entradas de atuar como proxies.
@@ -26,6 +28,8 @@ Uma análise reprodutível registra identidades e restrições de acesso aos dad
 
 Por exemplo, em uma auditoria sintética, o grupo A tem 80 verdadeiros positivos entre 100 positivos reais e o grupo B tem 30 entre 50. As taxas de verdadeiros positivos são 0,8 e 0,6, diferença de 0,2. Isso isoladamente não determina equidade: incerteza, taxas de falsos positivos, seleção dos grupos, qualidade dos rótulos e consequências posteriores devem ser examinadas. Disparidade documentada é evidência para investigação, não prova automática de causa específica.
 
+Suponha agora que A tenha 10 falsos positivos entre 200 negativos reais e B tenha 8 entre 80. As taxas de falsos positivos são 5% e 10%. Qual grupo enfrenta mais alarmes falsos por 100 negativos? Explique por que comparar apenas as contagens inverte a conclusão.
+
 ## Permita a conferência independente
 
 Para dados restritos, disponibilize o esquema, um exemplo sintético e a regra exata de agregação quando permitido. Registre as exclusões em cada etapa e explique como um revisor autorizado poderia reproduzir a estimativa. Um hash coincidente comprova a identidade dos bytes, mas não comprova consentimento, representatividade ou validade.
@@ -41,7 +45,7 @@ Continue em [Operações de Machine Learning](https://github.com/eduardojr-perei
 ## Materiais de estudo
 
 - **Guia técnico** · [17_interpretabilidade_reprodutibilidade.pdf](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/05_machine_learning/reference_materials/17_interpretabilidade_reprodutibilidade.pdf)
-- **Notebook prático** · [17_interpretabilidade_reprodutibilidade.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/05_machine_learning/17_interpretabilidade_reprodutibilidade.ipynb)
+- **Notebook prático** · [17_interpretabilidade_reprodutibilidade.ipynb](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/main/05_machine_learning/17_interpretabilidade_reprodutibilidade.ipynb) — use-o para verificar se uma interpretação pode ser reproduzida.
 
 ## Referências
 

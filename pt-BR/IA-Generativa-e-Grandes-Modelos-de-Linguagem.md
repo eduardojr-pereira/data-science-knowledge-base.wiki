@@ -6,6 +6,8 @@
 
 ## Dos tokens às respostas
 
+Um modelo autorregressivo constrói a sequência passo a passo. Cada token gerado passa a integrar o contexto da previsão seguinte.
+
 Um modelo de linguagem autorregressivo atribui probabilidades ao próximo token a partir do contexto e dos tokens anteriores. Um token pode representar parte de uma palavra. A probabilidade de uma sequência segue a regra da cadeia. Aqui $c$ inclui a pergunta e os materiais recuperados.
 
 $$
@@ -16,11 +18,17 @@ A atenção combina informações entre posições. A decodificação determina 
 
 ## Localize uma falha de recuperação
 
+Na geração aumentada por recuperação (RAG), uma busca fornece trechos que o modelo pode usar para responder à pergunta.
+
 Imagine dois guias fictícios de um curso. A edição de 2024 exige 20 horas e a de 2025 exige 24. A pergunta é sobre 2025. Divida os guias em trechos que mantenham edição, seção e fonte. Recupere candidatos, confira as datas e forneça os trechos selecionados ao gerador.
 
-Se apenas 2024 foi recuperado, investigue indexação e filtros. Se ambas as edições chegaram ao modelo e a resposta indica 20 horas, examine a seleção da evidência pelo gerador. Se não houver trecho pertinente, explicite a lacuna. Uma citação ao documento correto é insuficiente quando o trecho contradiz a resposta.
+<a id="evaluate-evidence"></a>
 
 ## Avalie cada etapa
+
+## Avalie cada etapa
+
+Pergunte quantas horas a edição de 2026 exige. Nenhum dos guias cobre esse ano. Considere uma abstenção correta quando a resposta explicitar a falta de evidência. Calcule a taxa de abstenção nas perguntas sem resposta separadamente dos 20 casos respondíveis.
 
 Em um teste fictício com 20 perguntas respondíveis, a busca encontra evidência para 16. Dessas respostas, 12 estão corretas e fundamentadas. A taxa de recuperação é 80%, o acerto condicional é 75% e o acerto fundamentado de ponta a ponta é 60%. Teste separadamente perguntas sem resposta e conte afirmações sem apoio. Fixe a versão do acervo, a profundidade da busca e a rubrica de avaliação ao comparar sistemas.
 

@@ -6,6 +6,8 @@
 
 ## From tokens to answers
 
+An autoregressive model builds a sequence one step at a time. Each generated token becomes part of the context for the next prediction.
+
 An autoregressive language model assigns probabilities to the next token given the context and preceding tokens. A token can represent part of a word. The probability of a sequence follows the chain rule. Here $c$ includes the question and any retrieved material.
 
 $$
@@ -16,11 +18,17 @@ Attention combines information across positions. Decoding determines how the nex
 
 ## Trace a retrieval failure
 
+In retrieval-augmented generation (RAG), a search step supplies passages that the model can use to answer a question.
+
 Imagine two fictional course guides. The 2024 edition sets a 20-hour requirement and the 2025 edition sets 24 hours. A reader asks about 2025. Split the guides into passages that retain the edition, section and source. Retrieve candidates, check their dates and provide the selected passages to the generator.
 
-If only 2024 was retrieved, investigate indexing and filters. If both editions were supplied but the answer says 20 hours, inspect how the generator selected evidence. If no relevant passage is available, explicitly report the gap. A citation to the correct document is insufficient if its passage contradicts the answer.
+<a id="evaluate-evidence"></a>
 
 ## Evaluate each stage
+
+## Evaluate each stage
+
+Ask how many hours the 2026 edition requires. Neither guide covers that year. Score an explicit statement of insufficient evidence as a correct abstention. Report the abstention rate on unanswerable questions separately from the 20 answerable cases.
 
 In a synthetic test of 20 answerable questions, retrieval finds a supporting passage for 16. Twelve of those responses are correct and supported. Retrieval success is 80%, conditional success is 75% and end-to-end supported success is 60%. Also test unanswerable questions separately and count unsupported answers. Keep the corpus version, retrieval depth and scoring rubric fixed across comparisons.
 

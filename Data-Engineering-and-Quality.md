@@ -32,6 +32,8 @@ Event 103 points to customer 9, absent from the register. The cardinality check 
 
 ## Replay a late correction
 
+Late events arrive after the period they describe. In the ledger below, use IDs A and B for the charges, B again for the retry and C for the refund. Which entries change the balance?
+
 Suppose two charges of 1,000 and 600 cents arrive on Monday. A retry repeats the second event on Tuesday and a separate refund of 200 cents arrives Wednesday. The net balance is 1,400 cents. Summing every delivery gives 2,000. Deduplicating by amount instead of ID would also discard legitimate equal purchases.
 
 Replay the batch twice and compare keys, counts and totals. Quarantine conflicting payloads for the same ID. Track arrival time separately from event time so the report identifies which closed periods require revision.

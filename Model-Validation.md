@@ -40,6 +40,8 @@ Data leakage occurs when information unavailable at prediction time or reserved 
 
 ## Cross-validation and selection
 
+In nested validation, an inner loop selects the configuration and an outer loop evaluates the entire selection procedure on unseen observations.
+
 In $K$-fold cross-validation, partition the data into disjoint folds $I_1,\ldots,I_K$. Train a rule $f^{(-k)}$ without fold $k$ and evaluate it on that fold. A sample-weighted estimate is
 
 $$
@@ -55,6 +57,8 @@ Resampling constructs repeated samples or partitions of observed data to study a
 <a id="part-4"></a>
 
 ## Metrics and decision thresholds
+
+Choose evaluation metrics by asking which errors matter and which cases belong in each denominator.
 
 For regression, absolute error is in target units; squared error places greater weight on large deviations. For classification, the confusion matrix is threshold-dependent. With true positives $TP$, false positives $FP$, false negatives $FN$ and true negatives $TN$,
 
@@ -95,7 +99,11 @@ Group 100 held-out predictions near 0.30. If their mean is 0.30 and 18 events oc
 
 | Group | Predictions | Mean probability | Events | Observed frequency | Gap (observed − predicted) |
 |---|---:|---:|---:|---:|---:|
-| Held-out | 100 | 30% | 18 | 18% | −12 pp |
+| Low | 100 | 10% | 12 | 12% | +2 pp |
+| Intermediate | 100 | 30% | 18 | 18% | −12 pp |
+| High | 100 | 70% | 80 | 80% | +10 pp |
+
+In this illustrative extension, 110 events occur among 300 cases, exactly the expected total. The gaps cancel in aggregate. Which group would receive the largest overestimate if you used its mean prediction to plan capacity?
 
 Continue with [Machine Learning Operations](https://github.com/eduardojr-pereira/data-science-knowledge-base/wiki/Machine-Learning-Operations).
 

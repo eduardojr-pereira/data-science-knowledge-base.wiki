@@ -18,6 +18,8 @@ Only one outcome is observed per person. Motivation may affect both enrollment a
 
 ## A comparison over time
 
+Difference-in-differences relies here on parallel trends. Without training, the two groups would have experienced the same mean change in earnings. Their initial levels may differ.
+
 In a synthetic panel, the same participants move from 1,800 to 2,100 monetary units on average. A comparison group moves from 2,000 to 2,150. Under parallel untreated trends, the counterfactual mean for participants is 1,950.
 
 | Group | Before | After |
@@ -32,6 +34,8 @@ $$
 The estimate is 150 per month. A factory opening only in the treated city during the same period could explain the entire contrast. Inspect earlier trends, anticipation, spillovers and attrition. Similar earlier trends cannot establish the missing future trajectory.
 
 ## When the design changes
+
+Instrumental variables use an external source of variation in participation to identify a causal effect under additional assumptions.
 
 Individual fixed effects absorb stable differences. Time effects absorb common shocks. Neither solves the factory problem. If course invitations were randomized, first estimate the effect of an invitation. Using it as an instrument for attendance additionally requires relevance, exclusion and, for a local effect among compliers, monotonicity. A job referral included with the invitation threatens exclusion.
 

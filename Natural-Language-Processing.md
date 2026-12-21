@@ -16,6 +16,8 @@ $$
 
 ## Modeling and evaluation
 
+Language modeling assigns probabilities to token sequences. Compare the probability of the same word after two different prefixes.
+
 Classification assigns labels to documents or spans; sequence labeling assigns labels to positions; retrieval ranks relevant items; generation predicts sequences conditional on context. Language models estimate conditional token distributions. Recurrent architectures maintain state across positions; attention architectures weight interactions among positions. Contextual embeddings allow the same token to be represented differently in different sentences. Likelihood or fluency does not establish truth, semantic faithfulness or safe behavior.
 
 Evaluate by task: class-wise precision and recall for classification, span-level matching for extraction, ranked relevance for retrieval, and task-appropriate semantic and factual assessment for generation. Perplexity depends on tokenization and the evaluation distribution; comparisons across incompatible tokenizations may be misleading. Control near-duplicate documents, author and temporal overlap, language variation and annotation ambiguity. Report performance by relevant subgroups instead of relying only on an aggregate.
@@ -23,6 +25,8 @@ Evaluate by task: class-wise precision and recall for classification, span-level
 ## Worked example: lexical evidence
 
 In a synthetic corpus of 10 documents, a term occurs in 2 documents and appears 3 times in one of them. Using raw count and natural logarithm, its TF–IDF weight in that document is 3 log(5)≈4.83. A term occurring in all 10 documents gets zero inverse document frequency under this unsmoothed definition. The result expresses a corpus-relative statistic, not semantic importance: negation, quotation and irony can reverse meaning without changing the count of a key term.
+
+To reproduce 4.83, check whether the implementation smooths document frequencies, adds a constant to IDF or normalizes the document vector. For example, replacing 10/2 with 11/3 changes the logarithm even before normalization.
 
 ## Test a minimal pair
 
