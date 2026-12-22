@@ -14,8 +14,12 @@ $$
 
 **Onde:**
 
-- $h_l$ é a entrada da camada $l$ e $h_{l+1}$ é sua saída.
-- A camada multiplica a entrada pela matriz de pesos $W_l$, soma o vetor de vieses $b_l$ e aplica a função de ativação $\phi$.
+- $h_l$: entrada da camada l.
+- $h_{l+1}$: saída da camada l.
+- $l$: índice da camada.
+- $W_l$: matriz de pesos.
+- $b_l$: vetor de vieses.
+- $\phi$: função de ativação.
 
 A retropropagação aplica a regra da cadeia para calcular derivadas eficientemente pelo grafo computacional. Ela calcula gradientes; um otimizador os usa para atualizar parâmetros. Gradientes de minilotes aproximam o gradiente empírico completo, com variabilidade influenciada pela amostragem. Inicialização, escala de ativação, normalização e conexões residuais afetam a propagação do gradiente. Perda de treinamento pequena não estabelece representações úteis nem desempenho fora da distribuição de treinamento.
 
@@ -29,10 +33,12 @@ $$
 
 **Onde:**
 
-- $Q$, $K$ e $V$ são as matrizes de consultas, chaves e valores.
-- $K^T$ é a transposta da matriz de chaves.
-- $d_k$ é o número de componentes de cada chave.
-- A função softmax converte cada linha de escores ajustados em pesos para combinar os valores.
+- $Q$: matriz de consultas.
+- $K$: matriz de chaves.
+- $V$: matriz de valores.
+- $K^T$: transposta da matriz de chaves.
+- $d_k$: número de componentes por chave.
+- $\mathrm{softmax}$: conversão dos escores escalados de cada linha em pesos para combinar valores.
 
 O aprendizado por transferência reutiliza representações aprendidas em uma tarefa ou distribuição de origem; o ajuste fino adapta parâmetros. A transferência negativa continua possível quando domínios diferem. Regularização, dropout, aumento de dados e parada antecipada alteram treinamento ou seleção do modelo; a parada antecipada exige sinal de validação distinto do teste final. Compare com referências mais simples e considere recursos computacionais e variabilidade entre treinamentos.
 

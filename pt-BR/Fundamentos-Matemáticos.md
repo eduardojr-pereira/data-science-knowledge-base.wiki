@@ -16,7 +16,9 @@ Se posto(X)<p, existe um vetor não nulo v tal que Xv=0; logo, β e β+v produze
 
 A decomposição em valores singulares (SVD) separa uma matriz em direções ortogonais e valores singulares não negativos. Para dados centralizados, a análise de componentes principais (PCA) usa os vetores singulares à direita para definir direções de variância amostral máxima. Variância elevada não equivale a relevância preditiva ou explicação científica.
 
-![Variância por componente principal no Iris](https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/pca-explained-variance.pt-BR.svg)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/pca-explained-variance.pt-BR.svg" alt="Variância por componente principal no Iris" width="720">
+</p>
 
 *Figura 1 — Os dois primeiros eixos capturam cerca de 96% da variância. Essa proporção, por si só, diz pouco sobre a separação das classes.* [Fonte](https://github.com/eduardojr-pereira/data-science-portfolio/blob/2ab80213c2b64f609a3f21fe3b49cfc4742ed2b3/projects/iris_species_classification/outputs/figures/pt-BR/pca_explained_variance.json).
 
@@ -30,10 +32,12 @@ $$
 
 **Onde:**
 
-- $t$ indica a iteração.
-- $\theta_t$ é o vetor de parâmetros atual e $\theta_{t+1}$ é o vetor atualizado.
-- $\nabla L(\theta_t)$ é o gradiente da perda $L$ nesse ponto.
-- A taxa de aprendizagem $\eta$ controla o tamanho do passo.
+- $t$: índice da iteração.
+- $\theta_t$: vetor de parâmetros atual.
+- $\theta_{t+1}$: vetor de parâmetros atualizado.
+- $\eta$: taxa de aprendizagem.
+- $L$: função de perda.
+- $\nabla L(\theta_t)$: gradiente da perda nos parâmetros atuais.
 
 Em um domínio convexo, uma função convexa satisfaz L((1−t)a+tb) ≤ (1−t)L(a)+tL(b) para 0≤t≤1. Seu gráfico fica sobre ou abaixo da corda entre dois pontos. A convexidade estrita torna a desigualdade estrita para pontos distintos e t estritamente entre zero e um; por si só, não garante a existência de um minimizador.
 
@@ -47,9 +51,11 @@ $$
 
 **Onde:**
 
-- $\hat\beta$ é a inclinação estimada da reta que passa pela origem.
-- Cada par $(x_i,y_i)$ reúne o preditor e a resposta da observação $i$.
-- As duas somas percorrem as três observações.
+- $\hat\beta$: inclinação estimada da reta que passa pela origem.
+- $i$: índice da observação.
+- $x_i$: preditor da observação i.
+- $y_i$: resposta da observação i.
+- $\sum_i$: soma sobre as três observações.
 
 ## Quando duas colunas contam a mesma história
 

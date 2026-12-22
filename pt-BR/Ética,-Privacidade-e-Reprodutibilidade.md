@@ -26,10 +26,13 @@ $$
 
 **Onde:**
 
-- $D$ e $D'$ são bases de dados vizinhas.
-- $M$ é o mecanismo aleatório e $S$ é um conjunto de saídas possíveis.
-- $P$ refere-se à aleatoriedade de $M$.
-- O parâmetro de privacidade $\varepsilon$ determina o limite multiplicativo $e^\varepsilon$.
+- $D$: primeira base de dados.
+- $D'$: base de dados vizinha.
+- $M$: mecanismo aleatório.
+- $S$: conjunto de saídas possíveis.
+- $P$: probabilidade sobre a aleatoriedade de M.
+- $\varepsilon$: parâmetro de privacidade.
+- $e^\varepsilon$: limite multiplicativo.
 
 Governança ética é mais ampla que conformidade legal. Leis e licenças aplicáveis devem ser verificadas segundo jurisdição, uso e data; não decorre autorização legal universal da disponibilidade de dados.
 

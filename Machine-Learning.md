@@ -16,9 +16,17 @@ $$
 
 **Where:**
 
-- $\hat f$ is a rule from the candidate class $\mathcal{F}$ that minimizes the expression.
-- For each of the $n$ training examples, $\ell$ compares the observed response $y_i$ with the prediction $f(x_i)$ for input $x_i$.
-- $\lambda$ sets the weight of the penalty $\Omega(f)$.
+- $\hat f$: selected minimizing rule.
+- $f$: candidate prediction rule.
+- $\mathcal F$: candidate class.
+- $n$: number of training examples.
+- $i$: example index.
+- $x_i$: input of example i.
+- $y_i$: observed response.
+- $f(x_i)$: predicted response.
+- $\ell$: loss comparing observed and predicted responses.
+- $\lambda$: penalty weight.
+- $\Omega(f)$: penalty on the rule.
 
 ## Model families and trade-offs
 
@@ -34,7 +42,9 @@ Kernel methods represent similarity in an induced feature space. Nearest-neighbo
 
 Clustering methods require a notion of structure. K-means minimizes within-cluster squared Euclidean distances and favors compact groups under its geometry; density-based methods use neighborhood density and can mark points as noise. A cluster is not automatically a real-world class. Assess stability, sensitivity to preprocessing and relevance to the scientific question, rather than treating an internal score as ground truth.
 
-![K-means silhouette falls from 0.20 to 0.16 as k increases](https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/silhouette-euclidean.en.svg)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/silhouette-euclidean.en.svg" alt="K-means silhouette falls from 0.20 to 0.16 as k increases" width="720">
+</p>
 
 *Figure 1 — Two clusters score highest among the five Euclidean solutions tested. Even that score suggests limited separation.* [Source](https://github.com/eduardojr-pereira/data-science-portfolio/blob/2ab80213c2b64f609a3f21fe3b49cfc4742ed2b3/projects/cardiovascular_patient_segmentation/outputs/figures/silhouette_euclidean.json).
 
@@ -48,9 +58,11 @@ $$
 
 **Where:**
 
-- $x$ is the predictor and $p(x)$ is the estimated event probability.
-- The intercept is $-2$ and each unit increase in $x$ adds $0.5$ to the log odds.
-- $e$ is the base of the natural logarithm.
+- $p(x)$: estimated event probability.
+- $x$: predictor.
+- $-2$: log-odds intercept.
+- $0.5$: increase in log odds per unit increase in x.
+- $e$: base of the natural logarithm.
 
 ## Diagnose the learning curve
 

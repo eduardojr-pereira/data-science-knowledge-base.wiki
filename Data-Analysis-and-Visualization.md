@@ -18,10 +18,11 @@ $$
 
 **Where:**
 
-- $R=r$ specifies which entries are observed.
-- $Y=y$ fixes all values, including the missing ones.
-- The subscript $\mathrm{obs}(r)$ selects only the entries observed under pattern $r$.
-- The vertical bar means “given”.
+- $R=r$: observed-entry pattern.
+- $Y=y$: all values, including missing ones.
+- $\mathrm{obs}(r)$: indices observed under pattern r.
+- $P$: probability operator.
+- $\mid$: conditioning on the expression to its right.
 
 In a survey, loss of forms independent of all data could approximate MCAR. Nonresponse depending only on recorded age could satisfy MAR if age accounts for all response dependence. Withholding income because of its unreported value, even after conditioning on observed information, would be MNAR. These are hypothetical mechanisms, not classifications inferred from the observed sample. MAR versus MNAR cannot generally be established from observed data alone. Use subject-matter knowledge and sensitivity analysis. Fit learned transformations only on the relevant training partition for predictive work; the validity of imputation for inference also depends on the missingness assumptions and analysis model. Suppose eight of ten intended responses have a mean of 100. If the two missing values average 60 or 140, the complete-data mean would be 92 or 108, respectively. These scenarios quantify sensitivity; they do not identify the missingness mechanism.
 
@@ -31,7 +32,9 @@ EDA examines distributions, unusual observations, relationships, subgroups and t
 
 Correlation summarizes association under its definition. Pearson correlation measures linear association, can be distorted by outliers and is undefined for constant variables. Rank correlation captures monotone association. Neither establishes causation. Inspect stratified relationships and residuals rather than interpreting a single coefficient in isolation.
 
-![Iris petal width versus length by species](https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/petal-scatter.en.svg)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/petal-scatter.en.svg" alt="Iris petal width versus length by species" width="720">
+</p>
 
 *Figure 1 — Setosa forms a distinct group. Versicolor and virginica overlap in these two measurements.* [Source](https://github.com/eduardojr-pereira/data-science-portfolio/blob/2ab80213c2b64f609a3f21fe3b49cfc4742ed2b3/projects/iris_species_classification/outputs/figures/petal_scatter.json).
 

@@ -16,7 +16,9 @@ If rank(X)<p, a nonzero vector v satisfies Xv=0, so β and β+v yield identical 
 
 Singular value decomposition (SVD) separates a matrix into orthogonal directions and nonnegative singular values. For centered data, principal component analysis (PCA) uses the right singular vectors to define directions of maximal sample variance. Large variance is not equivalent to relevance for prediction or scientific explanation.
 
-![Variance by principal component in Iris](https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/pca-explained-variance.en.svg)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/pca-explained-variance.en.svg" alt="Variance by principal component in Iris" width="720">
+</p>
 
 *Figure 1 — The first two axes capture about 96% of the variance. This alone says little about class separation.* [Source](https://github.com/eduardojr-pereira/data-science-portfolio/blob/2ab80213c2b64f609a3f21fe3b49cfc4742ed2b3/projects/iris_species_classification/outputs/figures/pca_explained_variance.json).
 
@@ -30,10 +32,12 @@ $$
 
 **Where:**
 
-- $t$ indexes the step.
-- $\theta_t$ is the current parameter vector and $\theta_{t+1}$ is the updated vector.
-- $\nabla L(\theta_t)$ is the gradient of the loss $L$ at that point.
-- The learning rate $\eta$ scales the step.
+- $t$: iteration index.
+- $\theta_t$: current parameter vector.
+- $\theta_{t+1}$: updated parameter vector.
+- $\eta$: learning rate.
+- $L$: loss function.
+- $\nabla L(\theta_t)$: gradient of the loss at the current parameters.
 
 On a convex domain, a convex function satisfies L((1−t)a+tb) ≤ (1−t)L(a)+tL(b) for 0≤t≤1. Its graph lies at or below the chord between two points. Strict convexity makes the inequality strict for distinct points and t strictly between zero and one; it does not by itself ensure existence of a minimizer.
 
@@ -47,9 +51,11 @@ $$
 
 **Where:**
 
-- $\hat\beta$ is the estimated slope of the line through the origin.
-- Each pair $(x_i,y_i)$ gives the predictor and response for observation $i$.
-- Both sums run over all three observations.
+- $\hat\beta$: estimated slope of the line through the origin.
+- $i$: observation index.
+- $x_i$: predictor of observation i.
+- $y_i$: response of observation i.
+- $\sum_i$: sum over all three observations.
 
 ## When two columns tell the same story
 

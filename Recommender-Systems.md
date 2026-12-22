@@ -49,9 +49,12 @@ $$
 
 **Where:**
 
-- The vectors $a,b$ represent two objects.
-- $a^\top b$ is their dot product.
-- Dividing by their Euclidean lengths $\|a\|_2$ and $\|b\|_2$ makes the comparison depend on direction.
+- $a$: first object vector.
+- $b$: second object vector.
+- $a^\top b$: dot product.
+- $\|a\|_2$: Euclidean length of a.
+- $\|b\|_2$: Euclidean length of b.
+- $\cos(a,b)$: cosine similarity, defined for nonzero vectors.
 
 The value is undefined for a zero-norm vector. In content-based recommendation, vectors can represent item attributes; in collaborative filtering, they can represent interaction patterns. Sparse shared observations make similarity estimates unstable, and a raw similarity is not necessarily a probability.
 
@@ -63,10 +66,15 @@ $$
 
 **Where:**
 
-- $\widehat r_{ui}$ is the predicted rating by user $u$ for item $i$.
-- $\mu$ is the global intercept.
-- The biases $b_u,b_i$ adjust for the user and item, respectively.
-- The dot product of the latent vectors $p_u,q_i$ captures their interaction.
+- $\widehat r_{ui}$: predicted rating.
+- $u$: user index.
+- $i$: item index.
+- $\mu$: global intercept.
+- $b_u$: user bias.
+- $b_i$: item bias.
+- $p_u$: user latent vector.
+- $q_i$: item latent vector.
+- $p_u^\top q_i$: latent interaction.
 
 One way to fit the model is to minimize the regularized squared error.
 
@@ -76,9 +84,16 @@ $$
 
 **Where:**
 
-- $\Omega$ contains the user–item pairs with observed ratings $r_{ui}$.
-- The first sum measures squared prediction errors.
-- $\lambda\geq0$ controls the penalty on squared vector lengths and biases.
+- $\Omega$: user–item pairs with observed ratings.
+- $u$: user index.
+- $i$: item index.
+- $r_{ui}$: observed rating.
+- $\widehat r_{ui}$: predicted rating.
+- $\lambda\geq0$: weight of the regularization penalty.
+- $p_u$: user latent vector.
+- $q_i$: item latent vector.
+- $b_u$: user bias.
+- $b_i$: item bias.
 
 The intercept is not penalized in this formulation. This objective fits observed numerical ratings; implicit feedback and ranking often require different objectives. Latent coordinates need not correspond to named human preferences (Koren, Bell and Volinsky, 2009).
 
@@ -97,10 +112,11 @@ $$
 
 **Where:**
 
-- $A_K$ contains the $K$ distinct recommendations and $G$ contains the items judged relevant.
-- The bars count items.
-- The intersection $A_K\cap G$ contains the relevant recommendations.
-- Recall requires a nonempty $G$.
+- $K$: number of distinct recommendations.
+- $A_K$: set of recommendations.
+- $G$: set of relevant items, nonempty for recall.
+- $A_K\cap G$: relevant recommendations.
+- $|\cdot|$: number of items in a set.
 
 These formulas assume the list has length $K>0$; shorter lists need an explicit convention. To reward higher ranks, define discounted cumulative gain with nonnegative graded relevance $g_j$,
 
@@ -110,10 +126,12 @@ $$
 
 **Where:**
 
-- $j$ is the rank, starting at 1, and $g_j$ is the relevance grade at that rank.
-- $DCG@K$ sums discounted gains through position $K$.
-- $IDCG@K$ is the gain for the ideal order under the same judgments.
-- Their ratio gives $NDCG@K$ when the ideal gain is positive.
+- $j$: rank starting at 1.
+- $K$: ranking cutoff.
+- $g_j$: relevance grade at rank j.
+- $DCG@K$: discounted cumulative gain through K.
+- $IDCG@K$: gain of the ideal order under the same judgments.
+- $NDCG@K$: ratio of actual to ideal gain, when ideal gain is positive.
 
 A zero ideal gain requires a reporting convention. NDCG depends on the gain and discount choices; it is not a complete measure of user welfare.
 

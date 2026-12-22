@@ -14,8 +14,12 @@ $$
 
 **Where:**
 
-- $h_l$ is the input to layer $l$ and $h_{l+1}$ is its output.
-- The layer multiplies the input by the weight matrix $W_l$, adds the bias vector $b_l$ and applies the activation function $\phi$.
+- $h_l$: input to layer l.
+- $h_{l+1}$: output of layer l.
+- $l$: layer index.
+- $W_l$: weight matrix.
+- $b_l$: bias vector.
+- $\phi$: activation function.
 
 Backpropagation applies the chain rule to compute derivatives efficiently through the computational graph. It computes gradients; an optimizer uses them to update parameters. Mini-batch gradients approximate the full empirical gradient, with variability influenced by the sampling procedure. Initialization, activation scaling, normalization and residual connections affect gradient propagation. A small training loss does not establish useful representations or performance beyond the training distribution.
 
@@ -29,10 +33,12 @@ $$
 
 **Where:**
 
-- $Q$, $K$ and $V$ hold queries, keys and values.
-- $K^T$ is the transpose of the key matrix.
-- $d_k$ is the number of components per key.
-- Softmax turns each row of scaled scores into weights for combining the values.
+- $Q$: query matrix.
+- $K$: key matrix.
+- $V$: value matrix.
+- $K^T$: transpose of the key matrix.
+- $d_k$: number of components per key.
+- $\mathrm{softmax}$: row-wise conversion of scaled scores into weights for combining values.
 
 Transfer learning reuses representations learned on a source task or distribution; fine-tuning adapts parameters. Negative transfer remains possible when domains differ. Regularization, dropout, data augmentation and early stopping alter training or model selection; early stopping requires a validation signal distinct from the final test. Compare with simpler baselines and account for computational resources and variability across training runs.
 

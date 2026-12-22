@@ -16,9 +16,17 @@ $$
 
 **Onde:**
 
-- $\hat f$ é uma das regras da classe $\mathcal{F}$ que minimiza a expressão.
-- Em cada um dos $n$ exemplos de treino, $\ell$ compara a resposta observada $y_i$ com a previsão $f(x_i)$ para a entrada $x_i$.
-- $\lambda$ determina o peso da penalização $\Omega(f)$.
+- $\hat f$: regra minimizadora selecionada.
+- $f$: regra de previsão candidata.
+- $\mathcal F$: classe de candidatas.
+- $n$: número de exemplos de treinamento.
+- $i$: índice do exemplo.
+- $x_i$: entrada do exemplo i.
+- $y_i$: resposta observada.
+- $f(x_i)$: resposta prevista.
+- $\ell$: perda que compara respostas observadas e previstas.
+- $\lambda$: peso da penalização.
+- $\Omega(f)$: penalização da regra.
 
 ## Famílias de modelos e compromissos
 
@@ -34,7 +42,9 @@ Métodos de kernel representam similaridade em um espaço de atributos induzido.
 
 Métodos de agrupamento exigem uma noção de estrutura. K-means minimiza distâncias euclidianas quadráticas intragrupo e favorece grupos compactos sob sua geometria; métodos de densidade usam densidade de vizinhança e podem marcar pontos como ruído. Um agrupamento não é automaticamente uma classe real. Avalie estabilidade, sensibilidade ao pré-processamento e relevância para a pergunta científica, em vez de tratar uma métrica interna como verdade de referência.
 
-![A silhueta do K-means cai de 0,20 para 0,16 à medida que k aumenta](https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/silhouette-euclidean.pt-BR.svg)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/silhouette-euclidean.pt-BR.svg" alt="A silhueta do K-means cai de 0,20 para 0,16 à medida que k aumenta" width="720">
+</p>
 
 *Figura 1 — Dois grupos obtêm a maior silhueta entre as cinco soluções euclidianas testadas. Mesmo esse valor sugere pouca separação.* [Fonte](https://github.com/eduardojr-pereira/data-science-portfolio/blob/2ab80213c2b64f609a3f21fe3b49cfc4742ed2b3/projects/cardiovascular_patient_segmentation/outputs/figures/pt-BR/silhouette_euclidean.json).
 
@@ -48,9 +58,11 @@ $$
 
 **Onde:**
 
-- $x$ é o preditor e $p(x)$ é a probabilidade estimada do evento.
-- O intercepto vale $-2$ e cada unidade adicional de $x$ acrescenta 0,5 ao logaritmo das chances.
-- $e$ é a base do logaritmo natural.
+- $p(x)$: probabilidade estimada do evento.
+- $x$: preditor.
+- $-2$: intercepto na escala log-odds.
+- $0.5$: aumento no log-odds por unidade de x.
+- $e$: base do logaritmo natural.
 
 ## Interprete a curva de aprendizagem
 

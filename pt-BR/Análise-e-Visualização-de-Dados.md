@@ -18,10 +18,11 @@ $$
 
 **Onde:**
 
-- $R=r$ indica quais entradas foram observadas.
-- $Y=y$ fixa todos os valores, inclusive os ausentes.
-- O índice $\mathrm{obs}(r)$ seleciona apenas as entradas observadas sob o padrão $r$.
-- A barra vertical significa “dado que”.
+- $R=r$: padrão de entradas observadas.
+- $Y=y$: todos os valores, inclusive os ausentes.
+- $\mathrm{obs}(r)$: índices observados sob o padrão r.
+- $P$: operador de probabilidade.
+- $\mid$: condicionamento à expressão à direita.
 
 Em uma pesquisa, a perda de formulários independente de todos os dados poderia aproximar MCAR. A não resposta dependente apenas da idade registrada poderia satisfazer MAR se a idade explicasse toda a dependência da resposta. A omissão da renda que ainda depende do valor não informado, mesmo após condicionar à informação observada, seria MNAR. São mecanismos hipotéticos, não classificações inferidas da amostra observada. Em geral, não é possível distinguir MAR de MNAR apenas com os dados observados. Use conhecimento substantivo e análise de sensibilidade. Ajuste transformações aprendidas somente na partição de treinamento pertinente em trabalhos preditivos; a validade da imputação para inferência também depende das hipóteses sobre ausência e do modelo de análise. Suponha que oito de dez respostas previstas tenham média 100. Se os dois valores ausentes tiverem média 60 ou 140, a média completa seria 92 ou 108, respectivamente. Esses cenários quantificam a sensibilidade; não identificam o mecanismo de ausência.
 
@@ -31,7 +32,9 @@ A EDA examina distribuições, observações incomuns, relações, subgrupos e e
 
 A correlação resume associação sob sua definição. A correlação de Pearson mede associação linear, pode ser distorcida por valores extremos e é indefinida para variáveis constantes. A correlação por postos capta associação monotônica. Nenhuma estabelece causalidade. Examine relações estratificadas e resíduos em vez de interpretar um coeficiente isoladamente.
 
-![Largura e comprimento das pétalas por espécie de íris](https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/petal-scatter.pt-BR.svg)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/petal-scatter.pt-BR.svg" alt="Largura e comprimento das pétalas por espécie de íris" width="720">
+</p>
 
 *Figura 1 — Setosa forma um grupo distinto. Versicolor e virginica se sobrepõem nessas duas medidas.* [Fonte](https://github.com/eduardojr-pereira/data-science-portfolio/blob/2ab80213c2b64f609a3f21fe3b49cfc4742ed2b3/projects/iris_species_classification/outputs/figures/pt-BR/petal_scatter.json).
 

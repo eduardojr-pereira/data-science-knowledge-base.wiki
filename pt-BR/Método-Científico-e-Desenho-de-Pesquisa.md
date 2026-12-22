@@ -10,7 +10,9 @@ Uma pergunta científica especifica fenômeno, população, desfecho, comparaç�
 
 Quem pode entrar na amostra? A base amostral é a lista ou o mecanismo operacional pelo qual unidades elegíveis da população podem ser selecionadas. Defina os critérios de inclusão, a unidade de observação e a unidade de análise. A amostragem probabilística permite inferência baseada no desenho quando as probabilidades de inclusão e o desenho são respeitados. A amostragem por conveniência pode introduzir viés de seleção; aumentar seu tamanho reduz parte da variação aleatória, mas não corrige subcobertura sistemática. Desenhos estratificados, por conglomerados e com medidas repetidas exigem estimadores e métodos de incerteza adequados à dependência e aos pesos. A amostragem aleatória favorece a generalização populacional; a alocação aleatória de tratamento favorece a comparabilidade causal. Não são intercambiáveis.
 
-![Registros da pesquisa de trabalho após cada filtro de elegibilidade](https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/sample-flow.pt-BR.svg)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/sample-flow.pt-BR.svg" alt="Registros da pesquisa de trabalho após cada filtro de elegibilidade" width="720">
+</p>
 
 *Figura 1 — A maior redução ocorre ao restringir a amostra às pessoas ocupadas. A estimativa de rendimento passa a responder a uma pergunta sobre essa população.* [Fonte](https://github.com/eduardojr-pereira/data-science-portfolio/blob/2ab80213c2b64f609a3f21fe3b49cfc4742ed2b3/projects/labor_market_and_wage_modeling/outputs/figures/pt-BR/sample_flow.json).
 

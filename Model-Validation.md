@@ -20,9 +20,14 @@ $$
 
 **Where:**
 
-- $X$ contains the predictors and $Y$ is the outcome.
-- The rule $f$ gives the prediction $f(X)$.
-- $R_P(f)$ is the expected loss $L$ when the pair $(X,Y)$ follows the target distribution $P$.
+- $R_P(f)$: expected loss under target distribution P.
+- $P$: target joint distribution.
+- $X$: predictors.
+- $Y$: outcome.
+- $f$: prediction rule.
+- $f(X)$: prediction.
+- $L$: loss function.
+- $\mathbb E$: expectation operator.
 
 An independent, representative test sample of size $n$ estimates this risk by $\widehat R(f)=n^{-1}\sum_{i=1}^n L(y_i,f(x_i))$. The estimate is conditional on the fitted rule and on the sampling design; a test set from the wrong population cannot establish generalization to the intended population.
 
@@ -42,7 +47,9 @@ The unit of independence is dictated by the scientific problem, not by the numbe
 
 Data leakage occurs when information unavailable at prediction time or reserved for evaluation influences model fitting or selection. Fitting imputation, normalization, feature selection, oversampling or target encoding before partitioning can cause leakage. Each learned transformation must be fitted within the corresponding training partition, then applied to the validation partition without refitting. Deterministic operations may precede splitting only if their inputs cannot convey forbidden information.
 
-![Wine classification accuracy for seen and unseen profiles](https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/leakage-diagnostic.en.svg)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/leakage-diagnostic.en.svg" alt="Wine classification accuracy for seen and unseen profiles" width="720">
+</p>
 
 *Figure 1 — In random folds, accuracy reaches 98% for previously seen profiles and 58% for unseen ones. The overall score hides this gap.* [Source](https://github.com/eduardojr-pereira/data-science-portfolio/blob/2ab80213c2b64f609a3f21fe3b49cfc4742ed2b3/projects/wine_data_analysis/outputs/figures/leakage_diagnostic.json).
 
@@ -60,9 +67,16 @@ $$
 
 **Where:**
 
-- $I_k$ contains the indices of observations in fold $k$ of $K$.
-- For observation $i$, the loss compares the outcome $y_i$ with the prediction for $x_i$ from the model trained without that fold.
-- Dividing by $n$ gives each observation equal weight.
+- $\widehat R_{CV}$: cross-validation risk estimate.
+- $n$: number of observations.
+- $K$: number of folds.
+- $k$: fold index.
+- $I_k$: observation indices in fold k.
+- $i$: observation index.
+- $x_i$: predictors.
+- $y_i$: observed outcome.
+- $f^{(-k)}$: model trained without fold k.
+- $L$: loss function.
 
 In each round, the model trains on observations outside the held-out fold. The expression concerns the training procedure at the fold-specific training size, not necessarily the exact model refitted on all observations. Fold scores share training observations; treating them as independent replicates understates or otherwise mischaracterizes uncertainty.
 
@@ -84,14 +98,18 @@ $$
 
 **Where:**
 
-- $TP$, $FP$ and $FN$ count true positives, false positives and false negatives.
-- Precision uses all predicted positives as its denominator.
-- Recall uses all actual positives.
-- True negatives ($TN$) enter neither ratio.
+- $TP$: true positives.
+- $FP$: false positives.
+- $FN$: false negatives.
+- $TP+FP$: all predicted positives.
+- $TP+FN$: all actual positives.
+- $TN$: true negatives, excluded from both ratios.
 
 Denominators equal to zero require an explicit reporting convention. Accuracy may be misleading when classes are imbalanced. Ranking metrics assess ordering; calibration assesses whether predicted probabilities correspond to observed frequencies. Neither property implies the other. For probability predictions $p_i$ and observed binary outcomes $y_i$ (0 or 1), the Brier score is $n^{-1}\sum_i(p_i-y_i)^2$; smaller is better, but it reflects both calibration and discrimination-related properties.
 
-![True positive rate against false positive rate across thresholds](https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/roc-curves.en.svg)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/roc-curves.en.svg" alt="True positive rate against false positive rate across thresholds" width="720">
+</p>
 
 *Figure 2 — In the breast tumor classification project, curves near the upper left indicate strong discrimination. The inner selection procedure chose SVM in all five outer folds, so their curves coincide.* [Source](https://github.com/eduardojr-pereira/data-science-portfolio/blob/2ab80213c2b64f609a3f21fe3b49cfc4742ed2b3/projects/breast_cancer_classification/outputs/figures/roc_curves.json).
 
@@ -110,7 +128,9 @@ Consider a synthetic evaluation sample of 100 people, of whom 10 have the target
 
 An always-negative rule reaches 90% accuracy but zero recall. Thus the lower-accuracy model may be preferable when missing a positive has substantial consequences. This example does not establish clinical usefulness: the intended population, calibration, downstream confirmation, capacity constraints and harms must be assessed separately. The figures are illustrative, not results of a medical study.
 
-![Precision versus recall across thresholds in the tumor project](https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/precision-recall-curves.en.svg)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/precision-recall-curves.en.svg" alt="Precision versus recall across thresholds in the tumor project" width="720">
+</p>
 
 *Figure 3 — Returning to the tumor data, precision drops near full recall. The selected procedure follows the SVM curve. These data differ from the 100 synthetic cases above.* [Source](https://github.com/eduardojr-pereira/data-science-portfolio/blob/2ab80213c2b64f609a3f21fe3b49cfc4742ed2b3/projects/breast_cancer_classification/outputs/figures/precision_recall_curves.json).
 
@@ -138,7 +158,9 @@ In this illustrative extension, 110 events occur among 300 cases, exactly the ex
 
 For the intermediate group, a 95% Wilson interval for 18 events in 100 is approximately 11.7% to 26.7%, under an independent binomial sampling approximation with a common event probability. The mean prediction of 30% lies above that interval. Investigate the discrepancy rather than treating the interval as a complete calibration test: it does not account for model fitting, bin selection, heterogeneous probabilities or dependent observations.
 
-![Observed proportions against mean predictions for the tumor data](https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/calibration-curves.en.svg)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/calibration-curves.en.svg" alt="Observed proportions against mean predictions for the tumor data" width="720">
+</p>
 
 *Figure 4 — In this separate example, points below the diagonal indicate overprediction. The SVM and selected procedure coincide. The Dummy baseline appears as one point.* [Source](https://github.com/eduardojr-pereira/data-science-portfolio/blob/2ab80213c2b64f609a3f21fe3b49cfc4742ed2b3/projects/breast_cancer_classification/outputs/figures/calibration_curves.json).
 

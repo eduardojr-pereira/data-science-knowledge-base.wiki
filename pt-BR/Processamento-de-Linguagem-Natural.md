@@ -16,11 +16,17 @@ $$
 
 **Onde:**
 
-- $\mathrm{tf}(t,d)$ é a frequência do termo $t$ no documento $d$.
-- Dos $N$ documentos do corpus, $df(t)$ contêm o termo pelo menos uma vez.
-- O logaritmo dá mais peso aos termos raros.
+- $\mathrm{tfidf}(t,d)$: peso de frequência do termo e frequência inversa de documentos.
+- $t$: termo.
+- $d$: documento.
+- $\mathrm{tf}(t,d)$: frequência do termo t no documento d.
+- $N$: número de documentos no corpus.
+- $df(t)$: número de documentos que contêm o termo.
+- $\log$: logaritmo, que atribui maior peso a termos mais raros.
 
-![Comprimento das palavras em dois vocabulários de jogo](https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/lengths.pt-BR.svg)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/lengths.pt-BR.svg" alt="Comprimento das palavras em dois vocabulários de jogo" width="720">
+</p>
 
 *Figura 1 — As duas listas têm pico em oito letras, mas diferem nas proporções de palavras mais curtas. A seleção do vocabulário limita as conclusões sobre cada idioma.* [Fonte](https://github.com/eduardojr-pereira/data-science-portfolio/blob/2ab80213c2b64f609a3f21fe3b49cfc4742ed2b3/projects/python_hangman_game/outputs/figures/pt-BR/lengths.json).
 

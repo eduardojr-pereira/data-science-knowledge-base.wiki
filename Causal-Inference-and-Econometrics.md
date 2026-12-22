@@ -16,9 +16,11 @@ $$
 
 **Where:**
 
-- $Y(1)$ and $Y(0)$ are potential earnings with and without training.
-- $D=1$ selects participants.
-- The conditional expectation $E$ averages the difference over participants, giving the average treatment effect on the treated (ATT).
+- $\mathrm{ATT}$: average treatment effect on the treated.
+- $E$: conditional expectation operator.
+- $Y(1)$: potential earnings with training.
+- $Y(0)$: potential earnings without training.
+- $D=1$: selection of participants.
 
 Only one outcome is observed per person. Motivation may affect both enrollment and earnings. Omitting it can make participation correlated with the regression error, a source of endogeneity. Draw those two arrows before choosing controls. Adjusting for job placement after training could remove part of the effect of interest.
 
@@ -39,8 +41,9 @@ $$
 
 **Where:**
 
-- $\widehat{\mathrm{DiD}}$ is the difference-in-differences estimate.
-- The first pair of parentheses gives the change in monthly earnings for participants (+300) and the second gives the change for the comparison group (+150).
+- $\widehat{\mathrm{DiD}}$: difference-in-differences estimate.
+- $2100-1800$: change in participants’ monthly earnings (+300).
+- $2150-2000$: change in comparison group earnings (+150).
 
 The estimate is 150 per month. A factory opening only in the treated city during the same period could explain the entire contrast. Inspect earlier trends, anticipation, spillovers and attrition. Similar earlier trends cannot establish the missing future trajectory.
 

@@ -12,7 +12,9 @@ A filtragem de imagens pode substituir cada pixel interno pela média dos vizinh
 
 O processamento clássico de imagens usa filtros locais, gradientes, morfologia, transformações geométricas e descritores. A filtragem por convolução combina medidas vizinhas com um kernel. Condições de contorno mudam resultados próximos às bordas. Um filtro linear de suavização pode reduzir ruído, mas desfocar bordas; filtros de gradiente enfatizam mudanças locais e podem amplificar ruído. Uma representação visual deve ser escolhida segundo a tarefa e as transformações esperadas, não por hipótese de invariância universal.
 
-![Moedas, gradiente de Sobel, bordas de Canny e máscara morfológica](https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/edge-detection.pt-BR.svg)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/edge-detection.pt-BR.svg" alt="Moedas, gradiente de Sobel, bordas de Canny e máscara morfológica" width="720">
+</p>
 
 *Figura 1 — Sobel realça mudanças de intensidade e Canny traça bordas finas. A máscara final resulta da limiarização seguida de abertura e fechamento.* [Fonte](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/b8f591c3a27d21dcee2bdb953b605e2719f48c2f/08_image_analysis_classification/05_bordas_gradientes_morfologia.ipynb) · [Brooklyn Museum / scikit-image](https://scikit-image.org/docs/stable/api/skimage.data.html#skimage.data.coins).
 
@@ -28,11 +30,16 @@ $$
 
 **Onde:**
 
-- $A$ é a região prevista e $B$ é a região de referência.
-- As barras indicam área ou contagem de pixels.
-- A interseção $A\cap B$ corresponde à sobreposição e a união $A\cup B$ cobre as duas regiões, contando a sobreposição uma única vez.
+- $IoU(A,B)$: interseção sobre união.
+- $A$: região prevista.
+- $B$: região de referência.
+- $A\cap B$: sobreposição das regiões.
+- $A\cup B$: união das regiões, contando a sobreposição uma vez.
+- $|\cdot|$: área ou contagem de pixels.
 
-![Fotografia das moedas ao lado da máscara binária](https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/segmentation-mask.pt-BR.svg)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/segmentation-mask.pt-BR.svg" alt="Fotografia das moedas ao lado da máscara binária" width="720">
+</p>
 
 *Figura 2 — Alguns pixels de fundo permanecem após a limiarização e a remoção de objetos pequenos. Avaliar essa máscara exige uma referência independente.* [Fonte](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/b8f591c3a27d21dcee2bdb953b605e2719f48c2f/08_image_analysis_classification/06_limiarizacao_segmentacao_contornos.ipynb) · [Brooklyn Museum / scikit-image](https://scikit-image.org/docs/stable/api/skimage.data.html#skimage.data.coins).
 

@@ -20,9 +20,14 @@ $$
 
 **Onde:**
 
-- $X$ reúne os preditores e $Y$ é o desfecho.
-- A regra $f$ produz a previsão $f(X)$.
-- $R_P(f)$ é a perda esperada segundo a função $L$ quando o par $(X,Y)$ segue a distribuição-alvo $P$.
+- $R_P(f)$: perda esperada sob a distribuição-alvo P.
+- $P$: distribuição conjunta alvo.
+- $X$: preditores.
+- $Y$: desfecho.
+- $f$: regra de previsão.
+- $f(X)$: previsão.
+- $L$: função de perda.
+- $\mathbb E$: operador de esperança.
 
 Uma amostra de teste independente e representativa de tamanho $n$ estima esse risco por $\widehat R(f)=n^{-1}\sum_{i=1}^n L(y_i,f(x_i))$. A estimativa é condicional à regra ajustada e ao desenho amostral; um conjunto de teste de outra população não demonstra generalização à população pretendida.
 
@@ -42,7 +47,9 @@ A unidade de independência é determinada pelo problema científico, e não pel
 
 O vazamento de dados (data leakage) ocorre quando informações indisponíveis no momento da predição ou reservadas para avaliação influenciam o ajuste ou a seleção do modelo. Ajustar imputação, normalização, seleção de atributos, sobreamostragem ou codificação pelo alvo antes do particionamento pode provocar vazamento. Cada transformação aprendida deve ser ajustada na partição de treinamento correspondente e aplicada à partição de validação sem novo ajuste. Operações determinísticas podem anteceder a divisão somente se suas entradas não transmitirem informação indevida.
 
-![Acurácia na classificação de vinhos para perfis vistos e inéditos](https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/leakage-diagnostic.pt-BR.svg)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/leakage-diagnostic.pt-BR.svg" alt="Acurácia na classificação de vinhos para perfis vistos e inéditos" width="720">
+</p>
 
 *Figura 1 — Em partições aleatórias, a acurácia chega a 98% nos perfis já vistos e a 58% nos inéditos. O resultado agregado esconde essa diferença.* [Fonte](https://github.com/eduardojr-pereira/data-science-portfolio/blob/2ab80213c2b64f609a3f21fe3b49cfc4742ed2b3/projects/wine_data_analysis/outputs/figures/pt-BR/leakage_diagnostic.json).
 
@@ -60,9 +67,16 @@ $$
 
 **Onde:**
 
-- $I_k$ reúne os índices das observações da parte $k$ entre as $K$ partes.
-- Para a observação $i$, a perda compara o desfecho $y_i$ com a previsão para $x_i$ do modelo treinado sem essa parte.
-- A divisão por $n$ dá o mesmo peso a cada observação.
+- $\widehat R_{CV}$: estimativa de risco por validação cruzada.
+- $n$: número de observações.
+- $K$: número de partes.
+- $k$: índice da parte.
+- $I_k$: índices das observações da parte k.
+- $i$: índice da observação.
+- $x_i$: preditores.
+- $y_i$: desfecho observado.
+- $f^{(-k)}$: modelo treinado sem a parte k.
+- $L$: função de perda.
 
 Em cada rodada, o modelo é ajustado nas observações fora do bloco reservado para avaliação. A expressão diz respeito ao procedimento de treinamento com o tamanho amostral do conjunto de treinamento de cada rodada, e não necessariamente ao modelo exato reajustado com todas as observações. Os escores compartilham observações de treinamento; tratá-los como réplicas independentes subestima ou caracteriza inadequadamente a incerteza.
 
@@ -84,14 +98,18 @@ $$
 
 **Onde:**
 
-- $TP$, $FP$ e $FN$ contam verdadeiros positivos, falsos positivos e falsos negativos.
-- O denominador da precisão reúne os casos previstos como positivos.
-- O da revocação reúne os positivos reais.
-- Verdadeiros negativos ($TN$) ficam fora das duas razões.
+- $TP$: verdadeiros positivos.
+- $FP$: falsos positivos.
+- $FN$: falsos negativos.
+- $TP+FP$: total de positivos previstos.
+- $TP+FN$: total de positivos reais.
+- $TN$: verdadeiros negativos, excluídos das duas razões.
 
 Denominadores iguais a zero exigem uma convenção explícita de apresentação. A acurácia pode ser enganosa quando as classes são desbalanceadas. Métricas de ranking avaliam ordenação; calibração avalia se probabilidades previstas correspondem a frequências observadas. Uma propriedade não implica a outra. Para probabilidades previstas $p_i$ e desfechos binários observados $y_i$ (0 ou 1), o escore de Brier é $n^{-1}\sum_i(p_i-y_i)^2$; valores menores são preferíveis, mas a métrica reflete tanto calibração quanto propriedades relacionadas à discriminação.
 
-![Taxa de verdadeiros positivos em função da taxa de falsos positivos](https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/roc-curves.pt-BR.svg)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/roc-curves.pt-BR.svg" alt="Taxa de verdadeiros positivos em função da taxa de falsos positivos" width="720">
+</p>
 
 *Figura 2 — No projeto de classificação de tumores mamários, curvas próximas ao canto superior esquerdo indicam boa discriminação. A seleção interna escolheu a SVM nas cinco partições externas, por isso as curvas coincidem.* [Fonte](https://github.com/eduardojr-pereira/data-science-portfolio/blob/2ab80213c2b64f609a3f21fe3b49cfc4742ed2b3/projects/breast_cancer_classification/outputs/figures/pt-BR/roc_curves.json).
 
@@ -110,7 +128,9 @@ Considere uma amostra sintética de avaliação de 100 pessoas, das quais 10 apr
 
 Uma regra sempre negativa alcança 90% de acurácia, mas sensibilidade nula. Assim, o modelo de menor acurácia pode ser preferível quando deixar de detectar um positivo tem consequências relevantes. O exemplo não demonstra utilidade clínica: população pretendida, calibração, confirmação posterior, restrições de capacidade e danos devem ser avaliados separadamente. Os números são ilustrativos, não resultados de um estudo médico.
 
-![Precisão em função da revocação no projeto de tumores](https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/precision-recall-curves.pt-BR.svg)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/precision-recall-curves.pt-BR.svg" alt="Precisão em função da revocação no projeto de tumores" width="720">
+</p>
 
 *Figura 3 — De volta aos dados de tumores, a precisão cai quando a revocação se aproxima de 100%. O procedimento selecionado segue a curva da SVM. Os dados diferem dos 100 casos sintéticos acima.* [Fonte](https://github.com/eduardojr-pereira/data-science-portfolio/blob/2ab80213c2b64f609a3f21fe3b49cfc4742ed2b3/projects/breast_cancer_classification/outputs/figures/pt-BR/precision_recall_curves.json).
 
@@ -138,7 +158,9 @@ Nesta extensão ilustrativa, ocorrem 110 eventos em 300 casos, exatamente o tota
 
 Para a faixa intermediária, um intervalo de Wilson de 95% para 18 eventos em 100 é de aproximadamente 11,7% a 26,7%, sob uma aproximação binomial com observações independentes e probabilidade comum do evento. A previsão média de 30% fica acima desse intervalo. Investigue a discrepância sem tratar o intervalo como um teste completo de calibração: ele não incorpora o ajuste do modelo, a escolha das faixas, probabilidades heterogêneas ou observações dependentes.
 
-![Proporções observadas e previsões médias nos dados de tumores](https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/calibration-curves.pt-BR.svg)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/calibration-curves.pt-BR.svg" alt="Proporções observadas e previsões médias nos dados de tumores" width="720">
+</p>
 
 *Figura 4 — Neste exemplo independente da tabela, pontos abaixo da diagonal indicam superestimação. A SVM e o procedimento selecionado coincidem. A referência Dummy aparece como um único ponto.* [Fonte](https://github.com/eduardojr-pereira/data-science-portfolio/blob/2ab80213c2b64f609a3f21fe3b49cfc4742ed2b3/projects/breast_cancer_classification/outputs/figures/pt-BR/calibration_curves.json).
 

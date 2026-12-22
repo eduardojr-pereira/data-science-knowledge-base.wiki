@@ -14,10 +14,14 @@ $$
 
 **Where:**
 
-- $x_{1:T}$ is a sequence of $T$ tokens.
-- At position $t$, the model assigns a probability to token $x_t$ given context $c$ and prefix $x_{1:t-1}$.
-- The prefix is empty at $t=1$.
-- The product multiplies these conditional probabilities.
+- $x_{1:T}$: sequence of T tokens.
+- $T$: sequence length.
+- $t$: token position.
+- $x_t$: token at position t.
+- $c$: conditioning context.
+- $x_{1:t-1}$: preceding tokens, empty at t=1.
+- $P$: probability operator.
+- $\prod$: product of conditional probabilities.
 
 Attention combines information across positions. Decoding determines how the next token is selected. A probable continuation can contain an outdated figure. Reducing sampling variability can make the same error recur consistently.
 

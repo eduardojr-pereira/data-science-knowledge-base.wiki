@@ -22,13 +22,18 @@ $$
 
 **Onde:**
 
-- $I_j$ é a importância do atributo $j$.
-- $s_0$ é o escore original e $s_{j,r}$ é o escore após embaralhar esse atributo na repetição $r$ de um total de $R$.
-- A diferença tem a mesma unidade do escore.
+- $I_j$: importância do atributo j, nas mesmas unidades do escore.
+- $j$: índice do atributo.
+- $s_0$: escore original.
+- $s_{j,r}$: escore após permutar o atributo j na repetição r.
+- $r$: índice da repetição.
+- $R$: número de repetições.
 
 Com pontuação inicial de 0,82 e resultados de 0,76, 0,78 e 0,77 após permutação, a importância é 0,05 unidade da métrica. A dispersão entre permutações mede a aleatoriedade do procedimento para aquela amostra e aquele modelo. Ela exclui a incerteza da amostragem e do treinamento.
 
-![Dez atributos ordenados pela queda na precisão média](https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/permutation-importance.pt-BR.svg)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/permutation-importance.pt-BR.svg" alt="Dez atributos ordenados pela queda na precisão média" width="720">
+</p>
 
 *Figura 1 — Permutar texture_worst provoca a maior queda média na métrica de precisão média. As hastes mostram um desvio-padrão entre as partições externas.* [Fonte](https://github.com/eduardojr-pereira/data-science-portfolio/blob/2ab80213c2b64f609a3f21fe3b49cfc4742ed2b3/projects/breast_cancer_classification/outputs/figures/pt-BR/permutation_importance.json).
 

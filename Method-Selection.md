@@ -18,7 +18,9 @@ A method is justified by its target, data structure, assumptions and cost of err
 
 Start with a simple baseline and increase complexity only when it addresses a diagnosed limitation. Model capacity, interpretability and latency are competing objectives; no method dominates under every data-generating process.
 
-![Training and validation macro F1 by neighbor count on Iris](https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/knn-validation.en.svg)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/knn-validation.en.svg" alt="Training and validation macro F1 by neighbor count on Iris" width="720">
+</p>
 
 *Figure 1 — With one neighbor, training F1 reaches 1 while validation F1 is lower. Whiskers show the standard deviation across validation folds.* [Source](https://github.com/eduardojr-pereira/data-science-portfolio/blob/2ab80213c2b64f609a3f21fe3b49cfc4742ed2b3/projects/iris_species_classification/outputs/figures/knn_validation.json).
 
@@ -46,9 +48,10 @@ $$
 
 **Where:**
 
-- $p$ is the event probability.
-- The left side is the expected cost of acting and the right side is the expected cost of doing nothing.
-- The threshold $0.2$ is the probability at which the costs are equal.
+- $p$: event probability.
+- $2(1-p)$: expected cost of acting.
+- $8p$: expected cost of doing nothing.
+- $0.2$: probability threshold at which costs are equal.
 
 Now suppose only one intervention is available and three cases have probabilities 0.25, 0.40 and 0.70. With the same costs and equal resource requirements, the expected saving from acting rather than not acting is 10p − 2: respectively 0.5, 2 and 5 units. All three actions have positive expected savings, but the third maximizes the saving under the capacity constraint. Unequal costs or resource requirements can change this ordering.
 

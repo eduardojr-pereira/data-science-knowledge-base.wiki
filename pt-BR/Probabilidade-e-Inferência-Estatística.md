@@ -8,7 +8,9 @@
 
 A probabilidade descreve incerteza sob um modelo especificado. A probabilidade condicional muda a população de referência para eventos que satisfazem o condicionamento. Independência significa que a distribuição conjunta se fatoriza; covariância zero é uma condição mais fraca, exceto sob hipóteses distribucionais especiais. Uma variável aleatória associa resultados a valores numéricos; sua esperança é uma média ponderada pela distribuição e sua variância mede a dispersão em torno dessa esperança. Uma distribuição é um modelo de variabilidade, não uma garantia de representatividade da amostra observada.
 
-![Duas distribuições discretas e uma densidade normal](https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/probability-distributions.pt-BR.svg)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/probability-distributions.pt-BR.svg" alt="Duas distribuições discretas e uma densidade normal" width="720">
+</p>
 
 *Figura 1 — Cada barra indica uma probabilidade. Na curva normal, a probabilidade corresponde à área sob a curva em um intervalo.* [Fonte](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/b8f591c3a27d21dcee2bdb953b605e2719f48c2f/03_statistics/06_distribuicoes_de_probabilidade.ipynb).
 
@@ -20,10 +22,12 @@ $$
 
 **Onde:**
 
-- $A$ é o evento de interesse e $B$ é a evidência.
-- $P(A)$ é a probabilidade inicial e $P(A\mid B)$ é a probabilidade atualizada.
-- $P(B\mid A)$ indica a probabilidade da evidência caso $A$ ocorra.
-- $P(B)$ é a probabilidade total da evidência.
+- $A$: evento de interesse.
+- $B$: evidência.
+- $P(A)$: probabilidade inicial.
+- $P(A\mid B)$: probabilidade atualizada.
+- $P(B\mid A)$: probabilidade da evidência dado A.
+- $P(B)$: probabilidade total da evidência.
 
 ## Estimação e incerteza
 
@@ -35,13 +39,16 @@ $$
 
 **Onde:**
 
-- $\bar X$ é a média de $n$ observações.
-- $\sigma^2$ é a variância de uma observação.
-- $\mathrm{Var}(\bar X)$ mede quanto a média varia entre amostras do mesmo tamanho.
+- $\bar X$: média amostral.
+- $n$: número de observações.
+- $\sigma^2$: variância de uma observação.
+- $\mathrm{Var}(\bar X)$: variância da média entre amostras de mesmo tamanho.
 
 Um intervalo de confiança é produzido por um procedimento com cobertura especificada em amostragens repetidas, sob suas hipóteses. Um intervalo frequentista de 95% não é uma afirmação de probabilidade posterior de 95% sobre um parâmetro fixo. Um intervalo de credibilidade bayesiano tem interpretação posterior condicionada a modelo, priori e dados. Um valor-p é a probabilidade, sob o modelo nulo, de uma estatística de teste pelo menos tão extrema quanto a observada; não é a probabilidade de a hipótese nula ser verdadeira. Tamanhos de efeito, incerteza, multiplicidade e relevância prática devem acompanhar os testes.
 
-![Histograma de 2.000 médias reamostradas](https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/bootstrap-mean.pt-BR.svg)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/bootstrap-mean.pt-BR.svg" alt="Histograma de 2.000 médias reamostradas" width="720">
+</p>
 
 *Figura 2 — As linhas tracejadas marcam os percentis 2,5 e 97,5 das médias bootstrap calculadas a partir de 35 observações sintéticas.* [Fonte](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/b8f591c3a27d21dcee2bdb953b605e2719f48c2f/03_statistics/07_inferencia_e_intervalos_de_confianca.ipynb).
 
@@ -53,7 +60,9 @@ Em uma população hipotética de 10.000 pessoas, 100 têm uma condição. Um te
 
 Em ensaios independentes com a mesma probabilidade de sucesso, uma distribuição a priori uniforme Beta(1, 1) e três sucessos em dez ensaios produzem uma distribuição a posteriori Beta(4, 8). Sua média é 4/12, contra a proporção observada de 3/10. Repita com uma priori Beta(2, 2). A média passa a 5/14. Comunicar essa sensibilidade ajuda a distinguir a evidência das observações das hipóteses da priori.
 
-![Densidade Beta antes e depois de observar 18 sucessos em 30 tentativas](https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/beta-update.pt-BR.svg)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/beta-update.pt-BR.svg" alt="Densidade Beta antes e depois de observar 18 sucessos em 30 tentativas" width="720">
+</p>
 
 *Figura 3 — Em um segundo exemplo sintético, 18 sucessos e 12 fracassos atualizam a Beta(2, 2) para Beta(20, 14). A distribuição a posteriori se concentra perto de 0,6.* [Fonte](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/b8f591c3a27d21dcee2bdb953b605e2719f48c2f/03_statistics/09_inferencia_bayesiana.ipynb).
 

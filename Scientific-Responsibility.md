@@ -26,10 +26,13 @@ $$
 
 **Where:**
 
-- $D$ and $D'$ are neighboring datasets.
-- $M$ is the randomized mechanism and $S$ is a set of possible outputs.
-- $P$ refers to randomness in $M$.
-- The privacy parameter $\varepsilon$ sets the multiplicative bound $e^\varepsilon$.
+- $D$: first dataset.
+- $D'$: neighboring dataset.
+- $M$: randomized mechanism.
+- $S$: set of possible outputs.
+- $P$: probability over the randomness of M.
+- $\varepsilon$: privacy parameter.
+- $e^\varepsilon$: multiplicative bound.
 
 Ethical governance is broader than legal compliance. Applicable laws and licenses must be checked for the particular jurisdiction, use and date; no universal legal authorization follows from data availability.
 

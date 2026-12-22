@@ -49,9 +49,12 @@ $$
 
 **Onde:**
 
-- Os vetores $a,b$ representam dois objetos.
-- $a^\top b$ é o produto escalar.
-- A divisão pelos comprimentos euclidianos $\|a\|_2$ e $\|b\|_2$ faz a comparação depender da direção.
+- $a$: vetor do primeiro objeto.
+- $b$: vetor do segundo objeto.
+- $a^\top b$: produto escalar.
+- $\|a\|_2$: norma euclidiana de a.
+- $\|b\|_2$: norma euclidiana de b.
+- $\cos(a,b)$: similaridade de cosseno, definida para vetores não nulos.
 
 O valor é indefinido para um vetor de norma zero. Na recomendação baseada em conteúdo, os vetores podem representar atributos de itens; na filtragem colaborativa, podem representar padrões de interação. Poucas observações compartilhadas tornam as estimativas de similaridade instáveis, e uma similaridade bruta não é necessariamente uma probabilidade.
 
@@ -63,10 +66,15 @@ $$
 
 **Onde:**
 
-- $\widehat r_{ui}$ é a nota prevista do usuário $u$ para o item $i$.
-- $\mu$ é o intercepto global.
-- Os vieses $b_u,b_i$ ajustam a previsão para o usuário e o item, respectivamente.
-- O produto escalar dos vetores latentes $p_u,q_i$ representa a interação entre eles.
+- $\widehat r_{ui}$: nota prevista.
+- $u$: índice do usuário.
+- $i$: índice do item.
+- $\mu$: intercepto global.
+- $b_u$: viés do usuário.
+- $b_i$: viés do item.
+- $p_u$: vetor latente do usuário.
+- $q_i$: vetor latente do item.
+- $p_u^\top q_i$: interação latente.
 
 Uma forma de ajustar o modelo é minimizar o erro quadrático regularizado.
 
@@ -76,9 +84,16 @@ $$
 
 **Onde:**
 
-- $\Omega$ reúne os pares de usuário e item com notas observadas $r_{ui}$.
-- A primeira soma mede os erros quadráticos de previsão.
-- $\lambda\geq0$ controla a penalização sobre os quadrados das normas dos vetores e dos vieses.
+- $\Omega$: pares usuário–item com notas observadas.
+- $u$: índice do usuário.
+- $i$: índice do item.
+- $r_{ui}$: nota observada.
+- $\widehat r_{ui}$: nota prevista.
+- $\lambda\geq0$: peso da penalização de regularização.
+- $p_u$: vetor latente do usuário.
+- $q_i$: vetor latente do item.
+- $b_u$: viés do usuário.
+- $b_i$: viés do item.
 
 O intercepto não é penalizado nessa formulação. Esse objetivo ajusta avaliações numéricas observadas; feedback implícito e ranking frequentemente exigem outros objetivos. Coordenadas latentes não precisam corresponder a preferências humanas nomeadas (Koren, Bell e Volinsky, 2009).
 
@@ -97,10 +112,11 @@ $$
 
 **Onde:**
 
-- $A_K$ reúne as $K$ recomendações distintas e $G$ reúne os itens considerados relevantes.
-- As barras indicam contagens.
-- A interseção $A_K\cap G$ reúne as recomendações relevantes.
-- Para calcular a revocação, $G$ precisa conter pelo menos um item.
+- $K$: número de recomendações distintas.
+- $A_K$: conjunto de recomendações.
+- $G$: conjunto de itens relevantes, não vazio para recall.
+- $A_K\cap G$: recomendações relevantes.
+- $|\cdot|$: número de itens de um conjunto.
 
 As fórmulas pressupõem lista de comprimento $K>0$; listas menores exigem uma convenção explícita. Para premiar posições mais altas, define-se o ganho cumulativo descontado com relevância graduada não negativa $g_j$,
 
@@ -110,10 +126,12 @@ $$
 
 **Onde:**
 
-- $j$ indica a posição, a partir de 1, e $g_j$ é o grau de relevância nessa posição.
-- $DCG@K$ soma os ganhos descontados até a posição $K$.
-- $IDCG@K$ é o ganho da ordem ideal com os mesmos julgamentos.
-- A razão entre os dois fornece $NDCG@K$ quando o ganho ideal é positivo.
+- $j$: posição a partir de 1.
+- $K$: limite de posições do ranking.
+- $g_j$: grau de relevância na posição j.
+- $DCG@K$: ganho cumulativo descontado até K.
+- $IDCG@K$: ganho da ordem ideal sob os mesmos julgamentos.
+- $NDCG@K$: razão entre ganho real e ideal, quando o ganho ideal é positivo.
 
 Ganho ideal nulo exige convenção de apresentação. O NDCG depende das escolhas de ganho e desconto; não é uma medida completa do bem-estar do usuário.
 

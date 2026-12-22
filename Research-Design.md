@@ -10,7 +10,9 @@ A scientific question specifies a phenomenon, population, outcome, comparison an
 
 Who can enter the sample? The sampling frame is the operational list or mechanism through which eligible population units can be sampled. Define inclusion criteria, unit of observation and unit of analysis. Probability sampling enables design-based inference when inclusion probabilities and the design are respected. Convenience sampling may introduce selection bias; increasing its size reduces some random variation but does not repair systematic undercoverage. Stratified, clustered and repeated-measurement designs require estimators and uncertainty methods appropriate to their dependence and weights. Random sampling supports population generalization; random treatment allocation supports causal comparability. They are not interchangeable.
 
-![Labor survey records retained after each eligibility filter](https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/sample-flow.en.svg)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/sample-flow.en.svg" alt="Labor survey records retained after each eligibility filter" width="720">
+</p>
 
 *Figure 1 — The largest reduction comes from restricting the sample to employed people. The resulting income estimate answers a question about that population.* [Source](https://github.com/eduardojr-pereira/data-science-portfolio/blob/2ab80213c2b64f609a3f21fe3b49cfc4742ed2b3/projects/labor_market_and_wage_modeling/outputs/figures/sample_flow.json).
 

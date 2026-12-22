@@ -16,9 +16,11 @@ $$
 
 **Onde:**
 
-- $Y(1)$ e $Y(0)$ são os rendimentos potenciais com e sem capacitação.
-- $D=1$ seleciona os participantes.
-- A esperança condicional $E$ representa a média das diferenças individuais nesse grupo, o efeito médio do tratamento sobre os tratados (ATT).
+- $\mathrm{ATT}$: efeito médio do tratamento sobre os tratados.
+- $E$: operador de esperança condicional.
+- $Y(1)$: rendimentos potenciais com capacitação.
+- $Y(0)$: rendimentos potenciais sem capacitação.
+- $D=1$: seleção dos participantes.
 
 Observamos apenas um resultado por pessoa. A motivação pode afetar tanto a matrícula quanto a renda. Sua omissão pode correlacionar a participação com o erro da regressão, uma fonte de endogeneidade. Desenhe essas duas setas antes de escolher os controles. Ajustar pela colocação profissional posterior pode eliminar parte do efeito de interesse.
 
@@ -39,8 +41,9 @@ $$
 
 **Onde:**
 
-- $\widehat{\mathrm{DiD}}$ é a estimativa de diferenças em diferenças.
-- O primeiro par de parênteses mostra a variação do rendimento mensal dos participantes (+300) e o segundo, a do grupo de comparação (+150).
+- $\widehat{\mathrm{DiD}}$: estimativa de diferenças em diferenças.
+- $2100-1800$: variação dos rendimentos mensais dos participantes (+300).
+- $2150-2000$: variação dos rendimentos do grupo de comparação (+150).
 
 A estimativa é 150 por mês. A abertura de uma fábrica apenas na cidade tratada no mesmo período poderia explicar toda a diferença. Examine tendências anteriores, antecipação, efeitos sobre o grupo de comparação e perdas de acompanhamento. Tendências anteriores semelhantes não comprovam a trajetória futura ausente.
 
