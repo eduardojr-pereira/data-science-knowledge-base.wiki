@@ -12,7 +12,10 @@ $$
 h_{l+1}=\phi(W_lh_l+b_l)
 $$
 
-**Onde:** $h_l$ é a entrada da camada $l$ e $h_{l+1}$ é sua saída. A camada multiplica a entrada pela matriz de pesos $W_l$, soma o vetor de vieses $b_l$ e aplica a função de ativação $\phi$.
+**Onde:**
+
+- $h_l$ é a entrada da camada $l$ e $h_{l+1}$ é sua saída.
+- A camada multiplica a entrada pela matriz de pesos $W_l$, soma o vetor de vieses $b_l$ e aplica a função de ativação $\phi$.
 
 A retropropagação aplica a regra da cadeia para calcular derivadas eficientemente pelo grafo computacional. Ela calcula gradientes; um otimizador os usa para atualizar parâmetros. Gradientes de minilotes aproximam o gradiente empírico completo, com variabilidade influenciada pela amostragem. Inicialização, escala de ativação, normalização e conexões residuais afetam a propagação do gradiente. Perda de treinamento pequena não estabelece representações úteis nem desempenho fora da distribuição de treinamento.
 
@@ -24,7 +27,12 @@ $$
 \mathrm{Attention}(Q,K,V)=\mathrm{softmax}\left(\frac{QK^T}{\sqrt{d_k}}\right)V
 $$
 
-**Onde:** $Q$, $K$ e $V$ são as matrizes de consultas, chaves e valores. $K^T$ é a transposta da matriz de chaves. $d_k$ é o número de componentes de cada chave. A função softmax converte cada linha de escores ajustados em pesos para combinar os valores.
+**Onde:**
+
+- $Q$, $K$ e $V$ são as matrizes de consultas, chaves e valores.
+- $K^T$ é a transposta da matriz de chaves.
+- $d_k$ é o número de componentes de cada chave.
+- A função softmax converte cada linha de escores ajustados em pesos para combinar os valores.
 
 O aprendizado por transferência reutiliza representações aprendidas em uma tarefa ou distribuição de origem; o ajuste fino adapta parâmetros. A transferência negativa continua possível quando domínios diferem. Regularização, dropout, aumento de dados e parada antecipada alteram treinamento ou seleção do modelo; a parada antecipada exige sinal de validação distinto do teste final. Compare com referências mais simples e considere recursos computacionais e variabilidade entre treinamentos.
 

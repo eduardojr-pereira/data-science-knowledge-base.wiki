@@ -20,11 +20,15 @@ $$
 I_j=s_0-\frac{1}{R}\sum_{r=1}^{R}s_{j,r}
 $$
 
-**Where:** $I_j$ is the importance of feature $j$. $s_0$ is the original score and $s_{j,r}$ is the score after shuffling that feature in repetition $r$ of $R$. The difference is in the same units as the score.
+**Where:**
+
+- $I_j$ is the importance of feature $j$.
+- $s_0$ is the original score and $s_{j,r}$ is the score after shuffling that feature in repetition $r$ of $R$.
+- The difference is in the same units as the score.
 
 With a baseline score of 0.82 and shuffled scores of 0.76, 0.78 and 0.77, importance is 0.05 score units. The spread across shuffles measures randomness in this procedure conditional on the sample and fitted model. It omits uncertainty from sampling and training.
 
-![Ten features ranked by the decrease in average precision](https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/figures/permutation-importance.en.svg)
+![Ten features ranked by the decrease in average precision](https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/permutation-importance.en.svg)
 
 *Figure 1 — Permuting texture_worst yields the largest mean drop in average precision. Bars show the mean and whiskers show one standard deviation across outer folds.* [Source](https://github.com/eduardojr-pereira/data-science-portfolio/blob/2ab80213c2b64f609a3f21fe3b49cfc4742ed2b3/projects/breast_cancer_classification/outputs/figures/permutation_importance.json).
 

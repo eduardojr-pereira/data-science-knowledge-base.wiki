@@ -14,9 +14,13 @@ $$
 \mathrm{tfidf}(t,d)=\mathrm{tf}(t,d)\log\frac{N}{df(t)}
 $$
 
-**Onde:** $\mathrm{tf}(t,d)$ é a frequência do termo $t$ no documento $d$. Dos $N$ documentos do corpus, $df(t)$ contêm o termo pelo menos uma vez. O logaritmo dá mais peso aos termos raros.
+**Onde:**
 
-![Comprimento das palavras em dois vocabulários de jogo](https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/figures/lengths.pt-BR.svg)
+- $\mathrm{tf}(t,d)$ é a frequência do termo $t$ no documento $d$.
+- Dos $N$ documentos do corpus, $df(t)$ contêm o termo pelo menos uma vez.
+- O logaritmo dá mais peso aos termos raros.
+
+![Comprimento das palavras em dois vocabulários de jogo](https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/lengths.pt-BR.svg)
 
 *Figura 1 — As duas listas têm pico em oito letras, mas diferem nas proporções de palavras mais curtas. A seleção do vocabulário limita as conclusões sobre cada idioma.* [Fonte](https://github.com/eduardojr-pereira/data-science-portfolio/blob/2ab80213c2b64f609a3f21fe3b49cfc4742ed2b3/projects/python_hangman_game/outputs/figures/pt-BR/lengths.json).
 

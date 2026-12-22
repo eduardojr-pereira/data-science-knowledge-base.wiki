@@ -18,7 +18,7 @@ Um método se justifica pelo alvo, estrutura dos dados, hipóteses e custo dos e
 
 Comece com uma referência simples e aumente a complexidade apenas quando ela resolver uma limitação diagnosticada. Capacidade do modelo, interpretabilidade e latência são objetivos concorrentes; nenhum método domina sob todo processo gerador de dados.
 
-![F1 macro de treino e validação por número de vizinhos no Iris](https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/figures/knn-validation.pt-BR.svg)
+![F1 macro de treino e validação por número de vizinhos no Iris](https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/knn-validation.pt-BR.svg)
 
 *Figura 1 — Com um vizinho, o F1 de treino chega a 1 e o de validação fica abaixo disso. As hastes indicam o desvio-padrão entre as partições de validação.* [Fonte](https://github.com/eduardojr-pereira/data-science-portfolio/blob/2ab80213c2b64f609a3f21fe3b49cfc4742ed2b3/projects/iris_species_classification/outputs/figures/pt-BR/knn_validation.json).
 
@@ -44,7 +44,11 @@ $$
 2(1-p)<8p\iff p>0.2
 $$
 
-**Onde:** $p$ é a probabilidade do evento. À esquerda da desigualdade está o custo esperado de agir e à direita, o de não agir. O limiar de 20% é a probabilidade em que os custos se igualam.
+**Onde:**
+
+- $p$ é a probabilidade do evento.
+- À esquerda da desigualdade está o custo esperado de agir e à direita, o de não agir.
+- O limiar de 20% é a probabilidade em que os custos se igualam.
 
 Suponha agora que haja apenas uma intervenção disponível e três casos com probabilidades de 0,25, 0,40 e 0,70. Com os mesmos custos e recursos iguais por intervenção, a economia esperada de agir em vez de não agir é 10p − 2: respectivamente 0,5, 2 e 5 unidades. As três ações têm economia esperada positiva, mas a terceira maximiza a economia sob a restrição de capacidade. Custos ou recursos diferentes podem alterar essa ordenação.
 

@@ -12,7 +12,12 @@ $$
 P(x_{1:T}\mid c)=\prod_{t=1}^{T}P(x_t\mid x_{1:t-1},c)
 $$
 
-**Where:** $x_{1:T}$ is a sequence of $T$ tokens. At position $t$, the model assigns a probability to token $x_t$ given context $c$ and prefix $x_{1:t-1}$. The prefix is empty at $t=1$. The product multiplies these conditional probabilities.
+**Where:**
+
+- $x_{1:T}$ is a sequence of $T$ tokens.
+- At position $t$, the model assigns a probability to token $x_t$ given context $c$ and prefix $x_{1:t-1}$.
+- The prefix is empty at $t=1$.
+- The product multiplies these conditional probabilities.
 
 Attention combines information across positions. Decoding determines how the next token is selected. A probable continuation can contain an outdated figure. Reducing sampling variability can make the same error recur consistently.
 

@@ -12,7 +12,7 @@ Image filtering can replace each interior pixel with the mean of its neighbors. 
 
 Classical image processing uses local filters, gradients, morphology, geometric transformations and descriptors. Convolutional filtering combines neighboring measurements with a kernel. Boundary conditions change results near borders. A linear smoothing filter can suppress noise but blur edges; gradient filters emphasize local changes and may amplify noise. A visual representation must be selected according to the task and expected transformations rather than an assumption of universal invariance.
 
-![Coins, Sobel gradient, Canny edges and a morphological mask](https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/figures/edge-detection.en.svg)
+![Coins, Sobel gradient, Canny edges and a morphological mask](https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/edge-detection.en.svg)
 
 *Figure 1 — Sobel highlights intensity changes and Canny traces thin edges. The final mask comes from thresholding followed by opening and closing.* [Source](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/b8f591c3a27d21dcee2bdb953b605e2719f48c2f/08_image_analysis_classification/05_bordas_gradientes_morfologia.ipynb) · [Brooklyn Museum / scikit-image](https://scikit-image.org/docs/stable/api/skimage.data.html#skimage.data.coins).
 
@@ -26,9 +26,13 @@ $$
 IoU(A,B)=\frac{|A\cap B|}{|A\cup B|}
 $$
 
-**Where:** $A$ is the predicted region and $B$ is the reference region. The bars measure area or count pixels. The intersection $A\cap B$ covers their overlap and the union $A\cup B$ covers either region, counting the overlap once.
+**Where:**
 
-![Coin photograph alongside the binary mask](https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/figures/segmentation-mask.en.svg)
+- $A$ is the predicted region and $B$ is the reference region.
+- The bars measure area or count pixels.
+- The intersection $A\cap B$ covers their overlap and the union $A\cup B$ covers either region, counting the overlap once.
+
+![Coin photograph alongside the binary mask](https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/segmentation-mask.en.svg)
 
 *Figure 2 — Some background pixels survive thresholding and small-object removal. Evaluating this candidate mask requires an independent reference.* [Source](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/b8f591c3a27d21dcee2bdb953b605e2719f48c2f/08_image_analysis_classification/06_limiarizacao_segmentacao_contornos.ipynb) · [Brooklyn Museum / scikit-image](https://scikit-image.org/docs/stable/api/skimage.data.html#skimage.data.coins).
 

@@ -12,7 +12,12 @@ $$
 P(x_{1:T}\mid c)=\prod_{t=1}^{T}P(x_t\mid x_{1:t-1},c)
 $$
 
-**Onde:** $x_{1:T}$ é uma sequência de $T$ tokens. Na posição $t$, o modelo atribui uma probabilidade ao token $x_t$ com base no contexto $c$ e nos tokens anteriores $x_{1:t-1}$. Em $t=1$, esse prefixo é vazio. O produtório multiplica essas probabilidades condicionais.
+**Onde:**
+
+- $x_{1:T}$ é uma sequência de $T$ tokens.
+- Na posição $t$, o modelo atribui uma probabilidade ao token $x_t$ com base no contexto $c$ e nos tokens anteriores $x_{1:t-1}$.
+- Em $t=1$, esse prefixo é vazio.
+- O produtório multiplica essas probabilidades condicionais.
 
 A atenção combina informações entre posições. A decodificação determina como escolher o próximo token. Uma continuação provável pode trazer um valor desatualizado. Reduzir a variabilidade da amostragem pode fazer o mesmo erro se repetir de forma consistente.
 

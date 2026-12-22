@@ -47,7 +47,11 @@ $$
 \cos(a,b)=\frac{a^\top b}{\|a\|_2\|b\|_2}.
 $$
 
-**Where:** The vectors $a,b$ represent two objects. $a^\top b$ is their dot product. Dividing by their Euclidean lengths $\|a\|_2$ and $\|b\|_2$ makes the comparison depend on direction.
+**Where:**
+
+- The vectors $a,b$ represent two objects.
+- $a^\top b$ is their dot product.
+- Dividing by their Euclidean lengths $\|a\|_2$ and $\|b\|_2$ makes the comparison depend on direction.
 
 The value is undefined for a zero-norm vector. In content-based recommendation, vectors can represent item attributes; in collaborative filtering, they can represent interaction patterns. Sparse shared observations make similarity estimates unstable, and a raw similarity is not necessarily a probability.
 
@@ -57,7 +61,12 @@ $$
 \widehat r_{ui}=\mu+b_u+b_i+p_u^\top q_i,
 $$
 
-**Where:** $\widehat r_{ui}$ is the predicted rating by user $u$ for item $i$. $\mu$ is the global intercept. The biases $b_u,b_i$ adjust for the user and item, respectively. The dot product of the latent vectors $p_u,q_i$ captures their interaction.
+**Where:**
+
+- $\widehat r_{ui}$ is the predicted rating by user $u$ for item $i$.
+- $\mu$ is the global intercept.
+- The biases $b_u,b_i$ adjust for the user and item, respectively.
+- The dot product of the latent vectors $p_u,q_i$ captures their interaction.
 
 One way to fit the model is to minimize the regularized squared error.
 
@@ -65,7 +74,11 @@ $$
 \min\sum_{(u,i)\in\Omega}(r_{ui}-\widehat r_{ui})^2+\lambda\left(\sum_u(\|p_u\|_2^2+b_u^2)+\sum_i(\|q_i\|_2^2+b_i^2)\right).
 $$
 
-**Where:** $\Omega$ contains the user–item pairs with observed ratings $r_{ui}$. The first sum measures squared prediction errors. $\lambda\geq0$ controls the penalty on squared vector lengths and biases.
+**Where:**
+
+- $\Omega$ contains the user–item pairs with observed ratings $r_{ui}$.
+- The first sum measures squared prediction errors.
+- $\lambda\geq0$ controls the penalty on squared vector lengths and biases.
 
 The intercept is not penalized in this formulation. This objective fits observed numerical ratings; implicit feedback and ranking often require different objectives. Latent coordinates need not correspond to named human preferences (Koren, Bell and Volinsky, 2009).
 
@@ -82,7 +95,12 @@ $$
 \mathrm{Recall@K}=\frac{|A_K\cap G|}{|G|}.
 $$
 
-**Where:** $A_K$ contains the $K$ distinct recommendations and $G$ contains the items judged relevant. The bars count items. The intersection $A_K\cap G$ contains the relevant recommendations. Recall requires a nonempty $G$.
+**Where:**
+
+- $A_K$ contains the $K$ distinct recommendations and $G$ contains the items judged relevant.
+- The bars count items.
+- The intersection $A_K\cap G$ contains the relevant recommendations.
+- Recall requires a nonempty $G$.
 
 These formulas assume the list has length $K>0$; shorter lists need an explicit convention. To reward higher ranks, define discounted cumulative gain with nonnegative graded relevance $g_j$,
 
@@ -90,7 +108,12 @@ $$
 DCG@K=\sum_{j=1}^{K}\frac{2^{g_j}-1}{\log_2(j+1)},\qquad NDCG@K=\frac{DCG@K}{IDCG@K},
 $$
 
-**Where:** $j$ is the rank, starting at 1, and $g_j$ is the relevance grade at that rank. $DCG@K$ sums discounted gains through position $K$. $IDCG@K$ is the gain for the ideal order under the same judgments. Their ratio gives $NDCG@K$ when the ideal gain is positive.
+**Where:**
+
+- $j$ is the rank, starting at 1, and $g_j$ is the relevance grade at that rank.
+- $DCG@K$ sums discounted gains through position $K$.
+- $IDCG@K$ is the gain for the ideal order under the same judgments.
+- Their ratio gives $NDCG@K$ when the ideal gain is positive.
 
 A zero ideal gain requires a reporting convention. NDCG depends on the gain and discount choices; it is not a complete measure of user welfare.
 

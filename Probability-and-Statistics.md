@@ -8,7 +8,7 @@
 
 Probability describes uncertainty under a specified model. Conditional probability changes the reference population to events satisfying the conditioning event. Independence means that the joint distribution factorizes; zero covariance is weaker except under special distributional assumptions. A random variable maps outcomes to numerical values; its expectation is a distribution-weighted mean and its variance measures dispersion around that expectation. A distribution is a model of variability, not a guarantee that the observed sample is representative.
 
-![Two discrete distributions and a normal density](https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/figures/probability-distributions.en.svg)
+![Two discrete distributions and a normal density](https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/probability-distributions.en.svg)
 
 *Figure 1 — Each bar gives a probability. For the normal curve, probability is the area over an interval.* [Source](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/b8f591c3a27d21dcee2bdb953b605e2719f48c2f/03_statistics/06_distribuicoes_de_probabilidade.ipynb).
 
@@ -18,7 +18,12 @@ $$
 P(A\mid B)=\frac{P(B\mid A)P(A)}{P(B)}
 $$
 
-**Where:** $A$ is the event of interest and $B$ is the evidence. $P(A)$ is the prior probability and $P(A\mid B)$ is the updated probability. $P(B\mid A)$ measures how likely the evidence is if $A$ occurs. $P(B)$ is the overall probability of the evidence.
+**Where:**
+
+- $A$ is the event of interest and $B$ is the evidence.
+- $P(A)$ is the prior probability and $P(A\mid B)$ is the updated probability.
+- $P(B\mid A)$ measures how likely the evidence is if $A$ occurs.
+- $P(B)$ is the overall probability of the evidence.
 
 ## Estimation and uncertainty
 
@@ -28,11 +33,15 @@ $$
 \mathrm{Var}(\bar X)=\frac{\sigma^2}{n}
 $$
 
-**Where:** $\bar X$ is the mean of $n$ observations. $\sigma^2$ is the variance of one observation. $\mathrm{Var}(\bar X)$ measures how much the mean varies across samples of the same size.
+**Where:**
+
+- $\bar X$ is the mean of $n$ observations.
+- $\sigma^2$ is the variance of one observation.
+- $\mathrm{Var}(\bar X)$ measures how much the mean varies across samples of the same size.
 
 A confidence interval is produced by a procedure with a specified repeated-sampling coverage under its assumptions. A 95% frequentist interval is not a 95% posterior probability statement about a fixed parameter. A Bayesian credible interval has a posterior interpretation conditional on a model, prior and data. A p-value is a probability, under the null model, of a test statistic at least as extreme as observed; it is not the probability that the null is true. Effect sizes, uncertainty, multiplicity and practical relevance must accompany testing.
 
-![Histogram of 2,000 resampled means](https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/figures/bootstrap-mean.en.svg)
+![Histogram of 2,000 resampled means](https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/bootstrap-mean.en.svg)
 
 *Figure 2 — The dashed lines mark the 2.5th and 97.5th percentiles of bootstrap means from 35 synthetic observations.* [Source](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/b8f591c3a27d21dcee2bdb953b605e2719f48c2f/03_statistics/07_inferencia_e_intervalos_de_confianca.ipynb).
 
@@ -44,7 +53,7 @@ In a hypothetical population of 10,000 people, 100 have a condition. A test has 
 
 For independent trials with the same success probability, a uniform Beta(1, 1) prior and three successes in ten trials yield a Beta(4, 8) posterior. Its mean is 4/12, compared with the observed proportion of 3/10. Repeat with a Beta(2, 2) prior. The mean becomes 5/14. Reporting this sensitivity helps readers distinguish evidence supplied by observations from assumptions supplied by the prior.
 
-![Beta density before and after observing 18 successes in 30 trials](https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/figures/beta-update.en.svg)
+![Beta density before and after observing 18 successes in 30 trials](https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/beta-update.en.svg)
 
 *Figure 3 — In a second synthetic example, 18 successes and 12 failures update Beta(2, 2) to Beta(20, 14). The posterior concentrates near 0.6.* [Source](https://github.com/eduardojr-pereira/data-science-knowledge-base/blob/b8f591c3a27d21dcee2bdb953b605e2719f48c2f/03_statistics/09_inferencia_bayesiana.ipynb).
 

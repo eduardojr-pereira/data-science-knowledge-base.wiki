@@ -10,7 +10,7 @@ A scientific question specifies a phenomenon, population, outcome, comparison an
 
 Who can enter the sample? The sampling frame is the operational list or mechanism through which eligible population units can be sampled. Define inclusion criteria, unit of observation and unit of analysis. Probability sampling enables design-based inference when inclusion probabilities and the design are respected. Convenience sampling may introduce selection bias; increasing its size reduces some random variation but does not repair systematic undercoverage. Stratified, clustered and repeated-measurement designs require estimators and uncertainty methods appropriate to their dependence and weights. Random sampling supports population generalization; random treatment allocation supports causal comparability. They are not interchangeable.
 
-![Labor survey records retained after each eligibility filter](https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/figures/sample-flow.en.svg)
+![Labor survey records retained after each eligibility filter](https://raw.githubusercontent.com/wiki/eduardojr-pereira/data-science-knowledge-base/assets/sample-flow.en.svg)
 
 *Figure 1 — The largest reduction comes from restricting the sample to employed people. The resulting income estimate answers a question about that population.* [Source](https://github.com/eduardojr-pereira/data-science-portfolio/blob/2ab80213c2b64f609a3f21fe3b49cfc4742ed2b3/projects/labor_market_and_wage_modeling/outputs/figures/sample_flow.json).
 
@@ -21,10 +21,15 @@ Confounding can arise when prior experience influences both enrollment and later
 Let Y(1) and Y(0) be the potential outcomes for a well-defined intervention and its comparator. The average treatment effect is their expected difference. For any one unit, only the outcome under the realized intervention is observed. Under consistency, exchangeability and positivity, an observational contrast adjusted for appropriate pre-treatment covariates may identify the effect. These assumptions are scientific and cannot be established by predictive accuracy alone. Interference between units requires an explicit extension of the treatment definition and assumptions.
 
 $$
-ATE=E[Y(1)-Y(0)]
+\mathrm{ATE}=\mathbb{E}[Y(1)-Y(0)]
 $$
 
-**Where:** $Y(1)$ and $Y(0)$ are the same unit’s potential outcomes with and without treatment. $E$ averages their difference over the target population to give the average treatment effect (ATE).
+**Where:**
+
+- $\mathrm{ATE}$: average treatment effect in the target population.
+- $\mathbb{E}$: expectation operator.
+- $Y(1)$: potential outcome under treatment.
+- $Y(0)$: potential outcome without treatment.
 
 A confounder is a common cause of treatment and outcome in a causal model. A collider is a common effect of two variables on a causal path; conditioning on it can open an otherwise blocked path and induce association. A mediator lies along a causal path from treatment to outcome; adjusting for it can change the target effect. A causal diagram helps make such assumptions explicit. Randomization removes systematic allocation differences in expectation, but does not guarantee identical realized groups, adherence, complete follow-up or external validity. Suppose students are randomly assigned to one of two course formats. Both the assigned format and prior motivation affect the probability of completing the course. Among students who finish, format and motivation may therefore be associated despite random assignment. Completion is the collider.
 

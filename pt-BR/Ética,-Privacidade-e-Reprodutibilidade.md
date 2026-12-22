@@ -24,7 +24,12 @@ $$
 P[M(D)\in S]\le e^\varepsilon P[M(D')\in S]
 $$
 
-**Onde:** $D$ e $D'$ são bases de dados vizinhas. $M$ é o mecanismo aleatório e $S$ é um conjunto de saídas possíveis. $P$ refere-se à aleatoriedade de $M$. O parâmetro de privacidade $\varepsilon$ determina o limite multiplicativo $e^\varepsilon$.
+**Onde:**
+
+- $D$ e $D'$ são bases de dados vizinhas.
+- $M$ é o mecanismo aleatório e $S$ é um conjunto de saídas possíveis.
+- $P$ refere-se à aleatoriedade de $M$.
+- O parâmetro de privacidade $\varepsilon$ determina o limite multiplicativo $e^\varepsilon$.
 
 Governança ética é mais ampla que conformidade legal. Leis e licenças aplicáveis devem ser verificadas segundo jurisdição, uso e data; não decorre autorização legal universal da disponibilidade de dados.
 
